@@ -21,3 +21,5 @@ For an application using the original service, follow the first guide and compar
 [Archive coverage and limitations](archive-coverage.md).
 
 [Original contributions](../CONTRIBUTIONS.md) · [Acknowledgments](../ACKNOWLEDGMENTS.md) · [Independent driver progression](hardware/driver-progression.md) · [Memory-mode lifecycle](memory/lifecycle.md).
+
+[Benchmark methodology and fixtures](benchmark-methodology.md) · [Technical audit and remaining questions](technical-audit.md).

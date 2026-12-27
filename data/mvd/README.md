@@ -47,3 +47,5 @@ Background references include [TuxSH's MVD analysis](https://github.com/TuxSH/mv
 The r129 width comparison differed by about 0.07 FPS on this clip. The decoder and renderer run concurrently, so doubling the number of displayed samples does not double wall time. A matched stock-versus-independent wide-mode playback comparison remains open.
 
 [Timing ticks](r131-timing.csv) and [verification records](r131-verification.csv) share picture identities. All 1,194 verification CRCs matched with maximum RGB channel error 7/255. Run `python3 tools/verify_mvd.py` from the repository root to check the paired records and rates.
+
+[Fixture properties, acceptance criteria and metric definitions](../../docs/benchmark-methodology.md). The historical name realtrace denotes the synthetic temporal120 fixture here, not the genuine 1,194-picture capture. The archived per-picture 48-picture [raster](../presentation/matched-high1080.json) and [tiled](../presentation/matched-tiled1080.json) records retain both reported and expected CRCs.

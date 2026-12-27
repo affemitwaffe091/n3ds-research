@@ -31,7 +31,7 @@ From a checkout, run the following with Python 3.9 or newer. No extra packages, 
 python3 verify.py
 ```
 
-This checks the archived frame records, recomputes benchmark rates and runs generated pixel-layout tests. See [tools](tools/) for individual checks and capture conversion commands.
+This checks the archived frame records, recomputes benchmark rates and runs generated pixel-layout tests. The optional `python3 tools/verify_host.py` runs implementation tests with a C compiler. [Benchmark methodology](docs/benchmark-methodology.md) and [technical audit](docs/technical-audit.md) explain the acceptance criteria and remaining limitations. See [tools](tools/) for individual checks and capture conversion commands.
 
 The [release](https://github.com/affemitwaffe091/n3ds-research/releases/tag/player-poc-124-v1159) contains the tested CIA, a compiled 3DSX and the complete player source in `source.tar.gz`. The repository tracks the patch and evidence. Original video, system software and private operational logs are excluded.
 

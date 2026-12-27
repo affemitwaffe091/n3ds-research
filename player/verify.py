@@ -23,7 +23,11 @@ def main():
     total = 0
     for run, source, count in RUNS:
         ref = read("reference/" + source + ".crc.csv")[1:]
-        actual = [r[1:3] for r in read("runs/" + run + ".csv") if r and r[0] == "frame"]
+        records = read("runs/" + run + ".csv")
+        actual = [r[1:3] for r in records if r and r[0] == "frame"]
+        summaries = [r for r in records if r and r[0] == "summary"]
+        if len(summaries) != 1 or summaries[0][1:4] != [str(count), "0", "0"]:
+            raise ValueError(f"{run}: invalid final summary")
         if len(actual) != count or len(ref) != count:
             raise ValueError(f"{run}: expected {count}, got {len(actual)} and {len(ref)}")
         for i, (a, b) in enumerate(zip(actual, ref), 1):

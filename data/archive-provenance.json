@@ -2070,5 +2070,110 @@
     "original_sha256": "50f8a0bfabc2c86bbfaf16e976b8ae3ee9cbfed1e0707af9dda64bf2fa96ec13",
     "archived_sha256": "50f8a0bfabc2c86bbfaf16e976b8ae3ee9cbfed1e0707af9dda64bf2fa96ec13",
     "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/high1080/physical.json",
+    "archived": "data/presentation/matched-high1080.json",
+    "original_sha256": "32045626825b7ca28bff83f070814350d900a5f0336c1d13cdd3c6eb701f3802",
+    "archived_sha256": "e2d23de128e71a62d2ba2a24aef5654f73c2d09b58060d54708f2c0b83fdea57",
+    "transformation": "selected numerical frame records and aggregate statistics; omit hardware allocation addresses and header"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/tiled1080/physical.json",
+    "archived": "data/presentation/matched-tiled1080.json",
+    "original_sha256": "f449c1659714ac690a8b5f783c14b45d1ffa7a8141ea44ddb51262a8c0c564e3",
+    "archived_sha256": "7520af76a79a881d64a670da9b8224b6e508eb806a05cb5b93bcd017a8c27fd7",
+    "transformation": "selected numerical frame records and aggregate statistics; omit hardware allocation addresses and header"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/matched-stock/summary.json",
+    "archived": "data/presentation/stock-matched-runs.json",
+    "original_sha256": "f3abfe7db72f8984af561c9761b54f58549229e119d22f5b8a9b89aa41b7b1a0",
+    "archived_sha256": "fe11950017c83191e1a173ead59ae1a0e23a06c4986e34001e02a1bb1579b082",
+    "transformation": "selected original run and packet timing fields; numeric labels expanded; no source media"
+  },
+  {
+    "source": "ani1080-r148-long-stream/vp/avcc.h",
+    "archived": "research/hybrid-decoder/r158/vp/avcc.h",
+    "original_sha256": "2f014b52735254a07086c3f1fb905d13b26d155531e3794c9452751d92f680da",
+    "archived_sha256": "2f014b52735254a07086c3f1fb905d13b26d155531e3794c9452751d92f680da",
+    "transformation": "none"
+  },
+  {
+    "source": "ani1080-r148-long-stream/vp/audio_prebuffer.h",
+    "archived": "research/hybrid-decoder/r158/vp/audio_prebuffer.h",
+    "original_sha256": "4ac71267607677a44c924ae3d6d0bbc125cd108ed4ff98ba5d1fd2f55f019e18",
+    "archived_sha256": "4ac71267607677a44c924ae3d6d0bbc125cd108ed4ff98ba5d1fd2f55f019e18",
+    "transformation": "none"
+  },
+  {
+    "source": "ani1080-r148-long-stream/vp/r138_receipt.h",
+    "archived": "research/hybrid-decoder/r158/vp/r138_receipt.h",
+    "original_sha256": "1a9cb7ff5b0faeb671691cd4b5bf84081c1042d1378eb142cd9e91760d12b194",
+    "archived_sha256": "1a9cb7ff5b0faeb671691cd4b5bf84081c1042d1378eb142cd9e91760d12b194",
+    "transformation": "none"
+  },
+  {
+    "source": "ani1080-r148-long-stream/vp/r155_live.h",
+    "archived": "research/hybrid-decoder/r158/vp/r155_live.h",
+    "original_sha256": "b4c3114a3f20de9d23a326d4f76e081fdc2421ec8b559f3c4e33ccfdaff5d2e9",
+    "archived_sha256": "b4c3114a3f20de9d23a326d4f76e081fdc2421ec8b559f3c4e33ccfdaff5d2e9",
+    "transformation": "none"
+  },
+  {
+    "source": "ani1080-r148-long-stream/vp/r156_trace.h",
+    "archived": "research/hybrid-decoder/r158/vp/r156_trace.h",
+    "original_sha256": "10a5399b408c7a1c9c696249e3014906a823852020dc4fb42bbd869da33c33ad",
+    "archived_sha256": "10a5399b408c7a1c9c696249e3014906a823852020dc4fb42bbd869da33c33ad",
+    "transformation": "none"
+  },
+  {
+    "source": "ani1080-r148-long-stream/test/r131-host/reent.h",
+    "archived": "research/hybrid-decoder/r158/test/r131-host/reent.h",
+    "original_sha256": "1b9988ca1c9e305f77ad4ee52863eec756b2d9e6bc8d0cd3b50af28c42d325ab",
+    "archived_sha256": "1b9988ca1c9e305f77ad4ee52863eec756b2d9e6bc8d0cd3b50af28c42d325ab",
+    "transformation": "none"
+  },
+  {
+    "source": "ani1080-r148-long-stream/tools/r134_probe_analyze.py",
+    "archived": "research/hybrid-decoder/r158/tools/r134_probe_analyze.py",
+    "original_sha256": "f8dcc52207bc5478dc74b04dc1d740b77605eeac95cb0637ed68a2a3d95269a3",
+    "archived_sha256": "f8dcc52207bc5478dc74b04dc1d740b77605eeac95cb0637ed68a2a3d95269a3",
+    "transformation": "none"
+  },
+  {
+    "source": "ani1080-r148-long-stream/tools/r138_receipt.py",
+    "archived": "research/hybrid-decoder/r158/tools/r138_receipt.py",
+    "original_sha256": "86183f568903f60652f9e6dec497860cefbc58e4591700af54eba3deb84a0f17",
+    "archived_sha256": "86183f568903f60652f9e6dec497860cefbc58e4591700af54eba3deb84a0f17",
+    "transformation": "none"
+  },
+  {
+    "source": "ani1080-r148-long-stream/tools/test-r133-spatial.py",
+    "archived": "research/hybrid-decoder/r158/tools/test-r133-spatial.py",
+    "original_sha256": "0809fea7d04fc9eec14ac8307c5ac1089149c54ff521b9f50c6b99dfb3baabf8",
+    "archived_sha256": "0809fea7d04fc9eec14ac8307c5ac1089149c54ff521b9f50c6b99dfb3baabf8",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/player/include/system/util/extended_h264_input.h",
+    "archived": "research/player-tests/include/system/util/extended_h264_input.h",
+    "original_sha256": "8355703d23b55e72f88e529c88732f24e0bd3754f3e92839e5945fd2076b557d",
+    "archived_sha256": "8355703d23b55e72f88e529c88732f24e0bd3754f3e92839e5945fd2076b557d",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/player/include/system/util/extended_mvd_pixels.h",
+    "archived": "research/player-tests/include/system/util/extended_mvd_pixels.h",
+    "original_sha256": "4aa38a6479436a2988b920e20afd2522e8d200d3408df75083eb493d9bee3f40",
+    "archived_sha256": "4aa38a6479436a2988b920e20afd2522e8d200d3408df75083eb493d9bee3f40",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/player/include/system/util/ani_present_scale.h",
+    "archived": "research/player-tests/include/system/util/ani_present_scale.h",
+    "original_sha256": "88131f1d65328f35ed8aad2e3b0f034f6d8c2c5fedf04eb9e08ae5ca49346161",
+    "archived_sha256": "88131f1d65328f35ed8aad2e3b0f034f6d8c2c5fedf04eb9e08ae5ca49346161",
+    "transformation": "none"
   }
 ]

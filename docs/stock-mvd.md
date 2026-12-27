@@ -11,7 +11,7 @@ These are lab recipes for bounded inputs. Names below follow the recovered [libc
 1. Use a New 3DS application with access to `mvd:STD`, GSP and sufficient LINEAR heap. Run one decoder session at a time. Allocate separate work and input blocks with `linearAlloc`. Verify allocation success and the input length **before** copying. Keep both blocks alive for the session.
 2. Zero the work block and flush it with `GSPGPU_FlushDataCache`. Call `mvdstdOpen()`, then `MVDSTD_Initialize((u32*)osConvertOldLINEARMemToNew(work), work_bytes)`. Check each result. The v0.4 VP6 and v0.2 VP8/WebP labs used 16 MiB of work memory and 128 KiB + 64 bytes of input space.
 3. Initialize the codec below. For each packet copy the payload into LINEAR input, append 64 zeros, flush the payload plus padding and submit only the payload length. The service VA is the new LINEAR alias and the bus address is `osConvertVirtToPhys(input)` for that same allocation.
-4. Distinguish IPC failures from codec events. In these tests OK was 0x17000, stream processed 0x17001, picture ready 0x17002, picture decoded 0x17003 and headers ready 0x17004. A successful transport alone says nothing about picture availability.
+4. Distinguish IPC failures from codec events. In these tests OK was 0x00017000, stream processed 0x00017001, picture ready 0x00017002, picture decoded 0x00017003 and headers ready 0x00017004. A successful transport alone says nothing about picture availability.
 5. Call the codec's NextPicture with end-of-stream false repeatedly until OK. Consume each picture-ready result before its storage can be reused. At EOF repeat with true to drain delayed pictures. Bound the loops and reject unexpected statuses, size/layout changes, concealed macroblocks, duplicate IDs and out-of-range planes. Check both the start and the complete extent against the work allocation. Invalidate written ranges before CPU inspection.
 6. On normal completion call the matching codec Release, then `MVDSTD_Shutdown()`, close the session and free allocations. Track which initializations succeeded. Never recycle storage still owned by a producer or GPU consumer.
 
@@ -50,7 +50,7 @@ drain MVDSTD_H264NextPicture(true, &picture)
 
 Advance within the original allocation. The progress reply's end_vaddr refers to service scratch storage and must never be dereferenced. For each returned picture validate its ID, coding properties, layout and output address. Read the actual layout even when tiled was requested. See [the padded NV12 and PICA200 recipe](presentation.md) for crop and CRC order.
 
-The 48-picture and 120-picture stock runs gave 20.15/24.13 FPS raster and 28.48/31.86 FPS tiled. The integrated BGR565 configuration added postprocessing to 400 × 224 and measured 24.60/26.11 FPS. These counters cover different output work. See [the measurements](../data/mvd/matched-stock.json).
+The 48-picture and 120-picture stock runs gave 20.16/24.13 FPS raster and 28.48/31.86 FPS tiled. The integrated BGR565 configuration added postprocessing to 400 × 224 and measured 24.60/26.11 FPS. These counters cover different output work. See [the measurements](../data/mvd/matched-stock.json).
 
 ## VP6
 
@@ -101,3 +101,5 @@ ffmpeg -i example.264 -pix_fmt nv12 -f rawvideo reference.nv12
 The pack helper writes a little-endian 32-bit length followed by each payload. Strip that length before submission. It only unwraps containers and does not validate the compressed syntax. Use known valid inputs and validate resource limits separately.
 
 The recovered command definitions are TuxSH’s prior reverse engineering; the physical qualification and bounded recipes here are our experimental work. [Acknowledgments](../ACKNOWLEDGMENTS.md).
+
+The two matched AVC fixtures are both High Profile Level 4.0, with 4 SPS references. The 48-picture mix is 1 I / 12 P / 35 B; the 120-picture mix is 2 I / 52 P / 66 B. The 25,602,240-byte stock work budget is the tested sizing expression, not a universal service requirement. The generated examples above are new inputs, not bit-identical benchmark fixtures. See [benchmark methodology](benchmark-methodology.md).

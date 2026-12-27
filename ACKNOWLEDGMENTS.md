@@ -31,3 +31,5 @@ The project depends on the work of the Nintendo 3DS homebrew community and many 
 - No individual authorship is assigned to project-specific changes absent evidence. The [provenance manifest](data/archive-provenance.json) preserves exact input/output hashes and transformations. [Coverage](docs/archive-coverage.md) explains what remains local.
 
 Before public release, confirm rights and source obligations for each experimental component and retained player dependency, review source notices and establish an explicit license for original contributions. Use the existing release source pins and original manifests rather than assuming every file is independently redistributable.
+
+The pinned MVD reverse-engineering reference also documents the software MVC capability gate and native-to-Result error mapping. See [status and results](docs/hardware/status-and-results.md). The G1 SDK reference DPB allocation and inter-view validity convention are prior work; our allocation adaptation and physical measurements are separate. [Benchmark methodology](docs/benchmark-methodology.md).

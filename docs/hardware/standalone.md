@@ -7,7 +7,7 @@
 | v026 | Reproducible standalone preparation, host emulation and read-only boot preflight; no submitted picture. |
 | v027 | Managed OS observation and exact 6,144-byte IDR, not independent dispatch. |
 | v028–029 | New 3DS mode-entry observation, ASIC readable and arena preparation validated; no DMA qualification. |
-| v030 | Physical standalone 64×64 H.264 IDR: 6,144 compared bytes, no mismatch, status 0x1100, guards intact; on-device comparison rather than exported pixels. |
+| v030 | Physical standalone 64×64 H.264 IDR: 6,144 compared bytes, no mismatch, status 0x00001100, guards intact; on-device comparison rather than exported pixels. |
 | v031–032 | Private IPC prototype, managed/host path distinct from independent hardware qualification. |
 | v033–038 | Host service, adapter, asynchronous worker, ownership backend and headless/managed milestones; compilation alone is not physical qualification. |
 | v045 | Under Nintendo OS independent single IDR: 6,144 bytes exactly match fresh FFmpeg; elapsed 207 µs. |
@@ -21,3 +21,5 @@
 Separate normal completion from abnormal recovery. Host driver tracks ownership, initialization, bounded allocation, input/auxiliary/output lifetime and quarantine when backend cannot establish quiescence. Successful guards and normal acknowledgments do not prove DMA stops after timeout, ambiguous submission or owner death. Process-owned memory may be reclaimed at owner termination. No fully qualified platform recovery contract is established.
 
 Deployable system modules, boot payloads, private operational state and raw movie output are not included. Host mocks simulate completion rather than establish hardware recovery.
+
+For the status-bit names and separate service Result domain see [decoder status](status-and-results.md). A success IRQ and correct pixels do not qualify fault recovery.

@@ -6,9 +6,11 @@ Run from the repository root with Python 3.9+. All scripts use the standard libr
 
 | Command | Check |
 |---|---|
-| `python3 verify.py` | All three suites below, stopping on failure |
+| `python3 verify.py` | All offline data/layout/archival/lifecycle/technical checks, stopping on failure |
 | `python3 tools/verify_mvd.py` | 13 measured rates, 1,194 paired records and timing averages |
 | `python3 player/verify.py` | Picture IDs and CRCs against seven saved FFmpeg references |
+| `python3 tools/verify_technical.py` | Arena arithmetic, fresh reference CRC tables, timing distributions and receipt accounting |
+| `python3 tools/verify_host.py` | Independent driver, hybrid and player host checks (C compiler required; optional pinned FFmpeg tree) |
 | `python3 tools/test_layout.py` | Generated raster and tile data, display sampling, VP6 orientation and packet framing |
 
 ## Convert a capture

@@ -42,7 +42,7 @@ All 33 command identities, headers and wire parameters originate from **TuxSH's 
 
 ## Reply structures and lifecycle
 
-See [stock guide](../stock-mvd.md) for initialization, events (0x17000–0x17004), packet packing, normal draining/release and 25,602,240-byte 1080p work configuration. Transport success differs from picture readiness.
+See [stock guide](../stock-mvd.md) for initialization, events (0x00017000–0x00017004), packet packing, normal draining/release and 25,602,240-byte 1080p work configuration. Transport success differs from picture readiness.
 
 Recovered H.264 info and picture replies each 64 bytes. Info contains stored dimensions, color range/matrix, crop, output pixel format, aspect, monochrome/interlace, DPB storage mode and buffer counts. Picture contains stored dimensions/crop, output VA and bus address, ID/IDR, concealment, field state, MVC view and layout byte. VP8 info 40 bytes and picture 64 bytes, separate luma/chroma addresses and strides; VP6 info/picture 36 bytes each. VP6/VP8 info includes a success-path zero byte with padding, not a proven semantic field. Peek/dequeue need not fill identical fields. Use actual reference layout and crop.
 
@@ -51,3 +51,5 @@ Linked/separate PP paths produced matching 64×64 VP8 YUYV outputs (65,536 bytes
 Original source analysis and recovered libctru declarations remain authoritative static references for full structure offsets. No Nintendo binaries or IDA database redistributed.
 
 The recovered command ABI is TuxSH’s prior work, and our additional contribution is physical validation and practical implementation of selected paths, not discovery of all 33 commands. [Acknowledgments](../../ACKNOWLEDGMENTS.md) · [Contributions](../../CONTRIBUTIONS.md).
+
+The MVC command 0x06 returned 0xD9617384 after AVC initialization. See [status and result codes](../hardware/status-and-results.md) and [the MVC evidence](../independent.md). The recovered software MVC capability gate is distinct from measured synthesis/fuse bits.

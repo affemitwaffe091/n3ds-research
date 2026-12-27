@@ -1,0 +1,15 @@
+{
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers",
+  "comparison_format": "visible raster NV12, CRC32 from zlib, display order; temporal120 aligned by ffprobe packet byte position to decode ordinal",
+  "source_metadata": "fixture-metadata.json",
+  "independent_crc_comparisons": {
+    "synthetic48": 96,
+    "temporal120": 240,
+    "genuine1194": 1194
+  },
+  "reference_exports": {
+    "redecoded-r131-crcs.csv": "3a7a12ce0aa6ace638e807b9acc0bdb07b5eba47133c809871046c6518ed572a",
+    "redecoded-temporal120-crcs.csv": "40ce1c910d3fe08f02adad313033a5cadeb724072d7f59257be19562c7c9c466",
+    "redecoded-synthetic48-crcs.csv": "6095110c74ce5acd249a1eddae500a5c8d439a1fa171f99d918a9f632aa8a038"
+  }
+}

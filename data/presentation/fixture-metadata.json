@@ -1,0 +1,157 @@
+{
+  "method": "ffprobe decoded frame types and ffmpeg trace_headers initial SPS/PPS; source stream hashes; source TS nominal rate where verified; raw elementary stream rate not treated as container cadence",
+  "fixtures": [
+    {
+      "id": "synthetic48",
+      "kind": "synthetic generated",
+      "source": "mvd-independent-driver/lab-integration/independent1080/reorder.264",
+      "sha256": "cfb27643476fa278062347f5a14c1f6d93a61b2ff16f152820680e851108595b",
+      "stream": {
+        "codec_name": "h264",
+        "profile": "High",
+        "level": 40,
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1088,
+        "pix_fmt": "yuv420p",
+        "field_order": "progressive",
+        "has_b_frames": 2
+      },
+      "sps_pps_initial": {
+        "profile_idc": 100,
+        "level_idc": 40,
+        "chroma_format_idc": 1,
+        "bit_depth_luma_minus8": 0,
+        "max_num_ref_frames": 4,
+        "frame_mbs_only_flag": 1,
+        "direct_8x8_inference_flag": 1,
+        "max_dec_frame_buffering": 4,
+        "entropy_coding_mode_flag": 1,
+        "max_num_reorder_frames": 2,
+        "num_units_in_tick": 1,
+        "time_scale": 48,
+        "fixed_frame_rate_flag": 0,
+        "weighted_pred_flag": 1,
+        "weighted_bipred_idc": 2
+      },
+      "picture_counts": {
+        "I": 1,
+        "B": 35,
+        "P": 12
+      },
+      "key_frames": 1,
+      "fixture_slots": 5,
+      "container_fps": null
+    },
+    {
+      "id": "temporal120",
+      "kind": "synthetic temporal-direct",
+      "source": "mvd-independent-driver/lab-integration/independent1080/realtrace/temporal.264",
+      "sha256": "9288d068962ef3886d038695cae7476bfee11c5f6f19d2e3c4a5a9d476415418",
+      "stream": {
+        "codec_name": "h264",
+        "profile": "High",
+        "level": 40,
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1088,
+        "pix_fmt": "yuv420p",
+        "field_order": "progressive",
+        "has_b_frames": 2
+      },
+      "sps_pps_initial": {
+        "profile_idc": 100,
+        "level_idc": 40,
+        "chroma_format_idc": 1,
+        "bit_depth_luma_minus8": 0,
+        "max_num_ref_frames": 4,
+        "frame_mbs_only_flag": 1,
+        "direct_8x8_inference_flag": 1,
+        "max_dec_frame_buffering": 4,
+        "entropy_coding_mode_flag": 1,
+        "max_num_reorder_frames": 2,
+        "num_units_in_tick": 1,
+        "time_scale": 60,
+        "fixed_frame_rate_flag": 0,
+        "weighted_pred_flag": 1,
+        "weighted_bipred_idc": 2
+      },
+      "picture_counts": {
+        "I": 2,
+        "P": 52,
+        "B": 66
+      },
+      "key_frames": 2,
+      "fixture_slots": 5,
+      "container_fps": 30
+    },
+    {
+      "id": "genuine1194",
+      "kind": "genuine video, normalized elementary stream",
+      "source": "mvd-independent-driver/lab-integration/independent1080/genuine-fulltrace/full.264",
+      "sha256": "3676bbde3cd65f2984ac50667a3284367effa8a2b7cc6b1a334a52199d7a461d",
+      "stream": {
+        "codec_name": "h264",
+        "profile": "High",
+        "level": 50,
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1088,
+        "pix_fmt": "yuv420p",
+        "field_order": "progressive",
+        "has_b_frames": 2
+      },
+      "sps_pps_initial": {
+        "profile_idc": 100,
+        "level_idc": 50,
+        "chroma_format_idc": 1,
+        "bit_depth_luma_minus8": 0,
+        "max_num_ref_frames": 5,
+        "frame_mbs_only_flag": 1,
+        "direct_8x8_inference_flag": 1,
+        "max_dec_frame_buffering": 5,
+        "entropy_coding_mode_flag": 1,
+        "max_num_reorder_frames": 2,
+        "num_units_in_tick": 1,
+        "time_scale": 60,
+        "fixed_frame_rate_flag": 0,
+        "weighted_pred_flag": 1,
+        "weighted_bipred_idc": 2
+      },
+      "picture_counts": {
+        "I": 12,
+        "B": 588,
+        "P": 594
+      },
+      "key_frames": 12,
+      "fixture_slots": 6,
+      "container_fps": 30
+    }
+  ],
+  "r131_arena": {
+    "width": 1920,
+    "visible_height": 1080,
+    "stored_height": 1088,
+    "macroblocks": 8160,
+    "visible_nv12": 3110400,
+    "padded_nv12": 3133440,
+    "motion_vector_bytes": 522240,
+    "sync_bytes": 32,
+    "frame_bytes": 3655712,
+    "max_packet_bytes": 225440,
+    "packet_count": 1218,
+    "input_padding_bytes": 64,
+    "page_bytes": 4096,
+    "stream_capacity": 229376,
+    "auxiliary_bytes": 4040,
+    "auxiliary_offset": 233472,
+    "first_picture_offset": 241664,
+    "slot_stride": 3661824,
+    "slots": 6,
+    "arena_bytes": 22212608,
+    "pack_sha256": "c43ea213172472279c19f789cab339046ceb2229aad697f79efcab30198276c8"
+  }
+}

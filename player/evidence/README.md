@@ -15,3 +15,5 @@ The hardware log and FFmpeg reference in each row describe the same input. Run `
 | AVC 1080p30 tiled | 1,950 | [Run](runs/final-h264-1080p-tiled.csv) | [Reference](reference/bbb-h264-1920x1080-30-high.mp4.crc.csv) | [color](telemetry/final-h264-1080p-tiled-color.csv) · [lifecycle](telemetry/final-h264-1080p-tiled-lifecycle.csv) · [qualification](telemetry/final-h264-1080p-tiled-qualification.csv) |
 
 The CRCs cover visible reconstructed NV12. Color records sample the converted picture. Qualification logs contain session counters and timings. Lifecycle logs cover startup and shutdown. Earlier tests lack some telemetry.
+
+[Independent audit re-decode and fixture metadata](redecode-audit.json): all seven original reference CSVs reproduced byte-for-byte. Source media are not included.

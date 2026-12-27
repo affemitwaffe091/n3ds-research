@@ -7,7 +7,7 @@ Proof of concept, not a production player or real-time performance claim. Tests 
 | VP6.0 320x240 AVI | fcc1328 | 299/299 | 0 | Visible playback |
 | VP6.1 320x240 AVI | fcc1328 | 299/299 | 0 | Visible playback |
 | Lossy WebP 640x360 | ff06ec9 | 1/1 | 0 | Visible still, retained after MVD release, Stop works |
-| VP8 320x24024 | ff06ec9 | 1560/1560 | 0 | Completed clip |
+| VP8 320x240 at 24 fps | ff06ec9 | 1560/1560 | 0 | Completed clip |
 | VP8 720p24 | ed75e38 | 1560/1560 | 0 | Completed, 24.00 submissions/s |
 | VP8 1080p30 | ed75e38 | 1950/1950 | 0 | Completed, 13.79 submissions/s |
 | H.264 High Profile 1080p30 native 8x4 tiled | ed75e38 | 1950/1950 | 0 | Completed, 9.88 submissions/s |
@@ -19,3 +19,5 @@ Audio: Vorbis (VP8) and AAC-LC (H.264) streams were recognized and the ordinary 
 The 124 MiB build is retained, no custom decoder or hybrid B-picture reconstruction. Y2R selector is unqualified and not part of the demonstrated path. No new unrelated benchmarking was performed. Earlier historical checkpoints remain separate; VP6 and WebP were not re-run on the final revision because the requested scope was only the two final 1080p tests. The 3DSX compiled successfully and was reproduced byte-for-byte; only CIA installation/playback was physically tested. Clean CIA rebuild succeeded but the package hash differed, so the exact installed/qualified CIA is retained.
 
 Evidence files and matching FFmpeg reference CRCs accompany the candidate. Original media is not bundled. See BUILD-AND-USAGE.md for reproducible build/use instructions and limitations.
+
+Technical audit: the AVC clip is High Profile Level 4.0, 4 SPS reference frames, 41 I / 601 P / 1,308 B pictures. Reported submission rates use (N−1) / first-to-last submission interval, not total elapsed playback or measured LCD cadence. All seven original inputs were independently re-decoded with FFmpeg 8.0.1 and matched the saved 7,619 CRCs; [fixture metadata and hashes](evidence/redecode-audit.json). No new physical run.
