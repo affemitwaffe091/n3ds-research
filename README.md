@@ -1,42 +1,34 @@
-# New Nintendo 3DS research
+# New Nintendo 3DS video research
 
-Physical measurements of Hantro G1 video decoding, PICA200 presentation and Wi-Fi contention. Snapshot from 27 December 2026.
+Hardware decoding on the Hantro G1 (MVD), display conversion on PICA200 and the cost of Wi-Fi during playback. The repository includes a working [video player proof of concept](player/) and measurements from a physical New 3DS.
 
-The experiments distinguish decoder operation time, end-to-end rendering throughput and actual playback cadence. A completed GPU job alone cannot establish what appeared at every LCD refresh.
+[Download the player](https://github.com/affemitwaffe091/n3ds-research/releases/tag/player-poc-124-v1159) · [Codec support](docs/codecs.md) · [Developer guides](docs/) · [Benchmark data](data/)
 
-This archive contains curated measurements and analysis. Original video, decoded frames, screenshots, system software, third-party SDK sources and device-specific operational logs stay outside this archive. Player binaries are separate release assets.
+## Choose a starting point
 
-## [Try the stock MVD player](player/)
+| Goal | Start here |
+|---|---|
+| Play a file on a New 3DS | [Install and configure the player](player/#try-it) |
+| Add VP6, VP8, WebP or 1080p AVC to a homebrew app | [Nintendo MVD service calls and buffer sizes](docs/stock-mvd.md) |
+| Render tiled NV12 without a full-frame CPU copy | [PICA200 addressing and color conversion](docs/presentation.md) |
+| Understand the MVC experiment | [Independent decoder and inter-view references](docs/independent.md) |
+| Review the player changes | [Patch against upstream](player/extended-mvd.patch) · [Build instructions](player/BUILD-AND-USAGE.md) |
+| Compare decoder, GPU and Wi-Fi costs | [Measurement index](data/) · [Player logs](player/evidence/) |
 
-[Download the player](https://github.com/affemitwaffe091/n3ds-research/releases/tag/player-poc-124-v1159) or [inspect the seven physical runs](player/TEST-RESULTS.md). The player demonstrated VP6, VP8, lossy WebP and native tiled 1080p AVC through Nintendo’s service. All 7,619 picture CRCs matched across the tested revisions. VP8 reached 24 submissions/s at 720p24. Both 1080p30 verification runs finished below real time. Run `python3 player/verify.py` to check the logs.
+## What worked on hardware
 
-## Independent decoder benchmarks
+**Nintendo’s stock service** decoded VP6.0, VP6.1, VP8, lossy WebP and 1080p H.264. The [player tests](player/TEST-RESULTS.md) matched 7,619 picture CRCs across seven runs on three revisions. VP8 reached 24 submissions/s at 720p24. Both 1080p30 verification runs finished below real time.
 
-| Test on a New 3DS | Measurement | Scope |
-|---|---:|---|
-| r129 direct presentation, 400 × 224 | 26.25 FPS | Mean of two timing runs |
-| r129 direct presentation, 800 × 224 | 26.18 FPS | Same capture, interleaved with 400-wide runs |
-| r131 shared geometry, 800 × 224 | 26.33 FPS | 1,194 frames in 45.35 seconds |
-| r131 validation, 800 × 224 | 1,194 / 1,194 | Every decoded picture matched the reference CRC. Maximum RGB channel error was 7/255 |
-| Earlier two-bank decoder, 400 × 224 | 27.39 FPS | Final CRC only, different renderer |
+**The independent driver** decoded an MVC dependent anchor twice. Its [wide-screen AVC benchmark](data/mvd/) reached 26.33 FPS using a precomputed schedule. That experiment excluded audio and live networking. The player runs use a different clip and pipeline, so their rates cannot establish a driver speedup.
 
-The r129 width comparison cost about 0.07 FPS on this clip. The decoder and renderer run concurrently, so doubling the number of displayed samples does not double wall time. **Sustained 1080p30 at 800 × 240 remains open.** The stock and custom pipelines still need a matched end-to-end wide-mode comparison.
+## Check the archive
 
-## Reproduce the experiments
+From a checkout, run the following with Python 3.9 or newer. No extra packages, test footage or console are required.
 
-- [Nintendo service guide](docs/stock-mvd.md) gives the working AVC 1080p, VP6, VP8 and lossy WebP settings, packet handling and example FFmpeg commands.
-- [Independent driver and MVC](docs/independent.md) explains how the lab constructed the base reference, verified a dependent anchor and managed the six-slot 1080p arena.
-- [Tiled NV12 and PICA200](docs/presentation.md) covers byte addressing, texture views, strip reuse, color conversion and verification.
+```sh
+python3 verify.py
+```
 
-Run `python3 tools/test_layout.py` for generated host tests. The [layout helper](tools/mvd_layout.py) packs small VP8/WebP fixtures, flips VP6 planes and detiles a padded AVC frame. These utilities run without a console. The hardware recipes describe the original experiments and require a separate 3DS client.
+This checks the archived frame records, recomputes benchmark rates and runs generated pixel-layout tests. See [tools](tools/) for individual checks and capture conversion commands.
 
-## Explore the measurements
-
-- [Experiment guide](METHODS.md) covers the test clip, interpretation and limitations.
-- [Codec evidence](CODECS.md) separates stock service tests, independent decoding and advertised capabilities.
-- [Wide-mode runs](data/wide.csv) include controls and unsuccessful optimization comparisons.
-- [Per-picture timing](data/r131-timing.csv) and [verification](data/r131-verification.csv) use the same picture identities across two runs.
-- [Wi-Fi experiments](wifi/README.md) cover network interference and compressed input starvation.
-- [Source checksums](sources.sha256) identify the local inputs to the data export. The source paths are provenance labels, not files required to use this archive.
-
-Run `python3 verify.py` from the repository root with Python 3.9 or newer. It checks the exported records and recalculates timing summaries without needing a console or media files.
+The [release](https://github.com/affemitwaffe091/n3ds-research/releases/tag/player-poc-124-v1159) contains the tested CIA, a compiled 3DSX and the complete player source in `source.tar.gz`. The repository tracks the patch and evidence. Original video, system software and private operational logs are excluded.

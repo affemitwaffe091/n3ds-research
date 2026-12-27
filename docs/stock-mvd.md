@@ -1,5 +1,7 @@
 # Using the Nintendo MVD service
 
+[Guides](./) · [Repository home](../)
+
 For a player targeting New 3DS, start here. The stock module decoded AVC at 1920 × 1080 and handled VP6, VP8 and a lossy WebP payload. None of those tests required the independent decoder module. [MVC took a different path](independent.md).
 
 These are lab recipes for bounded inputs. Names below follow the recovered [libctru-mvd client](https://github.com/TuxSH/mvd-investigation/tree/c9c5c9868a5b42f7d5d81bec02081d99529d2a39/libctru-mvd). The lab built that client separately. Check its header against the [research manifest](inputs.sha256) before using the signatures. A standard libctru installation may lack these entry points. The matched AVC lab issued the equivalent service requests directly. The snippets show call order and are not a complete 3DS application.
@@ -48,7 +50,7 @@ drain MVDSTD_H264NextPicture(true, &picture)
 
 Advance within the original allocation. The progress reply's end_vaddr refers to service scratch storage and must never be dereferenced. For each returned picture validate its ID, coding properties, layout and output address. Read the actual layout even when tiled was requested. See [the padded NV12 and PICA200 recipe](presentation.md) for crop and CRC order.
 
-The 48-picture and 120-picture stock runs gave 20.15/24.13 FPS raster and 28.48/31.86 FPS tiled. The integrated BGR565 configuration added postprocessing to 400 × 224 and measured 24.60/26.11 FPS. These counters cover different output work. See [the measurements](../data/matched-stock.json).
+The 48-picture and 120-picture stock runs gave 20.15/24.13 FPS raster and 28.48/31.86 FPS tiled. The integrated BGR565 configuration added postprocessing to 400 × 224 and measured 24.60/26.11 FPS. These counters cover different output work. See [the measurements](../data/mvd/matched-stock.json).
 
 ## VP6
 

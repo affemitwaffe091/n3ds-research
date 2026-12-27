@@ -1,5 +1,7 @@
 # Independent Hantro G1 experiments
 
+[Guides](./) · [Repository home](../)
+
 The stock service was sufficient for [AVC, VP6, VP8 and lossy WebP](stock-mvd.md). MVC is the example where the independent path made a qualitative difference. These notes describe the measured implementation. They do not include a deployable system module or the third-party SDK.
 
 ## From one IDR to a sequence

@@ -22,8 +22,8 @@ def read(name):
 def main():
     total = 0
     for run, source, count in RUNS:
-        ref = read(source + ".crc.csv")[1:]
-        actual = [r[1:3] for r in read(run + ".csv") if r and r[0] == "frame"]
+        ref = read("reference/" + source + ".crc.csv")[1:]
+        actual = [r[1:3] for r in read("runs/" + run + ".csv") if r and r[0] == "frame"]
         if len(actual) != count or len(ref) != count:
             raise ValueError(f"{run}: expected {count}, got {len(actual)} and {len(ref)}")
         for i, (a, b) in enumerate(zip(actual, ref), 1):

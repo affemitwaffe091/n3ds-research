@@ -1,8 +1,10 @@
 # Codec evidence on the tested New 3DS
 
+[Guides](./) · [Repository home](../)
+
 The measured Hantro G1 ASIC ID was `0x67312398`. These results apply to the specific test streams. Capability bits alone cannot establish successful decoding or the physical absence of circuitry.
 
-See the [stock player proof of concept](player/) for per-revision tests and [frame logs](player/evidence/).
+See the [stock player proof of concept](../player/) for per-revision tests and [frame logs](../player/evidence/).
 
 | Format | Evidence | Limit |
 |---|---|---|
@@ -19,4 +21,4 @@ Evidence summaries come from the lab notes `mvd-remote-lab/RESEARCH.md`, `codec-
 
 ## Implementation notes
 
-See [stock AVC, VP6, VP8 and WebP](docs/stock-mvd.md), [independent MVC and other codec trials](docs/independent.md) and [tiled output](docs/presentation.md). [Additional source hashes](docs/inputs.sha256) identify the implementations and reports reviewed for these guides. The later legacy-codec-probe result supersedes the earlier MPEG-4 entry that recorded no submission.
+See [stock AVC, VP6, VP8 and WebP](stock-mvd.md), [independent MVC and other codec trials](independent.md) and [tiled output](presentation.md). [Additional source hashes](inputs.sha256) identify the implementations and reports reviewed for these guides. The later legacy-codec-probe result supersedes the earlier MPEG-4 entry that recorded no submission.

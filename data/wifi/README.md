@@ -1,5 +1,7 @@
 # Wi-Fi interference on New 3DS
 
+[Measurement index](../) · [Repository home](../../)
+
 These are separate controlled LAN experiments. The hybrid CPU pressure is synthetic. The results cannot be combined directly with the display benchmarks.
 
 - [Qualified runs](qualified.csv) and [controls](controls.csv) record MVD operation times and application delivery rates. Compare actual rates during decode. A matched flag describes the rate criterion. Controls include idle and worker-only cases.

@@ -1,5 +1,7 @@
 # Native NV12 to the New 3DS display
 
+[Guides](./) · [Repository home](../)
+
 The MVD reconstructs the full 1920 × 1080 picture. The screen test samples that surface at 800 × 224 inside an 800 × 240 target, or 400 × 224 in normal mode. This is spatial sampling for display. It does not discard B pictures or omit coded residuals.
 
 ## Recover the visible NV12 bytes
@@ -13,7 +15,7 @@ def offset(x, y, pitch=1920):
     return (y // 4) * pitch * 4 + (x // 8) * 32 + (y % 4) * 8 + x % 8
 ```
 
-For linear output use `y*pitch+x`. For either layout take 1,080 Y rows followed by 540 UV rows in raster order and compute CRC32 over these 3,110,400 visible bytes. Exclude motion vectors, padding and guards. The archived [CRC rows](../data/r131-verification.csv) are in display order with decode identity preserved.
+For linear output use `y*pitch+x`. For either layout take 1,080 Y rows followed by 540 UV rows in raster order and compute CRC32 over these 3,110,400 visible bytes. Exclude motion vectors, padding and guards. The archived [CRC rows](../data/mvd/r131-verification.csv) are in display order with decode identity preserved.
 
 ## Direct PICA200 sampling in r131
 
@@ -40,4 +42,4 @@ Clamp each channel to 0–255. For the unflipped capture the rotated framebuffer
 - Run `python3 tools/test_layout.py` from the repository root. This checks host address calculations for every visible sample at both widths using generated data. It does not run the shader.
 - With a single captured padded Y+UV surface, run `python3 tools/mvd_layout.py detile frame.bin visible.nv12`. The tool prints CRC32. For the VP6 AVI captures use `python3 tools/mvd_layout.py flip-vp6 raw.nv12 upright.nv12`.
 - Verify orientation and the wide test pattern. The physical result recorded 799 horizontal transitions and no duplicated pairs. The separate 1,194-frame r131 verification job measured maximum RGB channel error 7/255. Exact NV12 CRCs and approximate RGB conversion are different checks.
-- During timing, overlap completed-picture rendering with subsequent decoding and retain each surface until its last prediction and GPU use. Record wall time independently. The [r131 timing run](../data/wide.csv) reached 26.33 FPS. It did not establish panel cadence, live parsing or sustained 30 FPS with audio and Wi-Fi.
+- During timing, overlap completed-picture rendering with subsequent decoding and retain each surface until its last prediction and GPU use. Record wall time independently. The [r131 timing run](../data/mvd/wide.csv) reached 26.33 FPS. It did not establish panel cadence, live parsing or sustained 30 FPS with audio and Wi-Fi.

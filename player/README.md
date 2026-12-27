@@ -1,5 +1,7 @@
 # Extended MVD Video Player · New 3DS proof of concept
 
+[Repository home](../) · [Evidence index](evidence/) · [Developer guides](../docs/)
+
 [Download the tested CIA, 3DSX and player source](https://github.com/affemitwaffe091/n3ds-research/releases/tag/player-poc-124-v1159) · [Build guide](BUILD-AND-USAGE.md) · [Physical results](TEST-RESULTS.md) · [Frame logs](evidence/)
 
 This fork of [Core-2-Extreme's player](https://github.com/Core-2-Extreme/Video_player_for_3DS/tree/ebf2b9ad08b8a6a6b26945ae84f1ef8dc6a54197) uses Nintendo’s stock MVD service. All video reconstruction in the tested hardware modes runs on MVD. The Ani3DS contribution is a display-sized YUV extractor followed by hardware RGB565 conversion. No replacement MVD module or hybrid frame reconstruction is involved.
@@ -36,4 +38,4 @@ git -C player-src apply --index "$(pwd)/player/extended-mvd.patch"
 git -C player-src write-tree
 ```
 
-Expected tree is `b071d54ef851986ca75064635706998ffc905c59`. Follow [build instructions](BUILD-AND-USAGE.md). The source archive includes upstream dependencies and the upstream updater package. Use the explicitly named release CIA for the proof of concept. See [license](LICENSE), [toolchain and dependency hashes](build-provenance.txt) and [clean build comparison](clean-build-result.txt).
+Expected tree is `b071d54ef851986ca75064635706998ffc905c59`. Follow [build instructions](BUILD-AND-USAGE.md). The source archive includes upstream dependencies and the upstream updater package. Use the explicitly named release CIA for the proof of concept. See [license](LICENSE), [toolchain and dependency hashes](build-info/build-provenance.txt) and [clean build comparison](build-info/clean-build-result.txt).
