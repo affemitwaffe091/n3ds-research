@@ -32,3 +32,9 @@ python3 verify.py
 This checks the archived frame records, recomputes benchmark rates and runs generated pixel-layout tests. See [tools](tools/) for individual checks and capture conversion commands.
 
 The [release](https://github.com/affemitwaffe091/n3ds-research/releases/tag/player-poc-124-v1159) contains the tested CIA, a compiled 3DSX and the complete player source in `source.tar.gz`. The repository tracks the patch and evidence. Original video, system software and private operational logs are excluded.
+
+## Extended research archive
+
+[Hardware](docs/hardware/) · [MVD IPC](docs/ipc/) · [Hybrid decoding](docs/hybrid-decoding/) · [Memory](docs/memory/) · [Networking](docs/networking/) · [Research implementations](research/).
+
+[Archive coverage and limitations](docs/archive-coverage.md).

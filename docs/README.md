@@ -13,3 +13,9 @@ Start with the [codec evidence table](codecs.md) to check which path was tested 
 For an application using the original service, follow the first guide and compare your output with the [host utilities](../tools/). The [player patch](../player/extended-mvd.patch) is the integration example. Its compact path extracts display-sized YUV and uses the MVD postprocessor. The direct PICA200 renderer belongs to the separate independent-driver experiment.
 
 [Source fingerprints](inputs.sha256) identify the local research files behind these notes. They are separate from the [release checksums](../player/SHA256SUMS).
+
+## Extended archive
+
+[Hardware and fuse evidence](hardware/) · [33-command IPC inventory](ipc/) · [Hybrid decoder](hybrid-decoding/) · [Memory and contention](memory/) · [Networking](networking/) · [Source implementations](../research/) · [Archive input fingerprints](archive-inputs.sha256).
+
+[Archive coverage and limitations](archive-coverage.md).

@@ -13,3 +13,7 @@
 Hardware FPS measures decoder work. Wall FPS includes the measured pipeline. Submission rate measures frames handed to presentation. None alone establishes LCD refresh cadence or audible synchronization.
 
 Compare runs with the same input, output dimensions and verification mode. Use the [source manifest](sources.sha256) to identify the original local inputs. It records provenance rather than hashes of the exported tables.
+
+## Extended archive
+
+[Codec records](codecs/) · [Hardware](hardware/) · [Additional presentation](presentation/) · [Hybrid](hybrid/) · [Memory](memory/) · [Wi-Fi](wifi/). The [archive provenance manifest](archive-provenance.json) records original and archived SHA-256, with transformations noted.

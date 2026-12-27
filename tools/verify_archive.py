@@ -1,0 +1,80 @@
+"""Offline integrity and structural checks for the curated research archive."""
+import csv
+import hashlib
+import json
+from pathlib import Path
+import re
+from urllib.parse import unquote, urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+def read_json(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+manifest = read_json(ROOT / "data/archive-provenance.json")
+seen = set()
+for item in manifest:
+    name = item["archived"]
+    path = (ROOT / name).resolve()
+    require(ROOT in path.parents and path.is_file(), f"Missing or unsafe archive path: {name}")
+    require(name not in seen, f"Duplicate manifest path: {name}")
+    seen.add(name)
+    for key in ("original_sha256", "archived_sha256"):
+        require(re.fullmatch(r"[a-f0-9]{64}", item[key]), f"Invalid digest: {name}")
+    require(digest(path) == item["archived_sha256"], f"Checksum mismatch: {name}")
+    require(item["transformation"] != "none" or item["original_sha256"] == item["archived_sha256"], f"Unrecorded transformation: {name}")
+
+json_count = csv_count = row_count = 0
+for path in sorted((ROOT / "data").rglob("*")):
+    if path.suffix == ".json":
+        read_json(path)
+        json_count += 1
+    elif path.suffix == ".csv":
+        with path.open(newline="", encoding="utf-8-sig") as file:
+            rows = csv.reader(file)
+            header = next(rows)
+            require(bool(header) and len(set(header)) == len(header), f"Invalid header: {path}")
+            for number, row in enumerate(rows, 2):
+                require(len(row) == len(header), f"Column count at {path}:{number}")
+                row_count += 1
+        csv_count += 1
+
+for codec in ("h263", "sorenson", "mpeg4"):
+    result = read_json(ROOT / f"data/codecs/legacy/{codec}-physical-error.json")
+    require(result["submitted"] is True and result["status"] == "0x10100" and result["polls"] == 1 and result["output_changed_bytes"] == 0, f"Legacy evidence mismatch: {codec}")
+hevc = read_json(ROOT / "data/codecs/expansion/hevc-admission.json")
+require(hevc["admission"] == "G1_NOT_G2" and hevc["submitted"] == "0", "HEVC admission mismatch")
+mvc = read_json(ROOT / "data/codecs/mvc/dependent-comparison.json")
+require(mvc["bytes"] == 460800 and mvc["mismatch_bytes"] == 0 and mvc["full_reference_unchanged"], "MVC comparison mismatch")
+trace = read_json(ROOT / "data/hybrid/r157-trace-guards/trace.json")
+require(len(trace["rows"]) == 6455 and len(trace["hold_context"]) == 62, "r157 trace counts mismatch")
+require(all(isinstance(row["serial"], int) for row in trace["rows"]), "r157 picture ordinal missing")
+
+links = 0
+for path in sorted(ROOT.rglob("*.md")):
+    if ".git" in path.parts:
+        continue
+    body = re.sub(r"```.*?```", "", path.read_text(encoding="utf-8"), flags=re.S)
+    for match in re.finditer(r"\[[^\]\n]+\]\(([^)\s]+)\)", body):
+        target = urlsplit(match.group(1))
+        if target.scheme or target.netloc:
+            continue
+        dest = (path.parent / unquote(target.path)).resolve() if target.path else path
+        require(dest == ROOT or ROOT in dest.parents, f"Link escapes archive: {path}")
+        require(dest.exists(), f"Broken relative link: {path.relative_to(ROOT)} -> {match.group(1)}")
+        if target.fragment:
+            if dest.is_dir():
+                dest = dest / "README.md"
+            if dest.suffix == ".md":
+                headings = re.findall(r"^#{1,6}\s+(.+)$", dest.read_text(encoding="utf-8"), re.M)
+                anchors = {re.sub(r"[^\w\- ]", "", h.lower()).replace(" ", "-") for h in headings}
+                require(unquote(target.fragment) in anchors, f"Missing heading anchor: {match.group(1)}")
+        links += 1
+print(f"Verified {len(seen)} imported files, {json_count} JSON documents, {csv_count} CSV tables ({row_count} rows), {links} relative Markdown links.")
+print("Legacy codec, HEVC admission, MVC and r157 trace assertions passed.")
