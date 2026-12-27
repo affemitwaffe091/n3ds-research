@@ -1,0 +1,12 @@
+{
+  "backend": "managed Nintendo MVD",
+  "sessions": 3,
+  "partial_disconnects": 1,
+  "calls": 101,
+  "jobs": 2,
+  "output_bytes_each": 6144,
+  "mismatch_bytes_each": 0,
+  "unregister": 0,
+  "independent": false,
+  "cross_process": false
+}

@@ -1,0 +1,29 @@
+{
+  "Y": {
+    "raw_bytes": 2088960,
+    "texture_capacity_bytes": 2097152,
+    "extra_mapped_bytes": 8192,
+    "checked_samples": 130560,
+    "mismatches": 0,
+    "byte_lanes": [
+      2
+    ],
+    "max_sample_offset": 2088950,
+    "naive_horizontal_contiguous_segments": 65280,
+    "max_segment": 2
+  },
+  "UV": {
+    "raw_bytes": 1044480,
+    "texture_capacity_bytes": 1048576,
+    "extra_mapped_bytes": 4096,
+    "checked_samples": 65280,
+    "mismatches": 0,
+    "byte_lanes": [
+      0,
+      1
+    ],
+    "max_sample_offset": 1044469,
+    "naive_horizontal_contiguous_segments": 32640,
+    "max_segment": 1
+  }
+}

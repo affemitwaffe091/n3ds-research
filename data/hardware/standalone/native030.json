@@ -1,0 +1,12 @@
+{
+  "step": "0x50",
+  "g1_id": "0x67312398",
+  "status": "0x1100",
+  "mismatch_bytes": 0,
+  "guard_ok": 1,
+  "comparison_bytes": 6144,
+  "test": "single 64x64 H264 IDR NV12",
+  "sd_readback_equal": true,
+  "ffmpeg_regenerated_equal": true,
+  "scope": "On-device comparison; no raw output dump, no retry or multi-job validation"
+}

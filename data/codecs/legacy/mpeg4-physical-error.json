@@ -1,0 +1,16 @@
+{
+  "fixture": "mpeg4-simple-64x64",
+  "submitted": true,
+  "state": 4,
+  "job": 1,
+  "result": 8,
+  "hardware_result": 5,
+  "status": "0x10100",
+  "phase": 2,
+  "polls": 1,
+  "output_changed_bytes": 0,
+  "visible_mismatches": 6134,
+  "fuse": "0x8516ffff",
+  "conclusion": "hardware error on first status poll; no successful decode; fuse enforcement plausible but not uniquely established by this transaction",
+  "recovery": "quarantined; no reset, acknowledge, release, or subsequent submission"
+}

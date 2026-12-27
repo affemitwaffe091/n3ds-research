@@ -1,0 +1,10 @@
+{
+  "fixture": "mpeg4",
+  "status": "0x10100",
+  "polls": 1,
+  "phase": 2,
+  "hardware_result": 5,
+  "output_changed_bytes": 0,
+  "state": 4,
+  "sdk_register_image": true
+}

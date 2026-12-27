@@ -1,0 +1,10 @@
+{
+  "codec": "HEVC Main 64x64",
+  "fixture_bytes": "3067",
+  "registered": "1",
+  "registration_rc": "00000000",
+  "transport": "00000000 header=00010300 result=00000000 magic=47310450",
+  "asic": "67312398 status=00000000 synth1=07b4af80 synth2=c09a0000 fuse=8516ffff",
+  "admission": "G1_NOT_G2",
+  "submitted": "0"
+}

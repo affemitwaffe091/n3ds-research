@@ -1,0 +1,37 @@
+{
+  "40": {
+    "matches": 17534,
+    "eligible": 42451,
+    "distinct_base": 2072,
+    "storage_lower_bound_bytes": 876000,
+    "draw_groups": 20
+  },
+  "80": {
+    "matches": 16021,
+    "eligible": 40221,
+    "distinct_base": 3806,
+    "storage_lower_bound_bytes": 924416,
+    "draw_groups": 10
+  },
+  "160": {
+    "matches": 13413,
+    "eligible": 35754,
+    "distinct_base": 6170,
+    "storage_lower_bound_bytes": 1007872,
+    "draw_groups": 5
+  },
+  "200": {
+    "matches": 12406,
+    "eligible": 33514,
+    "distinct_base": 7082,
+    "storage_lower_bound_bytes": 1040096,
+    "draw_groups": 4
+  },
+  "400": {
+    "matches": 7928,
+    "eligible": 22347,
+    "distinct_base": 7928,
+    "storage_lower_bound_bytes": 1183392,
+    "draw_groups": 2
+  }
+}

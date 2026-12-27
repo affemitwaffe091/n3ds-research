@@ -1,0 +1,13 @@
+.constf norm(0.00390625,0,0,0)
+.out outpos position
+.out outclr color
+.entry vmain
+.proc vmain
+ mov outpos, v0
+ mov r0.x, v5.zzzz
+ mov r0.y, v6.zzzz
+ mov r0.z, v6.xxxx
+ mov r0.w, v6.yyyy
+ mul outclr, norm.xxxx, r0
+ end
+.end

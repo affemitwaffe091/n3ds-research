@@ -1,0 +1,146 @@
+{
+  "mpeg4": {
+    "differences": [
+      {
+        "register": 2,
+        "old": "0xf80110",
+        "sdk": "0xf80510"
+      },
+      {
+        "register": 13,
+        "old": "0x21008000",
+        "sdk": "0x21010000"
+      },
+      {
+        "register": 14,
+        "old": "0x21010000",
+        "sdk": "0x0"
+      },
+      {
+        "register": 15,
+        "old": "0x21010000",
+        "sdk": "0x0"
+      },
+      {
+        "register": 40,
+        "old": "0x21018000",
+        "sdk": "0x21017000"
+      },
+      {
+        "register": 41,
+        "old": "0x21019000",
+        "sdk": "0x21016000"
+      },
+      {
+        "register": 55,
+        "old": "0x0",
+        "sdk": "0x8"
+      }
+    ],
+    "header_fields_exact": true,
+    "sdk_buffer_addresses": [
+      "0x21001038",
+      "0x21010000",
+      "0x0",
+      "0x0",
+      "0x21017000",
+      "0x21016000"
+    ]
+  },
+  "sorenson": {
+    "differences": [
+      {
+        "register": 2,
+        "old": "0xf80110",
+        "sdk": "0xf80510"
+      },
+      {
+        "register": 13,
+        "old": "0x21008000",
+        "sdk": "0x21010000"
+      },
+      {
+        "register": 14,
+        "old": "0x21010000",
+        "sdk": "0x0"
+      },
+      {
+        "register": 15,
+        "old": "0x21010000",
+        "sdk": "0x0"
+      },
+      {
+        "register": 40,
+        "old": "0x21018000",
+        "sdk": "0x21017000"
+      },
+      {
+        "register": 41,
+        "old": "0x21019000",
+        "sdk": "0x21016000"
+      },
+      {
+        "register": 55,
+        "old": "0x0",
+        "sdk": "0x8"
+      }
+    ],
+    "header_fields_exact": true,
+    "sdk_buffer_addresses": [
+      "0x21001000",
+      "0x21010000",
+      "0x0",
+      "0x0",
+      "0x21017000",
+      "0x21016000"
+    ]
+  },
+  "h263": {
+    "differences": [
+      {
+        "register": 2,
+        "old": "0xf80110",
+        "sdk": "0xf80510"
+      },
+      {
+        "register": 13,
+        "old": "0x21008000",
+        "sdk": "0x21010000"
+      },
+      {
+        "register": 14,
+        "old": "0x21010000",
+        "sdk": "0x0"
+      },
+      {
+        "register": 15,
+        "old": "0x21010000",
+        "sdk": "0x0"
+      },
+      {
+        "register": 40,
+        "old": "0x21018000",
+        "sdk": "0x21020000"
+      },
+      {
+        "register": 41,
+        "old": "0x21019000",
+        "sdk": "0x2101f000"
+      },
+      {
+        "register": 55,
+        "old": "0x0",
+        "sdk": "0x8"
+      }
+    ],
+    "header_fields_exact": true,
+    "sdk_buffer_addresses": [
+      "0x21001000",
+      "0x21010000",
+      "0x0",
+      "0x0",
+      "0x21020000",
+      "0x2101f000"
+    ]
+  }
+}

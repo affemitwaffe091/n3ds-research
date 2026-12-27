@@ -1,0 +1,10 @@
+{
+  "width": 400,
+  "height": 240,
+  "active": 89600,
+  "transitions": 399,
+  "duplicated_pairs": 0,
+  "border_bad": 0,
+  "transfer_bad": 0,
+  "max_rgb_error": 4
+}

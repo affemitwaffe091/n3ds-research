@@ -1,0 +1,12 @@
+{
+  "fixture": "sorenson-64x64",
+  "submitted": true,
+  "status": "0x10100",
+  "polls": 1,
+  "phase": 2,
+  "hardware_result": 5,
+  "output_changed_bytes": 0,
+  "state": 4,
+  "fuse_before": "0x8516ffff",
+  "output_sha256": "08e5fc6affaa9df83e018cb00d26238baf32b36a8ca98396f5eee1997c7edbc7"
+}

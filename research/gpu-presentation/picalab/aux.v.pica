@@ -1,0 +1,9 @@
+.out outpos position
+.out outclr color
+.out outuv texcoord0
+.proc main
+ mov outpos, v0
+ mov outclr, v1
+ mov outuv, v1
+ end
+.end

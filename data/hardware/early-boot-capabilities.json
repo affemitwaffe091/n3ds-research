@@ -1,0 +1,16 @@
+{
+  "source": "[operational reference omitted]",
+  "step": "0x40",
+  "pdn_after_mode": 1,
+  "asic_id": "0x67312398",
+  "status": "0x00000000",
+  "synth1": "0x07b4af80",
+  "synth2": "0xc09a0000",
+  "decoder_fuse": "0x8516ffff",
+  "pp_synth": "0xff874780",
+  "pp_fuse": "0xffffffff",
+  "soc_mode": 1,
+  "firm_sha256": "5d1c33163c5fdf0f364186dd404103abba612587199a8d4b59dfcad6d9e8983a",
+  "operator_reports_normal_boot_reachable": true,
+  "scope": "Early Luma chainload after ordinary LGR2 mode entry, before Nintendo OS; not before BootROM or earlier boot stages."
+}

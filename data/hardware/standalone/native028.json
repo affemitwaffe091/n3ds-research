@@ -1,0 +1,14 @@
+{
+  "step": "0x40",
+  "mode_before": 0,
+  "pdn_before": 0,
+  "pdn_after_lgr_cnt": 0,
+  "ack": "0x8001",
+  "mode_after": 1,
+  "lgr_cnt": "0x101",
+  "pdn_after_mode": 1,
+  "g1_id": "0x67312398",
+  "status": 0,
+  "normal_boot_user_confirmed": true,
+  "dma_started": false
+}

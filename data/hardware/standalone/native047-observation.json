@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-26",
+  "fixture": "64x64 H.264 IDR",
+  "step": "0x50",
+  "asic_id": "0x67312398",
+  "completion_status": "0x1100",
+  "mismatch_bytes": 0,
+  "comparison_bytes": 6144,
+  "guard_ok": true,
+  "stable_samples": 64,
+  "manual_wait_interval": "operator-controlled; duration not independently timed",
+  "experimental_override_absent": true,
+  "firm_sha256": "ba33cc19262cb48dd9ea2fd279fdc841ad6b85d65e29063e9d275fa8eaff6c01",
+  "baseline_entries": 63,
+  "baseline_discrepancies": [],
+  "scope": "Single successful hardware decode; repeated observation of the completed job, not repeated decoding, reset recovery or proof of outstanding DMA drainage. No MVC decode."
+}

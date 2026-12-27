@@ -1,0 +1,24 @@
+{
+  "fuse": "0x8516ffff",
+  "capability_reports_identical": true,
+  "controls": [
+    {
+      "codec": "avc",
+      "bytes": 6144,
+      "mismatches": 0,
+      "status": "0x1100",
+      "polls": 4,
+      "integrity": 7,
+      "sha256": "f62d1f59d5c880d9b2959f2930832ef3df9c46f088f848b0c10a7f84f6aac5d5"
+    },
+    {
+      "codec": "vp8",
+      "bytes": 6144,
+      "mismatches": 0,
+      "status": "0x1100",
+      "polls": 4,
+      "integrity": 7,
+      "sha256": "f77dcc0c7bb1c6e172f716d2a97e443a7087c8ecc12e52f1cb2f5fd993586af5"
+    }
+  ]
+}

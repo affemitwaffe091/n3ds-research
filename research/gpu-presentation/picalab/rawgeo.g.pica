@@ -1,0 +1,35 @@
+.gsh point c0
+.constf dims(0.0625,0,0,0)
+.out outpos position
+.out outclr color
+.entry gmain
+.proc gmain
+ add r1, dims.xyzw, v0
+ add r2, dims.yxzw, v0
+ add r3, dims.yxzw, r1
+ setemit 0
+ mov outpos, v0
+ mov outclr, v1
+ emit
+ setemit 1
+ mov outpos, r1
+ mov outclr, v1
+ emit
+ setemit 2, prim
+ mov outpos, r2
+ mov outclr, v1
+ emit
+ setemit 0
+ mov outpos, r1
+ mov outclr, v1
+ emit
+ setemit 1
+ mov outpos, r3
+ mov outclr, v1
+ emit
+ setemit 2, prim
+ mov outpos, r2
+ mov outclr, v1
+ emit
+ end
+.end

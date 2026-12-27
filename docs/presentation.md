@@ -43,3 +43,16 @@ Clamp each channel to 0–255. For the unflipped capture the rotated framebuffer
 - With a single captured padded Y+UV surface, run `python3 tools/mvd_layout.py detile frame.bin visible.nv12`. The tool prints CRC32. For the VP6 AVI captures use `python3 tools/mvd_layout.py flip-vp6 raw.nv12 upright.nv12`.
 - Verify orientation and the wide test pattern. The physical result recorded 799 horizontal transitions and no duplicated pairs. The separate 1,194-frame r131 verification job measured maximum RGB channel error 7/255. Exact NV12 CRCs and approximate RGB conversion are different checks.
 - During timing, overlap completed-picture rendering with subsequent decoding and retain each surface until its last prediction and GPU use. Record wall time independently. The [r131 timing run](../data/mvd/wide.csv) reached 26.33 FPS. It did not establish panel cadence, live parsing or sustained 30 FPS with audio and Wi-Fi.
+
+
+## Later independent renderer and negative controls
+
+Direct GPU v2 sampled 268,800 Y/U/V values exactly at 400×224. BT.601 limited-range RGB MAE 0.74818/255, maximum 6; conversion 10.550 ms. Initial float mesh had mapping mismatches; compact short-indexed attempt produced black output and its roughly 5 ms timing is invalid. Y2R padded receive-gap passed sampled YUV and guard checks with RGB565 quantization error at most 1, but CPU extraction cost 14.80/22.11 ms (400/800 wide), plus 5.23/7.24 ms Y2R.
+
+Float-indexed v4 renderer: 89,912 vertices, 176.132 ms one-time mesh generation and 9.677 ms repeated conversion plus 1.5298 ms LCD submission/fence. Repeated draws of one decoded picture, not concurrent full playback. Final picture CRC matched; LCD screenshot not pixel-wise oracle.
+
+Wide revisions r128–r139 explored luma aliases, dual display width, 16-byte indexed controls, geometry shader 32-byte rectangles, VRAM geometry, reusable strips and emitter variants. r132/r135 stock prototypes added actual RGB565-to-LCD rendering and pixel checks. Independent producer and renderer overlap: do not sum overlapping time counters. r131 schedule benchmark excludes audio and networking, and its 800-wide MVD interval already exceeds the 30 Hz budget.
+
+Matched 48/120-picture stock tiled wall rates 28.4780/31.8643 FPS; independent tiled 30.0345/32.1624 FPS. Arena placement and instrumentation differ. Layout gain versus raster is much larger than observed stock/independent gap; no proof of independent-driver speed advantage in full playback.
+
+[Additional presentation data](../data/presentation/) · [Hardware/reference-buffer guide](hardware/).

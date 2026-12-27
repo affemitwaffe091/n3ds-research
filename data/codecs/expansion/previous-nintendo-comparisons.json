@@ -1,0 +1,54 @@
+{
+  "vp6-0": {
+    "codec": "vp6-0",
+    "reported_backend": "nintendo",
+    "expected_bytes": 921600,
+    "actual_bytes": 921600,
+    "differing_overlap_bytes": 0,
+    "missing_or_extra_bytes": 0,
+    "maximum_overlap_error": 0,
+    "first_mismatch": null,
+    "exact": true,
+    "expected_sha256": "b53adc83dfb6ae652ebacea641e4f4c4b26d4f2f900f5b1aed1cceb954f6d4c5",
+    "actual_sha256": "b53adc83dfb6ae652ebacea641e4f4c4b26d4f2f900f5b1aed1cceb954f6d4c5"
+  },
+  "vp6-1": {
+    "codec": "vp6-1",
+    "reported_backend": "nintendo",
+    "expected_bytes": 921600,
+    "actual_bytes": 921600,
+    "differing_overlap_bytes": 0,
+    "missing_or_extra_bytes": 0,
+    "maximum_overlap_error": 0,
+    "first_mismatch": null,
+    "exact": true,
+    "expected_sha256": "8750319b78d8d1ed5640d1817822e59e3c7dcf0b79f99de68bee6384befc030b",
+    "actual_sha256": "8750319b78d8d1ed5640d1817822e59e3c7dcf0b79f99de68bee6384befc030b"
+  },
+  "vp8": {
+    "codec": "vp8",
+    "reported_backend": "nintendo",
+    "expected_bytes": 49152,
+    "actual_bytes": 49152,
+    "differing_overlap_bytes": 0,
+    "missing_or_extra_bytes": 0,
+    "maximum_overlap_error": 0,
+    "first_mismatch": null,
+    "exact": true,
+    "expected_sha256": "c4695c091daef5f6b2b59a3515dcdf2cac2401081dcd647b1ae61df485736c9e",
+    "actual_sha256": "c4695c091daef5f6b2b59a3515dcdf2cac2401081dcd647b1ae61df485736c9e"
+  },
+  "webp": {
+    "codec": "webp",
+    "reported_backend": "nintendo",
+    "expected_bytes": 6144,
+    "actual_bytes": 6144,
+    "differing_overlap_bytes": 0,
+    "missing_or_extra_bytes": 0,
+    "maximum_overlap_error": 0,
+    "first_mismatch": null,
+    "exact": true,
+    "expected_sha256": "efb9264db9eb1610cc7e83dd1433df744935b1572a891c8da2f93bf5656c6454",
+    "actual_sha256": "efb9264db9eb1610cc7e83dd1433df744935b1572a891c8da2f93bf5656c6454"
+  }
+}

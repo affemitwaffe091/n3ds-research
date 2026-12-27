@@ -1,0 +1,12 @@
+{
+  "step": "0x59",
+  "passed": 0,
+  "display_job": 1,
+  "status": 0,
+  "ticks": 0,
+  "polls": 0,
+  "byte_errors_displayed": 0,
+  "ack_status_displayed": 0,
+  "integrity_ok_displayed": 0,
+  "diagnosis": "Initial timer enable-bit guard at check.c:122 triggered before entering the job loop. Later timer failures would show initialized diagnostic sentinel words or nonzero poll count. UI shows job 1 when no job record exists. No decode submitted; pixel comparison not performed. Timer ownership and current control word not recorded."
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "name": "identity",
+    "input": [
+      0.125,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "expected": [
+      32,
+      64,
+      128,
+      192
+    ],
+    "id": 1936179198,
+    "actual": [
+      32,
+      64,
+      128,
+      192
+    ],
+    "center_match_pixels": 4096,
+    "total_pixels": 4096,
+    "error": 0,
+    "wall_ms": 28.022,
+    "ok": true
+  },
+  {
+    "name": "swizzle",
+    "input": [
+      0.125,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "expected": [
+      192,
+      128,
+      64,
+      32
+    ],
+    "id": 378938169,
+    "actual": [
+      192,
+      128,
+      64,
+      32
+    ],
+    "center_match_pixels": 4096,
+    "total_pixels": 4096,
+    "error": 0,
+    "wall_ms": 25.3637,
+    "ok": true
+  },
+  {
+    "name": "polynomial",
+    "input": [
+      0.125,
+      0.25,
+      0.5,
+      0.5
+    ],
+    "expected": [
+      36,
+      80,
+      192,
+      192
+    ],
+    "id": 1563951168,
+    "actual": [
+      36,
+      80,
+      192,
+      192
+    ],
+    "center_match_pixels": 4096,
+    "total_pixels": 4096,
+    "error": 0,
+    "wall_ms": 32.8489,
+    "ok": true
+  },
+  {
+    "name": "dot3",
+    "input": [
+      0.125,
+      0.25,
+      0.5,
+      0.25
+    ],
+    "expected": [
+      84,
+      84,
+      84,
+      84
+    ],
+    "id": 581390553,
+    "actual": [
+      84,
+      84,
+      84,
+      84
+    ],
+    "center_match_pixels": 4096,
+    "total_pixels": 4096,
+    "error": 0,
+    "wall_ms": 31.8979,
+    "ok": true
+  },
+  {
+    "name": "reciprocal",
+    "input": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "id": 1251888138,
+    "actual": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "center_match_pixels": 4096,
+    "total_pixels": 4096,
+    "error": 0,
+    "wall_ms": 24.5871,
+    "ok": true
+  },
+  {
+    "name": "reciprocal_sqrt",
+    "input": [
+      16,
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "id": 599103336,
+    "actual": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "center_match_pixels": 4096,
+    "total_pixels": 4096,
+    "error": 0,
+    "wall_ms": 23.2694,
+    "ok": true
+  },
+  {
+    "name": "exp2",
+    "input": [
+      -2,
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "id": 1444594251,
+    "actual": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "center_match_pixels": 4096,
+    "total_pixels": 4096,
+    "error": 0,
+    "wall_ms": 24.5358,
+    "ok": true
+  },
+  {
+    "name": "log2",
+    "input": [
+      1.4142135623730951,
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      128,
+      128,
+      128,
+      128
+    ],
+    "id": 1815374487,
+    "actual": [
+      128,
+      128,
+      128,
+      128
+    ],
+    "center_match_pixels": 4096,
+    "total_pixels": 4096,
+    "error": 0,
+    "wall_ms": 27.5013,
+    "ok": true
+  },
+  {
+    "name": "fraction",
+    "input": [
+      -1.25,
+      2.25,
+      0.5,
+      -0.125
+    ],
+    "expected": [
+      192,
+      64,
+      128,
+      224
+    ],
+    "id": 163775066,
+    "actual": [
+      192,
+      64,
+      128,
+      224
+    ],
+    "center_match_pixels": 4096,
+    "total_pixels": 4096,
+    "error": 0,
+    "wall_ms": 30.9342,
+    "ok": true
+  },
+  {
+    "name": "threshold",
+    "input": [
+      0.125,
+      0.5,
+      0.25,
+      0.75
+    ],
+    "expected": [
+      0,
+      255,
+      0,
+      255
+    ],
+    "id": 1737808411,
+    "actual": [
+      0,
+      255,
+      0,
+      255
+    ],
+    "center_match_pixels": 4096,
+    "total_pixels": 4096,
+    "error": 0,
+    "wall_ms": 26.7394,
+    "ok": true
+  },
+  {
+    "name": "relu",
+    "input": [
+      0,
+      -0.25,
+      0.25,
+      0.75
+    ],
+    "expected": [
+      0,
+      0,
+      64,
+      192
+    ],
+    "id": 283949543,
+    "actual": [
+      0,
+      0,
+      64,
+      192
+    ],
+    "center_match_pixels": 4096,
+    "total_pixels": 4096,
+    "error": 0,
+    "wall_ms": 28.1807,
+    "ok": true
+  },
+  {
+    "name": "haar_pair",
+    "input": [
+      0.25,
+      0.75,
+      0.125,
+      0.5
+    ],
+    "expected": [
+      128,
+      80,
+      64,
+      80
+    ],
+    "id": 1169332010,
+    "actual": [
+      128,
+      80,
+      64,
+      80
+    ],
+    "center_match_pixels": 4096,
+    "total_pixels": 4096,
+    "error": 0,
+    "wall_ms": 25.6109,
+    "ok": true
+  }
+]

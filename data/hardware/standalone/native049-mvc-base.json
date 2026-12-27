@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-26",
+  "fixture": "MVC fixture AVC-compatible first base IDR",
+  "step": "0x50",
+  "asic_id": "0x67312398",
+  "completion": "0x1100",
+  "polls": 13327,
+  "visible_bytes_compared": 460800,
+  "mismatch_bytes": 0,
+  "guards_ok": true,
+  "inputs_ok": true,
+  "aux_ok": true,
+  "ack_status": 0,
+  "full_reference_stable": true,
+  "reference_allocation_bytes": 537632,
+  "tail_changed_bytes": null,
+  "tail_crc": null,
+  "full_reference_crc": null,
+  "scope": "On-device base-view comparison and stability after ordinary completion. Dependent-view decode not performed. Second diagnostic page not supplied; no raw output or reference snapshot exported. Reference allocation retained during test only, not across reboot. No fault-recovery or MVC reference routing qualification.",
+  "firm_sha256": "de955dc283c41f442125e271cc6e68f674929bd759f6d48f3c737f43ea1c643f",
+  "preserved_files": 53,
+  "baseline_discrepancies": []
+}

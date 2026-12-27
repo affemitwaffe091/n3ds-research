@@ -1,0 +1,30 @@
+{
+  "vp8": {
+    "physical_bytes": 6144,
+    "oracle_bytes": 6144,
+    "mismatch_bytes": 0,
+    "sha256": "f77dcc0c7bb1c6e172f716d2a97e443a7087c8ecc12e52f1cb2f5fd993586af5",
+    "completion": "0x1100",
+    "phase": 7,
+    "polls": 4,
+    "integrity": 7,
+    "original_in_app_mismatch": 1967,
+    "reference_format_correction": "original planar YUV420P vs hardware NV12",
+    "method": "read-only capture from physical service-owned DMA arena after normal completion; state checked before and after",
+    "hardware_mode": "VP8 mode 10 (WebP uses extracted lossy VP8 payload)"
+  },
+  "webp": {
+    "physical_bytes": 6144,
+    "oracle_bytes": 6144,
+    "mismatch_bytes": 0,
+    "sha256": "348854d660ffd036611a5583fb7ee97b75978083e5e40315a5b319c1ae250231",
+    "completion": "0x1100",
+    "phase": 7,
+    "polls": 3,
+    "integrity": 7,
+    "original_in_app_mismatch": 2003,
+    "reference_format_correction": "original planar YUV420P vs hardware NV12",
+    "method": "read-only capture from physical service-owned DMA arena after normal completion; state checked before and after",
+    "hardware_mode": "VP8 mode 10 (WebP uses extracted lossy VP8 payload)"
+  }
+}

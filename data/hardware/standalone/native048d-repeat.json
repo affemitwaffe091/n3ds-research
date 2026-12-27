@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-26",
+  "fixture": "64x64 H264 IDR",
+  "final_step": "0x50",
+  "submitted": 100,
+  "passed": 100,
+  "bytes_per_picture": 6144,
+  "total_compared_bytes": 614400,
+  "mismatch_bytes": 0,
+  "integrity_failures": 0,
+  "alternating_output_regions": 2,
+  "normal_completion_acknowledgment_passed": true,
+  "job_1": {
+    "status": "0x1100",
+    "polls": 350,
+    "timing_available": false,
+    "mismatch_bytes": 0
+  },
+  "evidence_scope": "Photograph of final result, counts interpreted using candidate pass criteria. Raw outputs and per-job records not exported; timing unavailable for displayed job. One fixed supported H264 fixture. Not fault recovery, general playback, or MVC qualification.",
+  "firm_sha256": "245cd8deb5d583760f04a405487c4ab5b4badbfc4a8db001b7f79fbef81f9677",
+  "baseline_checks": {
+    "preserved-baseline.json": {
+      "entries": 63,
+      "discrepancies": []
+    },
+    "v047-preserved.json": {
+      "entries": 31,
+      "discrepancies": []
+    },
+    "v048c-preserved.json": {
+      "entries": 26,
+      "discrepancies": []
+    }
+  }
+}

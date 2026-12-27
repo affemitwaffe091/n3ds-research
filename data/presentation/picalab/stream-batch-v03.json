@@ -1,0 +1,156 @@
+[
+  {
+    "name": "six_tap_axial",
+    "vectors": 1024,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0,
+    "id": 250894831,
+    "ms": 6.7241,
+    "repeats": 8
+  },
+  {
+    "name": "six_tap_diagonal",
+    "vectors": 1024,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0,
+    "id": 885013303,
+    "ms": 8.092,
+    "repeats": 8
+  },
+  {
+    "name": "inverse_1d",
+    "vectors": 1024,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0,
+    "id": 1182122039,
+    "ms": 6.9011,
+    "repeats": 8
+  },
+  {
+    "name": "bipred_average",
+    "vectors": 1024,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0,
+    "id": 1872195211,
+    "ms": 5.9768,
+    "repeats": 8
+  },
+  {
+    "name": "signed_residual",
+    "vectors": 1024,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0,
+    "id": 300653986,
+    "ms": 6.413,
+    "repeats": 8
+  },
+  {
+    "name": "deblock_delta",
+    "vectors": 1024,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0,
+    "id": 1290865093,
+    "ms": 6.1386,
+    "repeats": 8
+  },
+  {
+    "name": "chroma_0_0",
+    "vectors": 128,
+    "pixels": 512,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0,
+    "id": 1687858701,
+    "ms": 0.5322,
+    "repeats": 1
+  },
+  {
+    "name": "chroma_1_3",
+    "vectors": 128,
+    "pixels": 512,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0,
+    "id": 27403448,
+    "ms": 0.5945,
+    "repeats": 1
+  },
+  {
+    "name": "chroma_4_4",
+    "vectors": 128,
+    "pixels": 512,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0,
+    "id": 483456690,
+    "ms": 0.6356,
+    "repeats": 1
+  },
+  {
+    "name": "chroma_7_7",
+    "vectors": 128,
+    "pixels": 512,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0,
+    "id": 1069946782,
+    "ms": 0.6005,
+    "repeats": 1
+  },
+  {
+    "name": "explicit_weighted",
+    "vectors": 1024,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0,
+    "id": 110331720,
+    "ms": 9.5307,
+    "repeats": 8
+  },
+  {
+    "name": "intra_dc16",
+    "vectors": 1024,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0,
+    "id": 1695030047,
+    "ms": 7.4465,
+    "repeats": 8
+  },
+  {
+    "name": "cabac_bypass_bin",
+    "vectors": 1024,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0,
+    "id": 484677469,
+    "ms": 6.3639,
+    "repeats": 8
+  },
+  {
+    "name": "annexb_window",
+    "vectors": 1024,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0,
+    "id": 1331478832,
+    "ms": 6.5175,
+    "repeats": 8
+  }
+]

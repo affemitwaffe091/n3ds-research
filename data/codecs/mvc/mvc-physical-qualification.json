@@ -1,0 +1,56 @@
+{
+  "scope": "Physical fixed 640x480 MVC first anchor, two independent submissions in one module lifetime",
+  "job1": {
+    "fixture": "mvc-dependent",
+    "bytes": 460800,
+    "expected_bytes": 460800,
+    "mismatch_bytes": 0,
+    "output_sha256": "3aa80eac452d14a024f768e56a8cb34b346fe69120a3a121ecb9fa379c1b0cbb",
+    "reference_sha256": "3aa80eac452d14a024f768e56a8cb34b346fe69120a3a121ecb9fa379c1b0cbb",
+    "comparison": "full visible NV12",
+    "physical_provenance": "not verified by this tool",
+    "completion_and_dma_safety": "not verified by this tool",
+    "visible_exact": true,
+    "reference_snapshot_bytes": [
+      537632,
+      537632
+    ],
+    "reference_snapshot_mismatch_bytes": 0,
+    "full_reference_unchanged": true
+  },
+  "job2": {
+    "fixture": "mvc-dependent",
+    "bytes": 460800,
+    "expected_bytes": 460800,
+    "mismatch_bytes": 0,
+    "output_sha256": "3aa80eac452d14a024f768e56a8cb34b346fe69120a3a121ecb9fa379c1b0cbb",
+    "reference_sha256": "3aa80eac452d14a024f768e56a8cb34b346fe69120a3a121ecb9fa379c1b0cbb",
+    "comparison": "full visible NV12",
+    "physical_provenance": "not verified by this tool",
+    "completion_and_dma_safety": "not verified by this tool",
+    "visible_exact": true,
+    "reference_snapshot_bytes": [
+      537632,
+      537632
+    ],
+    "reference_snapshot_mismatch_bytes": 0,
+    "full_reference_unchanged": true
+  },
+  "artifact_sha256": {
+    "service/physical-build/g1lab-physical.cxi": "1d91157b4eaa5531092a72840dfdc87d3e4d2cfd909ceb91199ae27fe5afc911",
+    "app/app-no-auto-export.cia": "0419ba6b4a4a80da763ae656c12e50c1257990e601200ab1bdec621d9c768466",
+    "service/arena.bin": "0fcf4fbe9cf3ad471171dd864141ddaa4105b40a6190631bfd162a5317619246",
+    "service/physical_3ds.c": "1547a540735962f5cf27cdc7fb24f93bd4adcaa3cebc71440053b0c25a12c229",
+    "service/g1_transaction.c": "986a7675180078a6b0f4d0c0f4d2e02ac4184d71a9bf3f736a7f1b248b0b12bb",
+    "service/lab_core.c": "99e8a66b782c8a76e01be1d72bfaadb19e4a699da20ef01c15991e3f3157094b",
+    "preparation/base_config.c": "ff23cdf1a5cb0340ddb6b07207e3b309cafc52c75e8658ab658fbca7275e5970",
+    "preparation/candidate.c": "56ffc1fe10333cd5edce031ca286bba77eabf31c7dce5005f550d32c8f6b5c01",
+    "app/source/independent_lab.c": "1da151d7a959bc3f5f17a28356591b0f8bdd3ed8f6e006b88eec940d8f34f61a"
+  },
+  "limits": [
+    "Fixed fixture only; arbitrary MVC streams and later access units unqualified",
+    "Post-fault DMA drain and unexpected owner termination not qualified",
+    "No performance benchmark"
+  ],
+  "base_reference_matches_base_oracle": true
+}

@@ -1,0 +1,7 @@
+.out outpos position
+.out outcolor color
+.proc main
+ mov outpos, v0
+ mov outcolor, v1
+ end
+.end

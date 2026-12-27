@@ -51,6 +51,8 @@ This establishes a first dependent anchor twice. It leaves sustained stereo play
 
 The independent path tested two 64 × 64 keyframe transactions using the raw VP8 frame and the VP8 payload extracted from WebP. Read the resulting NV12 planes back and compare with FFmpeg NV12. An initial planar YUV420P comparison falsely flagged chroma differences. Both corrected comparisons matched all 6,144 bytes. Dedicated WebP mode on the independent path and independent VP6 were not qualified.
 
-The later legacy-codec-probe recorded a 64 × 64 MPEG-4 Part 2 Simple Profile submission returning 0x00010100 and unchanged output. The job was quarantined. That result cannot distinguish a configuration error from hardware enforcement. H.263 and Sorenson Spark have no successful physical results in these records. VP7 initialization was rejected by the stock service before decode.
+The later legacy-codec-probe recorded a 64 × 64 MPEG-4 Part 2 Simple Profile submission returning 0x00010100 and unchanged output. The job was quarantined. That result cannot distinguish a configuration error from hardware enforcement. H.263 and Sorenson Spark subsequently each returned 0x10100 on the first poll with no output changes. These are physical failures, not merely host preparations. See [legacy records](../data/codecs/legacy/). VP7 initialization was rejected by the stock service before decode.
 
 See [source fingerprints](inputs.sha256) for local evidence identifiers.
+
+[Standalone timeline](hardware/standalone.md) · [Host core](../research/independent-driver/host-core/) · [Hardware data](hardware/).

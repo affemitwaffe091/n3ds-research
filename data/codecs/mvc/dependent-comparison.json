@@ -1,0 +1,18 @@
+{
+  "fixture": "mvc-dependent",
+  "bytes": 460800,
+  "expected_bytes": 460800,
+  "mismatch_bytes": 0,
+  "output_sha256": "3aa80eac452d14a024f768e56a8cb34b346fe69120a3a121ecb9fa379c1b0cbb",
+  "reference_sha256": "3aa80eac452d14a024f768e56a8cb34b346fe69120a3a121ecb9fa379c1b0cbb",
+  "comparison": "full visible NV12",
+  "physical_provenance": "not verified by this tool",
+  "completion_and_dma_safety": "not verified by this tool",
+  "visible_exact": true,
+  "reference_snapshot_bytes": [
+    537632,
+    537632
+  ],
+  "reference_snapshot_mismatch_bytes": 0,
+  "full_reference_unchanged": true
+}

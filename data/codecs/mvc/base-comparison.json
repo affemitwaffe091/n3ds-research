@@ -1,0 +1,18 @@
+{
+  "fixture": "mvc-base",
+  "bytes": 460800,
+  "expected_bytes": 460800,
+  "mismatch_bytes": 0,
+  "output_sha256": "14b194a39fdf3ab05814d029a27040e1d30d6f581dd3e3dd357b4109659cb4a6",
+  "reference_sha256": "14b194a39fdf3ab05814d029a27040e1d30d6f581dd3e3dd357b4109659cb4a6",
+  "comparison": "full visible NV12",
+  "physical_provenance": "not verified by this tool",
+  "completion_and_dma_safety": "not verified by this tool",
+  "visible_exact": true,
+  "reference_snapshot_bytes": [
+    537632,
+    537632
+  ],
+  "reference_snapshot_mismatch_bytes": 0,
+  "full_reference_unchanged": true
+}

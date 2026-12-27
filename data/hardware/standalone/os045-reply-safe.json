@@ -1,0 +1,14 @@
+{
+  "bytes": 6144,
+  "expected_bytes": 6144,
+  "exact": true,
+  "mismatches": 0,
+  "sha256": "f62d1f59d5c880d9b2959f2930832ef3df9c46f088f848b0c10a7f84f6aac5d5",
+  "hardware_status": "0x1100",
+  "elapsed_us": 207,
+  "guard_ok": true,
+  "input_unchanged": true,
+  "scope": "single 64x64 H264 IDR, replacement module, real hardware",
+  "fresh_ffmpeg_exact": true,
+  "fresh_ffmpeg_sha256": "f62d1f59d5c880d9b2959f2930832ef3df9c46f088f848b0c10a7f84f6aac5d5"
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "name": "full4x4_col0",
+    "vectors": 1024,
+    "id": 955868322,
+    "ms": 11.9764,
+    "repeats": 8,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0
+  },
+  {
+    "name": "full4x4_col1",
+    "vectors": 1024,
+    "id": 1477944012,
+    "ms": 12.1042,
+    "repeats": 8,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0
+  },
+  {
+    "name": "full4x4_col2",
+    "vectors": 1024,
+    "id": 396893384,
+    "ms": 11.9308,
+    "repeats": 8,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0
+  },
+  {
+    "name": "full4x4_col3",
+    "vectors": 1024,
+    "id": 1570352064,
+    "ms": 11.9799,
+    "repeats": 8,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0
+  },
+  {
+    "name": "inverse8_1d_half0",
+    "vectors": 1024,
+    "id": 14472794,
+    "ms": 8.9612,
+    "repeats": 8,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0
+  },
+  {
+    "name": "inverse8_1d_half1",
+    "vectors": 1024,
+    "id": 1221347865,
+    "ms": 9.0574,
+    "repeats": 8,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0
+  },
+  {
+    "name": "bt601",
+    "vectors": 1024,
+    "id": 2023758472,
+    "ms": 15.8263,
+    "repeats": 8,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0
+  },
+  {
+    "name": "bt709",
+    "vectors": 1024,
+    "id": 353246287,
+    "ms": 15.9562,
+    "repeats": 8,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "fixture": "avc64",
+  "bytes": 6144,
+  "expected_bytes": 6144,
+  "mismatch_bytes": 0,
+  "output_sha256": "f62d1f59d5c880d9b2959f2930832ef3df9c46f088f848b0c10a7f84f6aac5d5",
+  "reference_sha256": "f62d1f59d5c880d9b2959f2930832ef3df9c46f088f848b0c10a7f84f6aac5d5",
+  "comparison": "full visible NV12",
+  "physical_provenance": "not verified by this tool",
+  "completion_and_dma_safety": "not verified by this tool",
+  "visible_exact": true
+}

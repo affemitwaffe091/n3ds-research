@@ -1,0 +1,46 @@
+[
+  {
+    "name": "cabac_regular_renorm",
+    "vectors": 1024,
+    "id": 470113399,
+    "ms": 16.8574,
+    "repeats": 8,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0
+  },
+  {
+    "name": "exp_golomb_ue16",
+    "vectors": 1024,
+    "id": 630802514,
+    "ms": 11.1167,
+    "repeats": 8,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0
+  },
+  {
+    "name": "motion_median",
+    "vectors": 1024,
+    "id": 1987192120,
+    "ms": 5.6308,
+    "repeats": 8,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0
+  },
+  {
+    "name": "inverse_quant_arithmetic",
+    "vectors": 1024,
+    "id": 1643045343,
+    "ms": 5.7855,
+    "repeats": 8,
+    "pixels": 4096,
+    "errors": 0,
+    "max_error": 0,
+    "above_one": 0
+  }
+]
