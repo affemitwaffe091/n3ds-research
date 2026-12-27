@@ -1,0 +1,6 @@
+Clean build from git archive ed75e38 succeeded
+5d77df086b5fa8ecbcbdd4e539a20f38eef973b55669e5092457f01b64f03e0a  player.cia
+515d99f4765cb8c53aeb5da2dd90efd2cfc5e8a05695f3a503475d083bbe7530  player.3dsx
+Original qualified artifacts:
+09f3ceb4fd1da0f2225af59c7fa950b5ec2b4de7f56889613ce0607603fdbace  extended-mvd-poc-124.cia
+515d99f4765cb8c53aeb5da2dd90efd2cfc5e8a05695f3a503475d083bbe7530  extended-mvd-poc.3dsx

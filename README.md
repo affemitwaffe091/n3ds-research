@@ -4,9 +4,13 @@ Physical measurements of Hantro G1 video decoding, PICA200 presentation and Wi-F
 
 The experiments distinguish decoder operation time, end-to-end rendering throughput and actual playback cadence. A completed GPU job alone cannot establish what appeared at every LCD refresh.
 
-This archive contains curated measurements and analysis. Original video, decoded frames, screenshots, system software, third-party SDK sources, executable builds and device-specific operational logs stay outside the repository.
+This archive contains curated measurements and analysis. Original video, decoded frames, screenshots, system software, third-party SDK sources and device-specific operational logs stay outside this archive. Player binaries are separate release assets.
 
-## What worked
+## [Try the stock MVD player](player/)
+
+[Download the player](https://github.com/affemitwaffe091/n3ds-research/releases/tag/player-poc-124-v1159) or [inspect the seven physical runs](player/TEST-RESULTS.md). The player demonstrated VP6, VP8, lossy WebP and native tiled 1080p AVC through Nintendo’s service. All 7,619 picture CRCs matched across the tested revisions. VP8 reached 24 submissions/s at 720p24. Both 1080p30 verification runs finished below real time. Run `python3 player/verify.py` to check the logs.
+
+## Independent decoder benchmarks
 
 | Test on a New 3DS | Measurement | Scope |
 |---|---:|---|

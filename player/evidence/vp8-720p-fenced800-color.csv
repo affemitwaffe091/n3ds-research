@@ -1,0 +1,12 @@
+mode,3
+converted,1560
+checks,1560
+max_rgb565_channel_steps,1
+failed_stage,0
+last_result,0x00000000
+prep_ms,601.839
+engine_ms,5094.677
+verify_ms,601.702
+presentation_width,800
+presentation_height,224
+scale_ms,6760.166
