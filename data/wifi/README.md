@@ -9,3 +9,5 @@ These are separate controlled LAN experiments. The hybrid CPU pressure is synthe
 - [Network-fed runs](video-system.csv) use a 5,919,344-byte object containing 180 H.264 pictures and an initial 1.5 MiB buffer. Each strategy ran twice. A uses the original transport settings, B optimized persistent HTTPS, C parallel connections, D watermarks and E decoder-aware scheduling. Only E recorded input stalls in this sample. The proxy metrics model presentation and do not measure an LCD.
 
 The network-fed tests verified the downloaded object and sampled picture hashes. Compare input stalls and latency together. A lower decoder time can reflect receiving fewer bytes. Preserve the unmatched runs when reviewing latency spikes. Each file retains original row order and test indices. Host job identifiers are omitted.
+
+[Additional transport and core placement](transport/) · [Per-AU interference](interference/) · [Networking guide](../../docs/networking/).
