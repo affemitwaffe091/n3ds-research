@@ -1,0 +1,116 @@
+[
+  {
+    "fixture": "synthetic48",
+    "mode": "linear",
+    "runs": 2,
+    "frames_per_run": 48,
+    "wall_fps": 20.15552803252884,
+    "decode_ipc_ms": {
+      "mean": 48.921341041666665,
+      "median": 48.13225,
+      "p95": 64.4986,
+      "p99": 65.14325,
+      "max": 65.14325
+    },
+    "run_wall_ms": [
+      2382.0625,
+      2380.8988
+    ],
+    "prep_mean_ms": 0.49317333333333335
+  },
+  {
+    "fixture": "synthetic48",
+    "mode": "tiled",
+    "runs": 2,
+    "frames_per_run": 48,
+    "wall_fps": 28.478022353230354,
+    "decode_ipc_ms": {
+      "mean": 34.428807604166664,
+      "median": 35.973169999999996,
+      "p95": 41.37698,
+      "p99": 59.70971,
+      "max": 59.70971
+    },
+    "run_wall_ms": [
+      1685.468,
+      1685.5526
+    ],
+    "prep_mean_ms": 0.4854984375
+  },
+  {
+    "fixture": "synthetic48",
+    "mode": "RGB565",
+    "runs": 2,
+    "frames_per_run": 48,
+    "wall_fps": 24.597874082611398,
+    "decode_ipc_ms": {
+      "mean": 39.20807791666667,
+      "median": 38.004805,
+      "p95": 44.64092,
+      "p99": 63.23429,
+      "max": 63.23429
+    },
+    "run_wall_ms": [
+      1950.7989,
+      1951.9774
+    ],
+    "prep_mean_ms": 0.49309604166666665
+  },
+  {
+    "fixture": "temporal120",
+    "mode": "linear",
+    "runs": 2,
+    "frames_per_run": 120,
+    "wall_fps": 24.128860662947687,
+    "decode_ipc_ms": {
+      "mean": 40.82722495833333,
+      "median": 48.18697,
+      "p95": 64.0148,
+      "p99": 64.70728,
+      "max": 65.01817
+    },
+    "run_wall_ms": [
+      4973.1348,
+      4973.46
+    ],
+    "prep_mean_ms": 0.421273625
+  },
+  {
+    "fixture": "temporal120",
+    "mode": "tiled",
+    "runs": 2,
+    "frames_per_run": 120,
+    "wall_fps": 31.864314949225676,
+    "decode_ipc_ms": {
+      "mean": 30.771995083333334,
+      "median": 36.113075,
+      "p95": 40.57212,
+      "p99": 41.703,
+      "max": 58.55599
+    },
+    "run_wall_ms": [
+      3757.6676,
+      3774.269
+    ],
+    "prep_mean_ms": 0.4205066666666667
+  },
+  {
+    "fixture": "temporal120",
+    "mode": "RGB565",
+    "runs": 2,
+    "frames_per_run": 120,
+    "wall_fps": 26.111860140699193,
+    "decode_ipc_ms": {
+      "mean": 37.32183679166667,
+      "median": 38.163885,
+      "p95": 43.10266,
+      "p99": 44.87141,
+      "max": 63.5632
+    },
+    "run_wall_ms": [
+      4579.7782,
+      4611.4475
+    ],
+    "prep_mean_ms": 0.42818270833333333
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "verify": {
+    "wall_fps": 3.409082283451489,
+    "hw_fps": 32.64269057964781,
+    "hw_mean_ms": 30.63472962070975,
+    "hw_p95_ms": 35.90039673590563,
+    "hw_max_ms": 79.63929801000668,
+    "gpu_mean_ms": 7.355614416892229,
+    "convert_ms": 5.861563304633073,
+    "lcd_ms": 1.494051112259156,
+    "lease_wait_total_ms": 151.546,
+    "ready_wait_mean_ms": 218.86675891721848,
+    "crc_verified": 120,
+    "rgb_max": 7,
+    "rgb_mae": 0.7516527157738095,
+    "report_elapsed_ms": 35914.09962116707
+  },
+  "serial": {
+    "wall_fps": 25.10430460015805,
+    "hw_fps": 34.89199170955566,
+    "hw_mean_ms": 28.65987153511033,
+    "hw_p95_ms": 35.80324325530759,
+    "hw_max_ms": 36.37075266078498,
+    "gpu_mean_ms": 7.132500262626705,
+    "convert_ms": 5.630370370491934,
+    "lcd_ms": 1.5021298921347712,
+    "lease_wait_total_ms": 875.431,
+    "ready_wait_mean_ms": 32.67762771619718,
+    "crc_verified": 1,
+    "rgb_max": 0,
+    "rgb_mae": 0.0,
+    "report_elapsed_ms": 4650.016461786009
+  },
+  "overlap": {
+    "wall_fps": 27.062363119132687,
+    "hw_fps": 30.557468086196035,
+    "hw_mean_ms": 32.72522439291159,
+    "hw_p95_ms": 42.054910096926115,
+    "hw_max_ms": 42.517537904030625,
+    "gpu_mean_ms": 9.484041677987813,
+    "convert_ms": 7.469666938811787,
+    "lcd_ms": 2.014374739176025,
+    "lease_wait_total_ms": 18.355,
+    "ready_wait_mean_ms": 27.434254156966485,
+    "crc_verified": 1,
+    "rgb_max": 0,
+    "rgb_mae": 0.0,
+    "report_elapsed_ms": 4304.569977688715
+  }
+}
