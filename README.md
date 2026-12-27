@@ -18,6 +18,14 @@ This archive contains curated measurements and analysis. Original video, decoded
 
 The r129 width comparison cost about 0.07 FPS on this clip. The decoder and renderer run concurrently, so doubling the number of displayed samples does not double wall time. **Sustained 1080p30 at 800 × 240 remains open.** The stock and custom pipelines still need a matched end-to-end wide-mode comparison.
 
+## Reproduce the experiments
+
+- [Nintendo service guide](docs/stock-mvd.md) gives the working AVC 1080p, VP6, VP8 and lossy WebP settings, packet handling and example FFmpeg commands.
+- [Independent driver and MVC](docs/independent.md) explains how the lab constructed the base reference, verified a dependent anchor and managed the six-slot 1080p arena.
+- [Tiled NV12 and PICA200](docs/presentation.md) covers byte addressing, texture views, strip reuse, color conversion and verification.
+
+Run `python3 tools/test_layout.py` for generated host tests. The [layout helper](tools/mvd_layout.py) packs small VP8/WebP fixtures, flips VP6 planes and detiles a padded AVC frame. These utilities run without a console. The hardware recipes describe the original experiments and require a separate 3DS client.
+
 ## Explore the measurements
 
 - [Experiment guide](METHODS.md) covers the test clip, interpretation and limitations.

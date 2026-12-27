@@ -1,0 +1,43 @@
+# Native NV12 to the New 3DS display
+
+The MVD reconstructs the full 1920 × 1080 picture. The screen test samples that surface at 800 × 224 inside an 800 × 240 target, or 400 × 224 in normal mode. This is spatial sampling for display. It does not discard B pictures or omit coded residuals.
+
+## Recover the visible NV12 bytes
+
+For the tested progressive surfaces the byte pitch is 1,920. Luma occupies 1,088 stored rows, then chroma occupies 544. Use the full **2,088,960-byte** luma allocation to locate UV. Cropping before computing that address shifts chroma by eight luma rows.
+
+The following expression addresses a byte within either plane. All divisions round down. The 8 × 4 tiles are 32 bytes each.
+
+```python
+def offset(x, y, pitch=1920):
+    return (y // 4) * pitch * 4 + (x // 8) * 32 + (y % 4) * 8 + x % 8
+```
+
+For linear output use `y*pitch+x`. For either layout take 1,080 Y rows followed by 540 UV rows in raster order and compute CRC32 over these 3,110,400 visible bytes. Exclude motion vectors, padding and guards. The archived [CRC rows](../data/r131-verification.csv) are in display order with decode identity preserved.
+
+## Direct PICA200 sampling in r131
+
+The later strip renderer uses **LA8** aliases. Older RGBA8 mapping experiments used different component selection. A texture view reinterprets existing bytes and does not change their order.
+
+1. For output column i and row j choose `X = 2 * (((2*i+1)*960) // (2*width))` and `Y = ((2*j+1)*1080) // 448`. The CPU oracle reads luma at X+1, U at X and V at X+1 in chroma row Y//2. Both texture lookups start on an even byte. In the LA8 view the higher byte supplies luminance and the lower byte supplies alpha.
+2. Bind nearest-filtered, edge-clamped 1024 × 512 LA8 views. The first luma view starts at the surface base. For rows 112–223 switch to a view starting 1920 × 540 bytes later and subtract that displacement from the local luma byte offset. The UV view starts at 1920 × 1088. Validate each sampled address against the underlying storage.
+3. Translate each local MVD byte offset to PICA texture coordinates. Let `t = byte_offset // 2`, `k = t // 64`, `m = t % 64`. The 8 × 8 texture tile starts at `(8*(k%128), 8*(k//128))`. Add bits 0,2,4 of m packed into x bits 0,1,2 and bits 1,3,5 packed into y. Sample texel centers. Apply the texture-coordinate vertical convention once.
+4. Precompute 2 × 2 screen groups. If the bottom-right Y and UV coordinates both equal top-right + bottom-left − top-left, interpolate the rectangle. Otherwise split into two horizontal pairs. Retain the static descriptors in VRAM. Emit rectangles with the geometry shader.
+5. Reuse an 80-column strip. At strip origin s add `s*7680 // width` **bytes** to all three view bases and reuse strip-local coordinates. That is a 768-byte step at width 800 and 1,536 at width 400. Translate the rotated viewport for each strip. The lab used viewport (0, width−80−s, 256, 128), clipped to the 240 × width target. Geometry storage fell from 1,437,088 to 143,680 bytes.
+6. Bind Y to texture 0 and UV to texture 1. Start with texture 0 green multiplied by 0xff4a4a4a. Four multiply-add stages accumulate texture 1 red, inverse red, alpha and inverse alpha with packed constants 0xff000066, 0xff003400, 0xff810000 and 0xff001900 respectively. Finish by subtracting 0xff452b38 and scaling by four. These are the Citro3D packed values from gpu.h. Compare against the integer oracle below before timing.
+
+```python
+l = 298 * (y - 16)
+r = (l + 409*(v-128) + 128) >> 8
+g = (l - 100*(u-128) - 208*(v-128) + 128) >> 8
+b = (l + 516*(u-128) + 128) >> 8
+```
+
+Clamp each channel to 0–255. For the unflipped capture the rotated framebuffer index was `i*240 + 231-j`. The matrix and range reflect this oracle. Other input colorimetry can require different coefficients.
+
+## What to check
+
+- Run `python3 tools/test_layout.py` from the repository root. This checks host address calculations for every visible sample at both widths using generated data. It does not run the shader.
+- With a single captured padded Y+UV surface, run `python3 tools/mvd_layout.py detile frame.bin visible.nv12`. The tool prints CRC32. For the VP6 AVI captures use `python3 tools/mvd_layout.py flip-vp6 raw.nv12 upright.nv12`.
+- Verify orientation and the wide test pattern. The physical result recorded 799 horizontal transitions and no duplicated pairs. The separate 1,194-frame r131 verification job measured maximum RGB channel error 7/255. Exact NV12 CRCs and approximate RGB conversion are different checks.
+- During timing, overlap completed-picture rendering with subsequent decoding and retain each surface until its last prediction and GPU use. Record wall time independently. The [r131 timing run](../data/wide.csv) reached 26.33 FPS. It did not establish panel cadence, live parsing or sustained 30 FPS with audio and Wi-Fi.
