@@ -10,6 +10,12 @@
   "reference_exports": {
     "redecoded-r131-crcs.csv": "3a7a12ce0aa6ace638e807b9acc0bdb07b5eba47133c809871046c6518ed572a",
     "redecoded-temporal120-crcs.csv": "40ce1c910d3fe08f02adad313033a5cadeb724072d7f59257be19562c7c9c466",
-    "redecoded-synthetic48-crcs.csv": "6095110c74ce5acd249a1eddae500a5c8d439a1fa171f99d918a9f632aa8a038"
+    "redecoded-synthetic48-crcs.csv": "6095110c74ce5acd249a1eddae500a5c8d439a1fa171f99d918a9f632aa8a038",
+    "r131-oracle-order.csv": "f87d57b61efc6419b7e24d34ed3cfa9cd0b7a138740b9977796bef9b864559b5"
+  },
+  "r131_ordering": {
+    "source_sha256": "3676bbde3cd65f2984ac50667a3284367effa8a2b7cc6b1a334a52199d7a461d",
+    "ffprobe_version": "ffprobe version 8.0.1-3ubuntu2 Copyright (c) 2007-2025 the FFmpeg developers",
+    "method": "Display order from decoded frames; decode ordinal from sorted unique packet byte positions in the same normalized elementary stream; CRCs from prior independent FFmpeg visible NV12 reference, not the physical CSV."
   }
 }

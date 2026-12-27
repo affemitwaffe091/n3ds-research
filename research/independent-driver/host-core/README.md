@@ -9,3 +9,5 @@ Host tests use a locally generated 64×64 testsrc2 IDR and FFmpeg NV12 oracle, n
 Run `python3 test_host.py` with C11 compiler and POSIX threads. The script runs original assertions in a temporary directory. [Provenance](../../../data/archive-provenance.json).
 
 [Later portable components and tests](later-components.md).
+
+The [compressed fixture](fixtures/v019-idr64.264) is a 2,450-byte synthetic H.264 IDR generated from FFmpeg testsrc2; the [oracle](fixtures/v019-idr64.nv12) is its 6,144-byte visible 64×64 NV12 decode (4,096 Y + 2,048 interleaved UV). Both originals are fingerprinted in the archive provenance and peer-review manifest. The exact original encoder command was not recovered; do not claim a bit-identical regenerated encode. The optional reference verifier checks a fresh decode of the retained compressed fixture against the retained oracle.

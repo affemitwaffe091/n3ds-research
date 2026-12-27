@@ -1,4 +1,4 @@
-"""Recalculate archival arithmetic and compare historical CRCs to fresh host oracles.
+"""Recalculate archival arithmetic and compare historical CRCs to archived software references.
 
 No media, console or third-party SDK is required. This checks recorded evidence,
 not physical provenance or the correctness of a new hardware implementation.
@@ -115,7 +115,7 @@ def main():
                 counts += len(rr)
             other+=len(rr)
     require(counts==sum(oracle["independent_crc_comparisons"].values())==1530,"reference total")
-    print(f"Fresh software oracle comparisons: {counts}; other independent timing rows: {other}")
+    print(f"Archived physical CRC comparisons against software references: {counts}; other independent timing rows: {other}")
     print(f"48-picture observed completion throughput: {fps[0]:.4f} -> {fps[1]:.4f} FPS ({(fps[1]/fps[0]-1)*100:.2f}%)")
     stock=load("data/presentation/stock-matched-runs.json")
     require(len(stock)==18 and all(r["reported_pass"] and r["bad"]==0 for r in stock),"stock run reports")
@@ -180,7 +180,7 @@ def main():
         require(hashlib.sha256(path.read_bytes()).hexdigest()==f["reference_sha256"]==f["fresh_reference_sha256"],"player re-decode "+f["file"])
         require(len(rows(f["reference"]))==sum(f["picture_counts"].values())==f["pictures"],"player fixture count")
     require(sum(f["pictures"] for f in player_meta["fixtures"])==7619,"player oracle total")
-    print("Hybrid owner/event accounting and final player interval rates verified; 7619 freshly regenerated player CRCs bound to original reference tables")
+    print("Hybrid owner/event accounting and final player interval rates verified; 7,619 archived player reference CRCs checked against recorded regeneration hashes")
     print("Technical consistency checks passed")
 
 

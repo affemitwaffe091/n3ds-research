@@ -1,0 +1,18 @@
+{
+  "initialization": "MVDSTD_Vp8Initialize(MVD_VP7, 0, 6, 0)",
+  "trace": [
+    "80 00000000",
+    "81 00000000",
+    "84 d9617384",
+    "VP7 init result d9617384"
+  ],
+  "result": "0xD9617384",
+  "frames": 0,
+  "submitted": false,
+  "step": 84,
+  "source_sha256": {
+    "trace": "6d88fa7b11dcca800e747dc3ab9fac18e2ab4eb3e5a251997b863b67ab9f445d",
+    "status": "e373998824f95544990c0509384848b4c8567afa39fd806b22c3eb4fe25a5f48",
+    "implementation": "8f381b94443000bb1baa2e3f4e8c087e7a108e6cba5e051946271a9425d8eedc"
+  }
+}

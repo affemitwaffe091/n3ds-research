@@ -41,3 +41,5 @@ Internal first-frame times are comparable (roughly 0.48–0.56 s); the long 178 
 For Ani3DS and other homebrew, prefer 124 MiB when the workload actually fits, particularly for frequently opened applications. Use 178 MiB where the larger working set is necessary; the hybrid decoder has a distinct memory requirement. These results are one controlled checkpoint and device, one run per workload/mode; no population-level timing, universally applicable reboot duration, or proof that all homebrew behaves identically.
 
 [Original upstream high-RAM note](https://github.com/Core-2-Extreme/Video_player_for_3DS/releases) · [Archive coverage](../archive-coverage.md).
+
+The offline lifecycle verifier checks all nine internal CSVs (647 rows including the three duplicated startup prefixes), the source-specific 268,123,480 ticks/s conversion and three-decimal rounding, and ten external records. The three 178 MiB startup files are identical to the startup portions of their corresponding exit files, not three additional launches. Missing 124 MiB external starts and pre-uptime observations remain unavailable.

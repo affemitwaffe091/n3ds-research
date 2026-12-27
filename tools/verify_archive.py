@@ -30,6 +30,16 @@ for item in manifest:
     require(digest(path) == item["archived_sha256"], f"Checksum mismatch: {name}")
     require(item["transformation"] != "none" or item["original_sha256"] == item["archived_sha256"], f"Unrecorded transformation: {name}")
 
+fixtures = {
+    "v019-idr64.264": (2450, "53b6427790ffb0c9603a51d93a6bcd49ee4d87b060810981bfac163dc808aea6"),
+    "v019-idr64.nv12": (6144, "f62d1f59d5c880d9b2959f2930832ef3df9c46f088f848b0c10a7f84f6aac5d5"),
+}
+for name, (size, checksum) in fixtures.items():
+    path = ROOT/"research/independent-driver/host-core/fixtures"/name
+    require(path.stat().st_size == size and digest(path)==checksum, f"Fixture integrity: {name}")
+vp7 = read_json(ROOT/"data/codecs/vp7-init.json")
+require(vp7["result"]=="0xD9617384" and vp7["frames"]==0 and vp7["submitted"] is False
+        and vp7["trace"][-1]=="VP7 init result d9617384", "VP7 trace")
 json_count = csv_count = row_count = 0
 for path in sorted((ROOT / "data").rglob("*")):
     if path.suffix == ".json":
@@ -77,4 +87,4 @@ for path in sorted(ROOT.rglob("*.md")):
                 require(unquote(target.fragment) in anchors, f"Missing heading anchor: {match.group(1)}")
         links += 1
 print(f"Verified {len(seen)} imported files, {json_count} JSON documents, {csv_count} CSV tables ({row_count} rows), {links} relative Markdown links.")
-print("Legacy codec, HEVC admission, MVC and r157 trace assertions passed.")
+print("Synthetic fixture integrity, VP7, legacy codec, HEVC admission, MVC and r157 trace assertions passed.")

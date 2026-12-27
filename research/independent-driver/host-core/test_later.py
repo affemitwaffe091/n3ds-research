@@ -1,4 +1,5 @@
 from pathlib import Path
+import os
 import subprocess, tempfile, shutil
 root = Path(__file__).resolve().parent
 with tempfile.TemporaryDirectory() as d:
@@ -14,7 +15,7 @@ with tempfile.TemporaryDirectory() as d:
       ('completion-compile', ['lab-integration/service/lab_completion.c'], False),
     ]
     for name, sources, use_common in tests:
-        args = ['cc','-std=c11','-O2','-Wall','-Wextra','-Werror','-pthread','-I'+str(root/'include')]
+        args = [os.environ.get('CC', 'cc'),'-std=c11','-O2','-Wall','-Wextra','-Werror','-pthread','-I'+str(root/'include')]
         args += common if use_common else []
         args += [str(root/s) for s in sources]
         if name == 'completion-compile':
@@ -28,5 +29,5 @@ with tempfile.TemporaryDirectory() as d:
         ("evidence", [evidence/"evidence.c", evidence/"test_evidence.c"]),
         ("protocol", [protocol/"test_protocol.c"]),
     ]:
-        subprocess.run(["cc","-std=c11","-O2","-Wall","-Wextra","-Werror", *map(str, inputs), "-o", str(p/name)], check=True)
+        subprocess.run([os.environ.get("CC", "cc"),"-std=c11","-O2","-Wall","-Wextra","-Werror", *map(str, inputs), "-o", str(p/name)], check=True)
         subprocess.run([str(p/name)], cwd=p, check=True)

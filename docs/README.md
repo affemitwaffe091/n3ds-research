@@ -23,3 +23,5 @@ For an application using the original service, follow the first guide and compar
 [Original contributions](../CONTRIBUTIONS.md) · [Acknowledgments](../ACKNOWLEDGMENTS.md) · [Independent driver progression](hardware/driver-progression.md) · [Memory-mode lifecycle](memory/lifecycle.md).
 
 [Benchmark methodology and fixtures](benchmark-methodology.md) · [Technical audit and remaining questions](technical-audit.md).
+
+[Peer-review corrections and verification coverage](peer-review.md) · [Technical audit inputs](technical-audit-inputs.sha256) · [Peer-review inputs](peer-review-inputs.sha256).

@@ -19,3 +19,5 @@ Source report fingerprints: [archive inputs](../archive-inputs.sha256).
 [Independent driver progression and source coverage](driver-progression.md).
 
 See [status-register terminology](status-and-results.md) for the distinction between decoder IRQ flags, stock MVD service events and Nintendo Result codes.
+
+The [recovered VP7 initialization record](../../data/codecs/vp7-init.json) documents the stock unsupported-format Result and zero frames. [Status mapping](status-and-results.md) distinguishes it from the same Result for MVC.

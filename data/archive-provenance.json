@@ -2175,5 +2175,12 @@
     "original_sha256": "88131f1d65328f35ed8aad2e3b0f034f6d8c2c5fedf04eb9e08ae5ca49346161",
     "archived_sha256": "88131f1d65328f35ed8aad2e3b0f034f6d8c2c5fedf04eb9e08ae5ca49346161",
     "transformation": "none"
+  },
+  {
+    "source": "mvd-remote-lab-refprobe/results/15-1653499749/trace.txt",
+    "archived": "data/codecs/vp7-init.json",
+    "original_sha256": "6d88fa7b11dcca800e747dc3ab9fac18e2ab4eb3e5a251997b863b67ab9f445d",
+    "archived_sha256": "964a4eed885da40cab17d4f31fa3d4584687a04a05e591451ae8d3fe525b0e1f",
+    "transformation": "structured projection of complete short trace and selected status fields; implementation call checked; source hashes included"
   }
 ]

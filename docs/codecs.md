@@ -17,7 +17,7 @@ See the [stock player proof of concept](../player/) for per-revision tests and [
 | MPEG-4 Part 2 | Later Simple Profile test returned 0x00010100 and unchanged output. | Cause unresolved. |
 | H.263 | Physical 128×96 submission, status 0x00010100 on first poll; output unchanged. | No successful decode. SDK preparation matches; no enabled-G1 physical comparator. |
 | Sorenson Spark | Physical 64×64 submission, status 0x00010100 on first poll; output unchanged. | No successful decode. SDK preparation matches; no enabled-G1 physical comparator. |
-| VP7 | Nintendo service rejected initialization. | No picture submitted; not advertised. |
+| VP7 | Stock initialization returned 0xD9617384 ([physical trace](../data/codecs/vp7-init.json)). | Zero pictures submitted; synthesis and fuse not advertised; independent reconstruction unverified. |
 | MPEG-2 | Not advertised in measured synthesis/fuse interpretation. | No verified physical submission. |
 | JPEG / MJPEG | Parent capability not advertised. | No verified physical submission; extension bit is not parent codec support. |
 | VC-1 / WMV9 | Not advertised. | No verified physical submission. |
@@ -25,7 +25,7 @@ See the [stock player proof of concept](../player/) for per-revision tests and [
 | AVS | Not advertised. | No verified physical submission. |
 | HEVC | Physical G1 admission record rejected G1 versus G2; zero submissions. | Not a decoder error. |
 
-Evidence summaries come from the lab notes `mvd-remote-lab/RESEARCH.md`, `codec-expansion-20261226/RESULTS.md` and `service-clock-burst/RESULTS.md`. These are fixture-level findings. No priority claim is made.
+Evidence summaries come from local-only lab notes `mvd-remote-lab/RESEARCH.md`, `codec-expansion-20261226/RESULTS.md` and `service-clock-burst/RESULTS.md`. These are fixture-level findings. No priority claim is made.
 
 ## Implementation notes
 
@@ -41,3 +41,5 @@ The stock service accepted a 64×64 High10 input and produced an NV12-sized 8-bi
 [Hardware characterization](hardware/) · [IPC](ipc/).
 
 The 0x00010100 observation is DEC_ERROR_INT | DEC_IRQ, not a diagnostic identifying a fuse. See [status and result codes](hardware/status-and-results.md). The independent WebP result used the VP8 payload; the dedicated WebP service mode was qualified on the stock path only.
+
+VP7 and MVC returned the same stock unsupported-format Result (0xD9617384), but VP7 synthesis/fuse were both zero whereas MVC synthesis/fuse were both one. Only the tested MVC dependent anchor was independently reconstructed. The API result does not distinguish an absent advertised capability from a software restriction. See [status mapping](hardware/status-and-results.md).
