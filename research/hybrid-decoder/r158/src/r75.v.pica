@@ -1,0 +1,13 @@
+.constf fixed(0.0, 0.0, -0.5, 1.0)
+.out pos position
+.out uv texcoord0
+.out uv1 texcoord1
+.out clr color
+.proc main
+    mov pos.xy, v0.xy
+    mov pos.zw, fixed.zw
+    mov uv, v0.zwzw
+    mov uv1, v1.xyxy
+    mov clr, fixed.wwww
+    end
+.end

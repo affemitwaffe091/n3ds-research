@@ -1,0 +1,33 @@
+; Single-buffer typed vertex-only shader, isolated offscreen probe.
+; Input raw 4x4-grid corner, quarter-pel dx/dy, separate clamp flags,
+; and C2D-equivalent alpha byte. No geometry shader/raw memory writes.
+.constf scale(1.6666666667,0.8235294118,0.1041666667,0.0514705882)
+.constf limits_lo(0.5,0.5,0.0,1.0)
+.constf limits_hi(799.5,223.5,0.0,1.0)
+.constf uv_scale(0.0009765625,-0.00390625,0.0,1.0)
+.constf clip_scale(0.0041666667,-0.0074074074,-1.0,1.0)
+.constf fixed(0.0,1.0,-0.5,0.0039215686)
+.out pos position
+.out uv texcoord0
+.out clr color
+.proc main
+    mul r0.xy, scale.xyxy, v0.xyxy
+    mul r1.xy, scale.zwzw, v0.zwzw
+    add r1.xy, r1.xyxy, r0.xyxy
+    max r1.xy, limits_lo.xyxy, r1.xyxy
+    min r1.xy, limits_hi.xyxy, r1.xyxy
+    add r1.xy, r1.xyxy, -r0.xyxy
+    mad r0.xy, v1.xyxy, r1.xyxy, r0.xyxy
+    mul r2.xy, uv_scale.xyxy, r0.xyxy
+    add r2.xy, uv_scale.zwzw, r2.xyxy
+    mov r2.zw, fixed.xyxy
+    mov uv, r2
+    mul r3.xy, clip_scale.xyxy, v0.xyxy
+    add r3.xy, clip_scale.zwzw, r3.xyxy
+    mov r3.zw, fixed.zyzy
+    mov pos, r3
+    mov r4.xyz, fixed.yyyy
+    mul r4.w, fixed.wwww, v1.zzzz
+    mov clr, r4
+    end
+.end

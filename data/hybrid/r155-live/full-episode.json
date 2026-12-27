@@ -1,0 +1,7273 @@
+{
+  "start_line": 3479,
+  "attempt_markers": 3,
+  "flags_detected": {
+    "exact": true,
+    "discard": true,
+    "conservative": true
+  },
+  "observed_holds": 53,
+  "observed_hold_ms": 4577,
+  "unmatched_transitions": 0,
+  "reasons": {
+    "CPU": 36,
+    "MVD": 14,
+    "unknown": 2,
+    "CPU metadata": 1
+  },
+  "holds": [
+    {
+      "start": {
+        "line": 3856,
+        "media": 18.059,
+        "active": 1,
+        "wall_ms": 4007226517066,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 3859,
+        "mask": 4,
+        "media": 18.059,
+        "ring": 0,
+        "kind": 3,
+        "serial": 539,
+        "age": 402,
+        "predicted": 404,
+        "deadline": 343,
+        "empty_ms": 56,
+        "behind": 5,
+        "meta_ref": 0,
+        "cpu_serial": 539,
+        "onset_media": 18.0,
+        "onset_serial": 539,
+        "onset_kind": 3,
+        "onset_age": 346,
+        "onset_pred": 404,
+        "onset_behind": 4,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 3830,
+          "pos": 17.6,
+          "paused": 0,
+          "dt": 2000,
+          "cpu_pressure": [
+            54,
+            -1,
+            79,
+            -1
+          ],
+          "wakes": [
+            466,
+            0,
+            219,
+            0
+          ],
+          "mvd_ipc_pct": 95.13,
+          "mvd_calls": 38,
+          "gpu_queue_pct": 17.15,
+          "gpu_samples": 60,
+          "gpu_busy_delta": 2
+        },
+        "reserve": {
+          "line": 3831,
+          "media": 17.6,
+          "paused": 0,
+          "ready": 2,
+          "cap": 48,
+          "geometry": 1,
+          "live_linear": 0,
+          "live_vram": 5,
+          "upload_linear": 12,
+          "upload_vram": 322,
+          "ref_linear": 22,
+          "ref_vram": 748,
+          "transfer_linear_ms": 52.876,
+          "transfer_vram_ms": 551.858,
+          "peak": 10,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 3836,
+          "media": 17.6,
+          "paused": 0,
+          "ahead_KiB": [
+            15740,
+            16384
+          ],
+          "past_KiB": [
+            2047,
+            2048
+          ],
+          "span_s": 41.5,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 3880,
+          "media": 19.467,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 28,
+          "pending_serial": 583,
+          "blocked_id": 1,
+          "blocked_serial": 584,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": {
+          "line": 3903,
+          "serial": 539,
+          "pts": 17.967,
+          "compute_us": 88307,
+          "meta_us": 2,
+          "publish_us": 2346,
+          "parse_sample_us": [
+            858,
+            127
+          ],
+          "geometry_sample_us": [
+            229,
+            127
+          ],
+          "bytes": 23548
+        },
+        "slow_geometry": {
+          "line": 3904,
+          "serial": 539,
+          "row_merge_us": 5670,
+          "row_enqueue_us": 0,
+          "row_wait_us": 0,
+          "rows": 68
+        },
+        "gop": {
+          "line": 3845,
+          "start": 483,
+          "n": 58,
+          "disposable": 21,
+          "eligible": 21,
+          "assigned": 20,
+          "ceiling": 0,
+          "backlog": 1,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 1
+        }
+      },
+      "end": {
+        "line": 3862,
+        "media": 18.064,
+        "active": 0,
+        "wall_ms": 4007226517112,
+        "duration_ms": 46,
+        "ring": 2
+      }
+    },
+    {
+      "start": {
+        "line": 3894,
+        "media": 19.628,
+        "active": 1,
+        "wall_ms": 4007226518682,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 3897,
+        "mask": 4,
+        "media": 19.628,
+        "ring": 0,
+        "kind": 2,
+        "serial": 585,
+        "age": 214,
+        "predicted": 213,
+        "deadline": 120,
+        "empty_ms": 394,
+        "behind": 0,
+        "meta_ref": 587,
+        "cpu_serial": 588,
+        "onset_media": 19.237,
+        "onset_serial": 576,
+        "onset_kind": 2,
+        "onset_age": 208,
+        "onset_pred": 233,
+        "onset_behind": 0,
+        "onset_meta": 0
+      },
+      "reason": "MVD",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 3878,
+          "pos": 19.467,
+          "paused": 0,
+          "dt": 2008,
+          "cpu_pressure": [
+            55,
+            -1,
+            64,
+            -1
+          ],
+          "wakes": [
+            457,
+            0,
+            366,
+            0
+          ],
+          "mvd_ipc_pct": 93.97,
+          "mvd_calls": 39,
+          "gpu_queue_pct": 15.24,
+          "gpu_samples": 56,
+          "gpu_busy_delta": 5
+        },
+        "reserve": {
+          "line": 3879,
+          "media": 19.467,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 1,
+          "upload_linear": 12,
+          "upload_vram": 361,
+          "ref_linear": 22,
+          "ref_vram": 805,
+          "transfer_linear_ms": 52.876,
+          "transfer_vram_ms": 614.632,
+          "peak": 10,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 3885,
+          "media": 19.467,
+          "paused": 0,
+          "ahead_KiB": [
+            16276,
+            16384
+          ],
+          "past_KiB": [
+            2032,
+            2048
+          ],
+          "span_s": 47.0,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 3880,
+          "media": 19.467,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 28,
+          "pending_serial": 583,
+          "blocked_id": 1,
+          "blocked_serial": 584,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 3933,
+          "start": 541,
+          "n": 94,
+          "disposable": 27,
+          "eligible": 27,
+          "assigned": 27,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 3907,
+        "media": 19.633,
+        "active": 0,
+        "wall_ms": 4007226518871,
+        "duration_ms": 189,
+        "ring": 2
+      }
+    },
+    {
+      "start": {
+        "line": 3918,
+        "media": 20.19,
+        "active": 1,
+        "wall_ms": 4007226519433,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 3921,
+        "mask": 4,
+        "media": 20.19,
+        "ring": 0,
+        "kind": 3,
+        "serial": 604,
+        "age": 293,
+        "predicted": 263,
+        "deadline": 227,
+        "empty_ms": 83,
+        "behind": 3,
+        "meta_ref": 0,
+        "cpu_serial": 604,
+        "onset_media": 20.107,
+        "onset_serial": 604,
+        "onset_kind": 5,
+        "onset_age": 210,
+        "onset_pred": 263,
+        "onset_behind": 1,
+        "onset_meta": 603
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU metadata",
+      "context": {
+        "hardware": {
+          "line": 3878,
+          "pos": 19.467,
+          "paused": 0,
+          "dt": 2008,
+          "cpu_pressure": [
+            55,
+            -1,
+            64,
+            -1
+          ],
+          "wakes": [
+            457,
+            0,
+            366,
+            0
+          ],
+          "mvd_ipc_pct": 93.97,
+          "mvd_calls": 39,
+          "gpu_queue_pct": 15.24,
+          "gpu_samples": 56,
+          "gpu_busy_delta": 5
+        },
+        "reserve": {
+          "line": 3879,
+          "media": 19.467,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 1,
+          "upload_linear": 12,
+          "upload_vram": 361,
+          "ref_linear": 22,
+          "ref_vram": 805,
+          "transfer_linear_ms": 52.876,
+          "transfer_vram_ms": 614.632,
+          "peak": 10,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 3885,
+          "media": 19.467,
+          "paused": 0,
+          "ahead_KiB": [
+            16276,
+            16384
+          ],
+          "past_KiB": [
+            2032,
+            2048
+          ],
+          "span_s": 47.0,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 3880,
+          "media": 19.467,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 28,
+          "pending_serial": 583,
+          "blocked_id": 1,
+          "blocked_serial": 584,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 3933,
+          "start": 541,
+          "n": 94,
+          "disposable": 27,
+          "eligible": 27,
+          "assigned": 27,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 3923,
+        "media": 20.195,
+        "active": 0,
+        "wall_ms": 4007226519544,
+        "duration_ms": 111,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 7820,
+        "media": 360.387,
+        "active": 1,
+        "wall_ms": 4007226859747,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 7823,
+        "mask": 4,
+        "media": 360.387,
+        "ring": 0,
+        "kind": 3,
+        "serial": 10809,
+        "age": 317,
+        "predicted": 308,
+        "deadline": 230,
+        "empty_ms": 47,
+        "behind": 4,
+        "meta_ref": 0,
+        "cpu_serial": 10809,
+        "onset_media": 360.338,
+        "onset_serial": 10809,
+        "onset_kind": 3,
+        "onset_age": 270,
+        "onset_pred": 308,
+        "onset_behind": 3,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 7828,
+          "pos": 360.367,
+          "paused": 0,
+          "dt": 2002,
+          "cpu_pressure": [
+            54,
+            -1,
+            73,
+            -1
+          ],
+          "wakes": [
+            467,
+            0,
+            277,
+            0
+          ],
+          "mvd_ipc_pct": 92.63,
+          "mvd_calls": 38,
+          "gpu_queue_pct": 16.5,
+          "gpu_samples": 58,
+          "gpu_busy_delta": 4
+        },
+        "reserve": {
+          "line": 7829,
+          "media": 360.367,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 2945,
+          "upload_vram": 3568,
+          "ref_linear": 7512,
+          "ref_vram": 9533,
+          "transfer_linear_ms": 11222.017,
+          "transfer_vram_ms": 5965.567,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 7834,
+          "media": 360.367,
+          "paused": 0,
+          "ahead_KiB": [
+            16392,
+            16384
+          ],
+          "past_KiB": [
+            2024,
+            2048
+          ],
+          "span_s": 28.7,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 7787,
+          "media": 358.433,
+          "paused": 0,
+          "ready": 6,
+          "occupied": 6,
+          "pinned": 6,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 14,
+          "pending_serial": 10757,
+          "blocked_id": 32,
+          "blocked_serial": 10759,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 7844,
+          "start": 10739,
+          "n": 81,
+          "disposable": 28,
+          "eligible": 28,
+          "assigned": 26,
+          "ceiling": 2,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 7825,
+        "media": 360.392,
+        "active": 0,
+        "wall_ms": 4007226859799,
+        "duration_ms": 52,
+        "ring": 0
+      }
+    },
+    {
+      "start": {
+        "line": 7854,
+        "media": 361.321,
+        "active": 1,
+        "wall_ms": 4007226860735,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 7857,
+        "mask": 4,
+        "media": 361.321,
+        "ring": 0,
+        "kind": 3,
+        "serial": 10837,
+        "age": 299,
+        "predicted": 174,
+        "deadline": 220,
+        "empty_ms": 52,
+        "behind": 4,
+        "meta_ref": 0,
+        "cpu_serial": 10837,
+        "onset_media": 361.267,
+        "onset_serial": 10837,
+        "onset_kind": 3,
+        "onset_age": 247,
+        "onset_pred": 174,
+        "onset_behind": 3,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 7828,
+          "pos": 360.367,
+          "paused": 0,
+          "dt": 2002,
+          "cpu_pressure": [
+            54,
+            -1,
+            73,
+            -1
+          ],
+          "wakes": [
+            467,
+            0,
+            277,
+            0
+          ],
+          "mvd_ipc_pct": 92.63,
+          "mvd_calls": 38,
+          "gpu_queue_pct": 16.5,
+          "gpu_samples": 58,
+          "gpu_busy_delta": 4
+        },
+        "reserve": {
+          "line": 7829,
+          "media": 360.367,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 2945,
+          "upload_vram": 3568,
+          "ref_linear": 7512,
+          "ref_vram": 9533,
+          "transfer_linear_ms": 11222.017,
+          "transfer_vram_ms": 5965.567,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 7834,
+          "media": 360.367,
+          "paused": 0,
+          "ahead_KiB": [
+            16392,
+            16384
+          ],
+          "past_KiB": [
+            2024,
+            2048
+          ],
+          "span_s": 28.7,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 7865,
+          "media": 362.367,
+          "paused": 0,
+          "ready": 3,
+          "occupied": 8,
+          "pinned": 6,
+          "reclaimable": 2,
+          "pending": 1,
+          "pending_id": 22,
+          "pending_serial": 10879,
+          "blocked_id": 8,
+          "blocked_serial": 10875,
+          "missing_refs": 0,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 7880,
+          "start": 10820,
+          "n": 80,
+          "disposable": 34,
+          "eligible": 34,
+          "assigned": 31,
+          "ceiling": 3,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 7859,
+        "media": 361.326,
+        "active": 0,
+        "wall_ms": 4007226860780,
+        "duration_ms": 45,
+        "ring": 0
+      }
+    },
+    {
+      "start": {
+        "line": 8025,
+        "media": 375.928,
+        "active": 1,
+        "wall_ms": 4007226875391,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 8028,
+        "mask": 4,
+        "media": 375.928,
+        "ring": 0,
+        "kind": 3,
+        "serial": 11275,
+        "age": 308,
+        "predicted": 229,
+        "deadline": 227,
+        "empty_ms": 35,
+        "behind": 3,
+        "meta_ref": 0,
+        "cpu_serial": 11275,
+        "onset_media": 375.894,
+        "onset_serial": 11275,
+        "onset_kind": 3,
+        "onset_age": 273,
+        "onset_pred": 229,
+        "onset_behind": 2,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 8037,
+          "pos": 376.2,
+          "paused": 0,
+          "dt": 2007,
+          "cpu_pressure": [
+            57,
+            -1,
+            91,
+            -1
+          ],
+          "wakes": [
+            437,
+            0,
+            96,
+            0
+          ],
+          "mvd_ipc_pct": 89.72,
+          "mvd_calls": 31,
+          "gpu_queue_pct": 19.1,
+          "gpu_samples": 54,
+          "gpu_busy_delta": 6
+        },
+        "reserve": {
+          "line": 8038,
+          "media": 376.2,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 7,
+          "upload_linear": 3016,
+          "upload_vram": 3791,
+          "ref_linear": 7658,
+          "ref_vram": 10109,
+          "transfer_linear_ms": 11476.807,
+          "transfer_vram_ms": 6331.189,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 8043,
+          "media": 376.2,
+          "paused": 0,
+          "ahead_KiB": [
+            15965,
+            16384
+          ],
+          "past_KiB": [
+            2040,
+            2048
+          ],
+          "span_s": 32.1,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 8114,
+          "media": 380.167,
+          "paused": 0,
+          "ready": 6,
+          "occupied": 7,
+          "pinned": 6,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 30,
+          "pending_serial": 11410,
+          "blocked_id": 0,
+          "blocked_serial": 11411,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 8064,
+          "start": 11132,
+          "n": 181,
+          "disposable": 86,
+          "eligible": 86,
+          "assigned": 74,
+          "ceiling": 11,
+          "backlog": 1,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 1
+        }
+      },
+      "end": {
+        "line": 8030,
+        "media": 375.933,
+        "active": 0,
+        "wall_ms": 4007226875503,
+        "duration_ms": 112,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 8053,
+        "media": 376.393,
+        "active": 1,
+        "wall_ms": 4007226875967,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 8056,
+        "mask": 4,
+        "media": 376.393,
+        "ring": 0,
+        "kind": 3,
+        "serial": 11290,
+        "age": 412,
+        "predicted": 384,
+        "deadline": 332,
+        "empty_ms": 47,
+        "behind": 5,
+        "meta_ref": 0,
+        "cpu_serial": 11290,
+        "onset_media": 376.344,
+        "onset_serial": 11290,
+        "onset_kind": 3,
+        "onset_age": 365,
+        "onset_pred": 384,
+        "onset_behind": 4,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 8037,
+          "pos": 376.2,
+          "paused": 0,
+          "dt": 2007,
+          "cpu_pressure": [
+            57,
+            -1,
+            91,
+            -1
+          ],
+          "wakes": [
+            437,
+            0,
+            96,
+            0
+          ],
+          "mvd_ipc_pct": 89.72,
+          "mvd_calls": 31,
+          "gpu_queue_pct": 19.1,
+          "gpu_samples": 54,
+          "gpu_busy_delta": 6
+        },
+        "reserve": {
+          "line": 8038,
+          "media": 376.2,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 7,
+          "upload_linear": 3016,
+          "upload_vram": 3791,
+          "ref_linear": 7658,
+          "ref_vram": 10109,
+          "transfer_linear_ms": 11476.807,
+          "transfer_vram_ms": 6331.189,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 8043,
+          "media": 376.2,
+          "paused": 0,
+          "ahead_KiB": [
+            15965,
+            16384
+          ],
+          "past_KiB": [
+            2040,
+            2048
+          ],
+          "span_s": 32.1,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 8114,
+          "media": 380.167,
+          "paused": 0,
+          "ready": 6,
+          "occupied": 7,
+          "pinned": 6,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 30,
+          "pending_serial": 11410,
+          "blocked_id": 0,
+          "blocked_serial": 11411,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": {
+          "line": 8104,
+          "serial": 11290,
+          "pts": 376.3,
+          "compute_us": 81288,
+          "meta_us": 3,
+          "publish_us": 2120,
+          "parse_sample_us": [
+            845,
+            128
+          ],
+          "geometry_sample_us": [
+            209,
+            128
+          ],
+          "bytes": 13320
+        },
+        "slow_geometry": {
+          "line": 8105,
+          "serial": 11290,
+          "row_merge_us": 5771,
+          "row_enqueue_us": 0,
+          "row_wait_us": 0,
+          "rows": 68
+        },
+        "gop": {
+          "line": 8064,
+          "start": 11132,
+          "n": 181,
+          "disposable": 86,
+          "eligible": 86,
+          "assigned": 74,
+          "ceiling": 11,
+          "backlog": 1,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 1
+        }
+      },
+      "end": {
+        "line": 8058,
+        "media": 376.398,
+        "active": 0,
+        "wall_ms": 4007226876013,
+        "duration_ms": 46,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 8069,
+        "media": 377.062,
+        "active": 1,
+        "wall_ms": 4007226876682,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 8072,
+        "mask": 4,
+        "media": 377.062,
+        "ring": 0,
+        "kind": 3,
+        "serial": 11310,
+        "age": 398,
+        "predicted": 384,
+        "deadline": 309,
+        "empty_ms": 45,
+        "behind": 5,
+        "meta_ref": 0,
+        "cpu_serial": 11310,
+        "onset_media": 377.018,
+        "onset_serial": 11310,
+        "onset_kind": 3,
+        "onset_age": 353,
+        "onset_pred": 384,
+        "onset_behind": 4,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 8037,
+          "pos": 376.2,
+          "paused": 0,
+          "dt": 2007,
+          "cpu_pressure": [
+            57,
+            -1,
+            91,
+            -1
+          ],
+          "wakes": [
+            437,
+            0,
+            96,
+            0
+          ],
+          "mvd_ipc_pct": 89.72,
+          "mvd_calls": 31,
+          "gpu_queue_pct": 19.1,
+          "gpu_samples": 54,
+          "gpu_busy_delta": 6
+        },
+        "reserve": {
+          "line": 8038,
+          "media": 376.2,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 7,
+          "upload_linear": 3016,
+          "upload_vram": 3791,
+          "ref_linear": 7658,
+          "ref_vram": 10109,
+          "transfer_linear_ms": 11476.807,
+          "transfer_vram_ms": 6331.189,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 8043,
+          "media": 376.2,
+          "paused": 0,
+          "ahead_KiB": [
+            15965,
+            16384
+          ],
+          "past_KiB": [
+            2040,
+            2048
+          ],
+          "span_s": 32.1,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 8114,
+          "media": 380.167,
+          "paused": 0,
+          "ready": 6,
+          "occupied": 7,
+          "pinned": 6,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 30,
+          "pending_serial": 11410,
+          "blocked_id": 0,
+          "blocked_serial": 11411,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 8064,
+          "start": 11132,
+          "n": 181,
+          "disposable": 86,
+          "eligible": 86,
+          "assigned": 74,
+          "ceiling": 11,
+          "backlog": 1,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 1
+        }
+      },
+      "end": {
+        "line": 8076,
+        "media": 377.067,
+        "active": 0,
+        "wall_ms": 4007226876775,
+        "duration_ms": 93,
+        "ring": 3
+      }
+    },
+    {
+      "start": {
+        "line": 8569,
+        "media": 419.887,
+        "active": 1,
+        "wall_ms": 4007226919599,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 8572,
+        "mask": 4,
+        "media": 419.887,
+        "ring": 0,
+        "kind": 3,
+        "serial": 12595,
+        "age": 206,
+        "predicted": 236,
+        "deadline": 127,
+        "empty_ms": 82,
+        "behind": 2,
+        "meta_ref": 0,
+        "cpu_serial": 12595,
+        "onset_media": 419.804,
+        "onset_serial": 12595,
+        "onset_kind": 5,
+        "onset_age": 124,
+        "onset_pred": 236,
+        "onset_behind": 1,
+        "onset_meta": 12594
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU metadata",
+      "context": {
+        "hardware": {
+          "line": 8585,
+          "pos": 420.067,
+          "paused": 0,
+          "dt": 2001,
+          "cpu_pressure": [
+            45,
+            -1,
+            79,
+            -1
+          ],
+          "wakes": [
+            557,
+            0,
+            216,
+            0
+          ],
+          "mvd_ipc_pct": 90.64,
+          "mvd_calls": 33,
+          "gpu_queue_pct": 16.61,
+          "gpu_samples": 55,
+          "gpu_busy_delta": 14
+        },
+        "reserve": {
+          "line": 8586,
+          "media": 420.067,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 5,
+          "upload_linear": 3211,
+          "upload_vram": 4417,
+          "ref_linear": 7990,
+          "ref_vram": 11740,
+          "transfer_linear_ms": 12179.069,
+          "transfer_vram_ms": 7393.226,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 8591,
+          "media": 420.067,
+          "paused": 0,
+          "ahead_KiB": [
+            16396,
+            16384
+          ],
+          "past_KiB": [
+            2042,
+            2048
+          ],
+          "span_s": 35.033,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 8540,
+          "media": 418.233,
+          "paused": 0,
+          "ready": 3,
+          "occupied": 3,
+          "pinned": 2,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 13,
+          "pending_serial": 12549,
+          "blocked_id": 17,
+          "blocked_serial": 12550,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 8649,
+          "start": 12559,
+          "n": 143,
+          "disposable": 67,
+          "eligible": 67,
+          "assigned": 61,
+          "ceiling": 6,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 8574,
+        "media": 419.892,
+        "active": 0,
+        "wall_ms": 4007226919726,
+        "duration_ms": 127,
+        "ring": 2
+      }
+    },
+    {
+      "start": {
+        "line": 8612,
+        "media": 420.924,
+        "active": 1,
+        "wall_ms": 4007226920762,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 8615,
+        "mask": 4,
+        "media": 420.924,
+        "ring": 0,
+        "kind": 3,
+        "serial": 12626,
+        "age": 277,
+        "predicted": 349,
+        "deadline": 188,
+        "empty_ms": 54,
+        "behind": 3,
+        "meta_ref": 0,
+        "cpu_serial": 12626,
+        "onset_media": 420.87,
+        "onset_serial": 12626,
+        "onset_kind": 3,
+        "onset_age": 223,
+        "onset_pred": 349,
+        "onset_behind": 2,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 8585,
+          "pos": 420.067,
+          "paused": 0,
+          "dt": 2001,
+          "cpu_pressure": [
+            45,
+            -1,
+            79,
+            -1
+          ],
+          "wakes": [
+            557,
+            0,
+            216,
+            0
+          ],
+          "mvd_ipc_pct": 90.64,
+          "mvd_calls": 33,
+          "gpu_queue_pct": 16.61,
+          "gpu_samples": 55,
+          "gpu_busy_delta": 14
+        },
+        "reserve": {
+          "line": 8586,
+          "media": 420.067,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 5,
+          "upload_linear": 3211,
+          "upload_vram": 4417,
+          "ref_linear": 7990,
+          "ref_vram": 11740,
+          "transfer_linear_ms": 12179.069,
+          "transfer_vram_ms": 7393.226,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 8591,
+          "media": 420.067,
+          "paused": 0,
+          "ahead_KiB": [
+            16396,
+            16384
+          ],
+          "past_KiB": [
+            2042,
+            2048
+          ],
+          "span_s": 35.033,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 8540,
+          "media": 418.233,
+          "paused": 0,
+          "ready": 3,
+          "occupied": 3,
+          "pinned": 2,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 13,
+          "pending_serial": 12549,
+          "blocked_id": 17,
+          "blocked_serial": 12550,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 8649,
+          "start": 12559,
+          "n": 143,
+          "disposable": 67,
+          "eligible": 67,
+          "assigned": 61,
+          "ceiling": 6,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 8617,
+        "media": 420.928,
+        "active": 0,
+        "wall_ms": 4007226920801,
+        "duration_ms": 39,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 10801,
+        "media": 606.463,
+        "active": 1,
+        "wall_ms": 4007227106344,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 10804,
+        "mask": 4,
+        "media": 606.463,
+        "ring": 0,
+        "kind": 0,
+        "serial": 18192,
+        "age": 318,
+        "predicted": 374,
+        "deadline": 221,
+        "empty_ms": 50,
+        "behind": 3,
+        "meta_ref": 0,
+        "cpu_serial": 18193,
+        "onset_media": 606.409,
+        "onset_serial": 18192,
+        "onset_kind": 3,
+        "onset_age": 268,
+        "onset_pred": 374,
+        "onset_behind": 2,
+        "onset_meta": 0
+      },
+      "reason": "unknown",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 10809,
+          "pos": 606.467,
+          "paused": 0,
+          "dt": 2007,
+          "cpu_pressure": [
+            59,
+            -1,
+            92,
+            -1
+          ],
+          "wakes": [
+            414,
+            0,
+            85,
+            0
+          ],
+          "mvd_ipc_pct": 91.7,
+          "mvd_calls": 32,
+          "gpu_queue_pct": 19.07,
+          "gpu_samples": 56,
+          "gpu_busy_delta": 7
+        },
+        "reserve": {
+          "line": 10810,
+          "media": 606.467,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 4536,
+          "upload_vram": 6391,
+          "ref_linear": 11627,
+          "ref_vram": 17200,
+          "transfer_linear_ms": 17379.362,
+          "transfer_vram_ms": 10708.775,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 10815,
+          "media": 606.467,
+          "paused": 0,
+          "ahead_KiB": [
+            10882,
+            16384
+          ],
+          "past_KiB": [
+            1962,
+            2048
+          ],
+          "span_s": 30.167,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 10871,
+          "media": 608.433,
+          "paused": 0,
+          "ready": 1,
+          "occupied": 5,
+          "pinned": 3,
+          "reclaimable": 2,
+          "pending": 1,
+          "pending_id": 23,
+          "pending_serial": 18255,
+          "blocked_id": 24,
+          "blocked_serial": 18256,
+          "missing_refs": 1,
+          "pending_needed": 1
+        },
+        "slow_cpu": {
+          "line": 10854,
+          "serial": 18192,
+          "pts": 606.367,
+          "compute_us": 79526,
+          "meta_us": 4,
+          "publish_us": 1404,
+          "parse_sample_us": [
+            808,
+            128
+          ],
+          "geometry_sample_us": [
+            209,
+            128
+          ],
+          "bytes": 11811
+        },
+        "slow_geometry": {
+          "line": 10855,
+          "serial": 18192,
+          "row_merge_us": 6527,
+          "row_enqueue_us": 0,
+          "row_wait_us": 0,
+          "rows": 68
+        },
+        "gop": {
+          "line": 10848,
+          "start": 18117,
+          "n": 111,
+          "disposable": 52,
+          "eligible": 52,
+          "assigned": 45,
+          "ceiling": 6,
+          "backlog": 1,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 1
+        }
+      },
+      "end": {
+        "line": 10806,
+        "media": 606.468,
+        "active": 0,
+        "wall_ms": 4007227106440,
+        "duration_ms": 96,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 10860,
+        "media": 607.788,
+        "active": 1,
+        "wall_ms": 4007227107763,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 10863,
+        "mask": 4,
+        "media": 607.788,
+        "ring": 0,
+        "kind": 3,
+        "serial": 18232,
+        "age": 242,
+        "predicted": 298,
+        "deadline": 156,
+        "empty_ms": 78,
+        "behind": 2,
+        "meta_ref": 0,
+        "cpu_serial": 18232,
+        "onset_media": 607.71,
+        "onset_serial": 18232,
+        "onset_kind": 5,
+        "onset_age": 164,
+        "onset_pred": 298,
+        "onset_behind": 1,
+        "onset_meta": 18231
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU metadata",
+      "context": {
+        "hardware": {
+          "line": 10869,
+          "pos": 608.433,
+          "paused": 0,
+          "dt": 2007,
+          "cpu_pressure": [
+            52,
+            -1,
+            85,
+            -1
+          ],
+          "wakes": [
+            488,
+            0,
+            154,
+            0
+          ],
+          "mvd_ipc_pct": 91.87,
+          "mvd_calls": 32,
+          "gpu_queue_pct": 19.38,
+          "gpu_samples": 59,
+          "gpu_busy_delta": 13
+        },
+        "reserve": {
+          "line": 10870,
+          "media": 608.433,
+          "paused": 0,
+          "ready": 1,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 5,
+          "upload_linear": 4536,
+          "upload_vram": 6422,
+          "ref_linear": 11627,
+          "ref_vram": 17302,
+          "transfer_linear_ms": 17379.362,
+          "transfer_vram_ms": 10764.143,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 10876,
+          "media": 608.433,
+          "paused": 0,
+          "ahead_KiB": [
+            12371,
+            16384
+          ],
+          "past_KiB": [
+            2047,
+            2048
+          ],
+          "span_s": 35.2,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 10871,
+          "media": 608.433,
+          "paused": 0,
+          "ready": 1,
+          "occupied": 5,
+          "pinned": 3,
+          "reclaimable": 2,
+          "pending": 1,
+          "pending_id": 23,
+          "pending_serial": 18255,
+          "blocked_id": 24,
+          "blocked_serial": 18256,
+          "missing_refs": 1,
+          "pending_needed": 1
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 10952,
+          "start": 18228,
+          "n": 121,
+          "disposable": 60,
+          "eligible": 60,
+          "assigned": 54,
+          "ceiling": 6,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 10865,
+        "media": 607.793,
+        "active": 0,
+        "wall_ms": 4007227107848,
+        "duration_ms": 85,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 10906,
+        "media": 609.787,
+        "active": 1,
+        "wall_ms": 4007227109846,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 10909,
+        "mask": 4,
+        "media": 609.787,
+        "ring": 0,
+        "kind": 3,
+        "serial": 18292,
+        "age": 256,
+        "predicted": 248,
+        "deadline": 181,
+        "empty_ms": 41,
+        "behind": 2,
+        "meta_ref": 0,
+        "cpu_serial": 18292,
+        "onset_media": 609.743,
+        "onset_serial": 18292,
+        "onset_kind": 3,
+        "onset_age": 215,
+        "onset_pred": 248,
+        "onset_behind": 2,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 10920,
+          "pos": 610.333,
+          "paused": 0,
+          "dt": 2006,
+          "cpu_pressure": [
+            46,
+            -1,
+            80,
+            -1
+          ],
+          "wakes": [
+            546,
+            0,
+            204,
+            0
+          ],
+          "mvd_ipc_pct": 89.21,
+          "mvd_calls": 31,
+          "gpu_queue_pct": 20.14,
+          "gpu_samples": 57,
+          "gpu_busy_delta": 6
+        },
+        "reserve": {
+          "line": 10921,
+          "media": 610.333,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 4,
+          "upload_linear": 4536,
+          "upload_vram": 6454,
+          "ref_linear": 11627,
+          "ref_vram": 17402,
+          "transfer_linear_ms": 17379.362,
+          "transfer_vram_ms": 10819.589,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 10926,
+          "media": 610.333,
+          "paused": 0,
+          "ahead_KiB": [
+            14067,
+            16384
+          ],
+          "past_KiB": [
+            2042,
+            2048
+          ],
+          "span_s": 41.433,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 10871,
+          "media": 608.433,
+          "paused": 0,
+          "ready": 1,
+          "occupied": 5,
+          "pinned": 3,
+          "reclaimable": 2,
+          "pending": 1,
+          "pending_id": 23,
+          "pending_serial": 18255,
+          "blocked_id": 24,
+          "blocked_serial": 18256,
+          "missing_refs": 1,
+          "pending_needed": 1
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 10952,
+          "start": 18228,
+          "n": 121,
+          "disposable": 60,
+          "eligible": 60,
+          "assigned": 54,
+          "ceiling": 6,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 10911,
+        "media": 609.792,
+        "active": 0,
+        "wall_ms": 4007227109933,
+        "duration_ms": 87,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 10944,
+        "media": 611.058,
+        "active": 1,
+        "wall_ms": 4007227111205,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 10947,
+        "mask": 4,
+        "media": 611.058,
+        "ring": 0,
+        "kind": 3,
+        "serial": 18329,
+        "age": 280,
+        "predicted": 190,
+        "deadline": 191,
+        "empty_ms": 33,
+        "behind": 2,
+        "meta_ref": 0,
+        "cpu_serial": 18329,
+        "onset_media": 611.024,
+        "onset_serial": 18329,
+        "onset_kind": 3,
+        "onset_age": 247,
+        "onset_pred": 190,
+        "onset_behind": 2,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 10920,
+          "pos": 610.333,
+          "paused": 0,
+          "dt": 2006,
+          "cpu_pressure": [
+            46,
+            -1,
+            80,
+            -1
+          ],
+          "wakes": [
+            546,
+            0,
+            204,
+            0
+          ],
+          "mvd_ipc_pct": 89.21,
+          "mvd_calls": 31,
+          "gpu_queue_pct": 20.14,
+          "gpu_samples": 57,
+          "gpu_busy_delta": 6
+        },
+        "reserve": {
+          "line": 10921,
+          "media": 610.333,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 4,
+          "upload_linear": 4536,
+          "upload_vram": 6454,
+          "ref_linear": 11627,
+          "ref_vram": 17402,
+          "transfer_linear_ms": 17379.362,
+          "transfer_vram_ms": 10819.589,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 10926,
+          "media": 610.333,
+          "paused": 0,
+          "ahead_KiB": [
+            14067,
+            16384
+          ],
+          "past_KiB": [
+            2042,
+            2048
+          ],
+          "span_s": 41.433,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 10871,
+          "media": 608.433,
+          "paused": 0,
+          "ready": 1,
+          "occupied": 5,
+          "pinned": 3,
+          "reclaimable": 2,
+          "pending": 1,
+          "pending_id": 23,
+          "pending_serial": 18255,
+          "blocked_id": 24,
+          "blocked_serial": 18256,
+          "missing_refs": 1,
+          "pending_needed": 1
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 10952,
+          "start": 18228,
+          "n": 121,
+          "disposable": 60,
+          "eligible": 60,
+          "assigned": 54,
+          "ceiling": 6,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 10949,
+        "media": 611.063,
+        "active": 0,
+        "wall_ms": 4007227111289,
+        "duration_ms": 84,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 11923,
+        "media": 693.823,
+        "active": 1,
+        "wall_ms": 4007227194056,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 11926,
+        "mask": 4,
+        "media": 693.823,
+        "ring": 0,
+        "kind": 3,
+        "serial": 20812,
+        "age": 436,
+        "predicted": 490,
+        "deadline": 350,
+        "empty_ms": 44,
+        "behind": 5,
+        "meta_ref": 0,
+        "cpu_serial": 20812,
+        "onset_media": 693.779,
+        "onset_serial": 20812,
+        "onset_kind": 3,
+        "onset_age": 392,
+        "onset_pred": 490,
+        "onset_behind": 4,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 11933,
+          "pos": 694.367,
+          "paused": 0,
+          "dt": 2007,
+          "cpu_pressure": [
+            48,
+            -1,
+            82,
+            -1
+          ],
+          "wakes": [
+            522,
+            0,
+            181,
+            0
+          ],
+          "mvd_ipc_pct": 91.9,
+          "mvd_calls": 36,
+          "gpu_queue_pct": 15.95,
+          "gpu_samples": 56,
+          "gpu_busy_delta": 3
+        },
+        "reserve": {
+          "line": 11934,
+          "media": 694.367,
+          "paused": 0,
+          "ready": 5,
+          "cap": 48,
+          "geometry": 2,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 5128,
+          "upload_vram": 7328,
+          "ref_linear": 13364,
+          "ref_vram": 19838,
+          "transfer_linear_ms": 19687.195,
+          "transfer_vram_ms": 12289.056,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 11940,
+          "media": 694.367,
+          "paused": 0,
+          "ahead_KiB": [
+            16394,
+            16384
+          ],
+          "past_KiB": [
+            2024,
+            2048
+          ],
+          "span_s": 21.433,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 11935,
+          "media": 694.367,
+          "paused": 0,
+          "ready": 5,
+          "occupied": 6,
+          "pinned": 6,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 15,
+          "pending_serial": 20834,
+          "blocked_id": 10,
+          "blocked_serial": 20838,
+          "missing_refs": 2,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 12008,
+          "start": 20761,
+          "n": 250,
+          "disposable": 104,
+          "eligible": 104,
+          "assigned": 93,
+          "ceiling": 5,
+          "backlog": 6,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 6
+        }
+      },
+      "end": {
+        "line": 11929,
+        "media": 693.828,
+        "active": 0,
+        "wall_ms": 4007227194177,
+        "duration_ms": 121,
+        "ring": 3
+      }
+    },
+    {
+      "start": {
+        "line": 12031,
+        "media": 701.523,
+        "active": 1,
+        "wall_ms": 4007227201876,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 12034,
+        "mask": 4,
+        "media": 701.523,
+        "ring": 0,
+        "kind": 2,
+        "serial": 21043,
+        "age": 210,
+        "predicted": 237,
+        "deadline": 130,
+        "empty_ms": 68,
+        "behind": 1,
+        "meta_ref": 0,
+        "cpu_serial": 21047,
+        "onset_media": 701.454,
+        "onset_serial": 21043,
+        "onset_kind": 2,
+        "onset_age": 142,
+        "onset_pred": 237,
+        "onset_behind": 0,
+        "onset_meta": 0
+      },
+      "reason": "MVD",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 12062,
+          "pos": 702.1,
+          "paused": 0,
+          "dt": 2005,
+          "cpu_pressure": [
+            20,
+            -1,
+            13,
+            -1
+          ],
+          "wakes": [
+            807,
+            0,
+            879,
+            0
+          ],
+          "mvd_ipc_pct": 99.63,
+          "mvd_calls": 47,
+          "gpu_queue_pct": 9.39,
+          "gpu_samples": 52,
+          "gpu_busy_delta": 0
+        },
+        "reserve": {
+          "line": 12063,
+          "media": 702.1,
+          "paused": 0,
+          "ready": 3,
+          "cap": 48,
+          "geometry": 1,
+          "live_linear": 0,
+          "live_vram": 5,
+          "upload_linear": 5128,
+          "upload_vram": 7480,
+          "ref_linear": 13364,
+          "ref_vram": 20153,
+          "transfer_linear_ms": 19687.195,
+          "transfer_vram_ms": 12536.24,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 12069,
+          "media": 702.1,
+          "paused": 0,
+          "ahead_KiB": [
+            16418,
+            16384
+          ],
+          "past_KiB": [
+            2033,
+            2048
+          ],
+          "span_s": 24.2,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 12064,
+          "media": 702.1,
+          "paused": 0,
+          "ready": 3,
+          "occupied": 5,
+          "pinned": 4,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 21,
+          "pending_serial": 21064,
+          "blocked_id": 17,
+          "blocked_serial": 21067,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 12140,
+          "start": 21011,
+          "n": 145,
+          "disposable": 58,
+          "eligible": 23,
+          "assigned": 23,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 35,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 12038,
+        "media": 701.528,
+        "active": 0,
+        "wall_ms": 4007227201961,
+        "duration_ms": 85,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 12047,
+        "media": 701.987,
+        "active": 1,
+        "wall_ms": 4007227202425,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 12050,
+        "mask": 4,
+        "media": 701.987,
+        "ring": 0,
+        "kind": 2,
+        "serial": 21057,
+        "age": 183,
+        "predicted": 221,
+        "deadline": 103,
+        "empty_ms": 54,
+        "behind": 1,
+        "meta_ref": 0,
+        "cpu_serial": 21061,
+        "onset_media": 701.934,
+        "onset_serial": 21057,
+        "onset_kind": 2,
+        "onset_age": 129,
+        "onset_pred": 221,
+        "onset_behind": 0,
+        "onset_meta": 0
+      },
+      "reason": "MVD",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 12062,
+          "pos": 702.1,
+          "paused": 0,
+          "dt": 2005,
+          "cpu_pressure": [
+            20,
+            -1,
+            13,
+            -1
+          ],
+          "wakes": [
+            807,
+            0,
+            879,
+            0
+          ],
+          "mvd_ipc_pct": 99.63,
+          "mvd_calls": 47,
+          "gpu_queue_pct": 9.39,
+          "gpu_samples": 52,
+          "gpu_busy_delta": 0
+        },
+        "reserve": {
+          "line": 12063,
+          "media": 702.1,
+          "paused": 0,
+          "ready": 3,
+          "cap": 48,
+          "geometry": 1,
+          "live_linear": 0,
+          "live_vram": 5,
+          "upload_linear": 5128,
+          "upload_vram": 7480,
+          "ref_linear": 13364,
+          "ref_vram": 20153,
+          "transfer_linear_ms": 19687.195,
+          "transfer_vram_ms": 12536.24,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 12069,
+          "media": 702.1,
+          "paused": 0,
+          "ahead_KiB": [
+            16418,
+            16384
+          ],
+          "past_KiB": [
+            2033,
+            2048
+          ],
+          "span_s": 24.2,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 12064,
+          "media": 702.1,
+          "paused": 0,
+          "ready": 3,
+          "occupied": 5,
+          "pinned": 4,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 21,
+          "pending_serial": 21064,
+          "blocked_id": 17,
+          "blocked_serial": 21067,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 12140,
+          "start": 21011,
+          "n": 145,
+          "disposable": 58,
+          "eligible": 23,
+          "assigned": 23,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 35,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 12053,
+        "media": 701.992,
+        "active": 0,
+        "wall_ms": 4007227202523,
+        "duration_ms": 98,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 12057,
+        "media": 702.188,
+        "active": 1,
+        "wall_ms": 4007227202722,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 12060,
+        "mask": 4,
+        "media": 702.188,
+        "ring": 0,
+        "kind": 2,
+        "serial": 21064,
+        "age": 205,
+        "predicted": 213,
+        "deadline": 107,
+        "empty_ms": 68,
+        "behind": 3,
+        "meta_ref": 0,
+        "cpu_serial": 21069,
+        "onset_media": 702.119,
+        "onset_serial": 21064,
+        "onset_kind": 2,
+        "onset_age": 137,
+        "onset_pred": 213,
+        "onset_behind": 1,
+        "onset_meta": 0
+      },
+      "reason": "MVD",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 12062,
+          "pos": 702.1,
+          "paused": 0,
+          "dt": 2005,
+          "cpu_pressure": [
+            20,
+            -1,
+            13,
+            -1
+          ],
+          "wakes": [
+            807,
+            0,
+            879,
+            0
+          ],
+          "mvd_ipc_pct": 99.63,
+          "mvd_calls": 47,
+          "gpu_queue_pct": 9.39,
+          "gpu_samples": 52,
+          "gpu_busy_delta": 0
+        },
+        "reserve": {
+          "line": 12063,
+          "media": 702.1,
+          "paused": 0,
+          "ready": 3,
+          "cap": 48,
+          "geometry": 1,
+          "live_linear": 0,
+          "live_vram": 5,
+          "upload_linear": 5128,
+          "upload_vram": 7480,
+          "ref_linear": 13364,
+          "ref_vram": 20153,
+          "transfer_linear_ms": 19687.195,
+          "transfer_vram_ms": 12536.24,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 12069,
+          "media": 702.1,
+          "paused": 0,
+          "ahead_KiB": [
+            16418,
+            16384
+          ],
+          "past_KiB": [
+            2033,
+            2048
+          ],
+          "span_s": 24.2,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 12064,
+          "media": 702.1,
+          "paused": 0,
+          "ready": 3,
+          "occupied": 5,
+          "pinned": 4,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 21,
+          "pending_serial": 21064,
+          "blocked_id": 17,
+          "blocked_serial": 21067,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 12140,
+          "start": 21011,
+          "n": 145,
+          "disposable": 58,
+          "eligible": 23,
+          "assigned": 23,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 35,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 12078,
+        "media": 702.193,
+        "active": 0,
+        "wall_ms": 4007227202766,
+        "duration_ms": 44,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 12087,
+        "media": 703.058,
+        "active": 1,
+        "wall_ms": 4007227203637,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 12090,
+        "mask": 4,
+        "media": 703.058,
+        "ring": 0,
+        "kind": 3,
+        "serial": 21089,
+        "age": 205,
+        "predicted": 228,
+        "deadline": 118,
+        "empty_ms": 77,
+        "behind": 1,
+        "meta_ref": 0,
+        "cpu_serial": 21089,
+        "onset_media": 702.98,
+        "onset_serial": 21089,
+        "onset_kind": 5,
+        "onset_age": 128,
+        "onset_pred": 228,
+        "onset_behind": 0,
+        "onset_meta": 21088
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU metadata",
+      "context": {
+        "hardware": {
+          "line": 12062,
+          "pos": 702.1,
+          "paused": 0,
+          "dt": 2005,
+          "cpu_pressure": [
+            20,
+            -1,
+            13,
+            -1
+          ],
+          "wakes": [
+            807,
+            0,
+            879,
+            0
+          ],
+          "mvd_ipc_pct": 99.63,
+          "mvd_calls": 47,
+          "gpu_queue_pct": 9.39,
+          "gpu_samples": 52,
+          "gpu_busy_delta": 0
+        },
+        "reserve": {
+          "line": 12063,
+          "media": 702.1,
+          "paused": 0,
+          "ready": 3,
+          "cap": 48,
+          "geometry": 1,
+          "live_linear": 0,
+          "live_vram": 5,
+          "upload_linear": 5128,
+          "upload_vram": 7480,
+          "ref_linear": 13364,
+          "ref_vram": 20153,
+          "transfer_linear_ms": 19687.195,
+          "transfer_vram_ms": 12536.24,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 12069,
+          "media": 702.1,
+          "paused": 0,
+          "ahead_KiB": [
+            16418,
+            16384
+          ],
+          "past_KiB": [
+            2033,
+            2048
+          ],
+          "span_s": 24.2,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 12064,
+          "media": 702.1,
+          "paused": 0,
+          "ready": 3,
+          "occupied": 5,
+          "pinned": 4,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 21,
+          "pending_serial": 21064,
+          "blocked_id": 17,
+          "blocked_serial": 21067,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 12140,
+          "start": 21011,
+          "n": 145,
+          "disposable": 58,
+          "eligible": 23,
+          "assigned": 23,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 35,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 12099,
+        "media": 703.063,
+        "active": 0,
+        "wall_ms": 4007227203745,
+        "duration_ms": 108,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 12131,
+        "media": 704.891,
+        "active": 1,
+        "wall_ms": 4007227205577,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 12134,
+        "mask": 4,
+        "media": 704.891,
+        "ring": 0,
+        "kind": 2,
+        "serial": 21145,
+        "age": 156,
+        "predicted": 213,
+        "deadline": 70,
+        "empty_ms": 420,
+        "behind": 1,
+        "meta_ref": 0,
+        "cpu_serial": 21146,
+        "onset_media": 704.471,
+        "onset_serial": 21133,
+        "onset_kind": 2,
+        "onset_age": 195,
+        "onset_pred": 225,
+        "onset_behind": 0,
+        "onset_meta": 0
+      },
+      "reason": "MVD",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 12110,
+          "pos": 704.067,
+          "paused": 0,
+          "dt": 2007,
+          "cpu_pressure": [
+            34,
+            -1,
+            51,
+            -1
+          ],
+          "wakes": [
+            670,
+            0,
+            499,
+            0
+          ],
+          "mvd_ipc_pct": 93.96,
+          "mvd_calls": 42,
+          "gpu_queue_pct": 13.28,
+          "gpu_samples": 59,
+          "gpu_busy_delta": 4
+        },
+        "reserve": {
+          "line": 12111,
+          "media": 704.067,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 2,
+          "upload_linear": 5128,
+          "upload_vram": 7522,
+          "ref_linear": 13364,
+          "ref_vram": 20213,
+          "transfer_linear_ms": 19687.195,
+          "transfer_vram_ms": 12598.744,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 12117,
+          "media": 704.067,
+          "paused": 0,
+          "ahead_KiB": [
+            16398,
+            16384
+          ],
+          "past_KiB": [
+            2026,
+            2048
+          ],
+          "span_s": 25.167,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 12112,
+          "media": 704.067,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 2,
+          "pinned": 0,
+          "reclaimable": 2,
+          "pending": 0,
+          "pending_id": 2,
+          "pending_serial": 21121,
+          "blocked_id": 12,
+          "blocked_serial": 21123,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 12140,
+          "start": 21011,
+          "n": 145,
+          "disposable": 58,
+          "eligible": 23,
+          "assigned": 23,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 35,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 12136,
+        "media": 704.896,
+        "active": 0,
+        "wall_ms": 4007227205650,
+        "duration_ms": 73,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 12232,
+        "media": 710.758,
+        "active": 1,
+        "wall_ms": 4007227211521,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 12235,
+        "mask": 4,
+        "media": 710.758,
+        "ring": 0,
+        "kind": 3,
+        "serial": 21321,
+        "age": 321,
+        "predicted": 296,
+        "deadline": 246,
+        "empty_ms": 49,
+        "behind": 4,
+        "meta_ref": 0,
+        "cpu_serial": 21321,
+        "onset_media": 710.709,
+        "onset_serial": 21321,
+        "onset_kind": 3,
+        "onset_age": 272,
+        "onset_pred": 296,
+        "onset_behind": 3,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 12207,
+          "pos": 710.0,
+          "paused": 0,
+          "dt": 2006,
+          "cpu_pressure": [
+            46,
+            -1,
+            67,
+            -1
+          ],
+          "wakes": [
+            549,
+            0,
+            335,
+            0
+          ],
+          "mvd_ipc_pct": 92.05,
+          "mvd_calls": 37,
+          "gpu_queue_pct": 16.88,
+          "gpu_samples": 60,
+          "gpu_busy_delta": 2
+        },
+        "reserve": {
+          "line": 12208,
+          "media": 710.0,
+          "paused": 0,
+          "ready": 2,
+          "cap": 48,
+          "geometry": 1,
+          "live_linear": 0,
+          "live_vram": 4,
+          "upload_linear": 5132,
+          "upload_vram": 7638,
+          "ref_linear": 13371,
+          "ref_vram": 20440,
+          "transfer_linear_ms": 19705.074,
+          "transfer_vram_ms": 12780.452,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 12214,
+          "media": 710.0,
+          "paused": 0,
+          "ahead_KiB": [
+            16407,
+            16384
+          ],
+          "past_KiB": [
+            2047,
+            2048
+          ],
+          "span_s": 26.833,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 12209,
+          "media": 710.0,
+          "paused": 0,
+          "ready": 2,
+          "occupied": 4,
+          "pinned": 4,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 6,
+          "pending_serial": 21300,
+          "blocked_id": 21,
+          "blocked_serial": 21302,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 12284,
+          "start": 21277,
+          "n": 98,
+          "disposable": 37,
+          "eligible": 37,
+          "assigned": 33,
+          "ceiling": 0,
+          "backlog": 3,
+          "balance": 1,
+          "incompatible": 0,
+          "relative": 3
+        }
+      },
+      "end": {
+        "line": 12237,
+        "media": 710.767,
+        "active": 0,
+        "wall_ms": 4007227211643,
+        "duration_ms": 122,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 12246,
+        "media": 711.427,
+        "active": 1,
+        "wall_ms": 4007227212308,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 12249,
+        "mask": 4,
+        "media": 711.427,
+        "ring": 0,
+        "kind": 3,
+        "serial": 21341,
+        "age": 399,
+        "predicted": 419,
+        "deadline": 306,
+        "empty_ms": 53,
+        "behind": 5,
+        "meta_ref": 0,
+        "cpu_serial": 21341,
+        "onset_media": 711.374,
+        "onset_serial": 21341,
+        "onset_kind": 3,
+        "onset_age": 346,
+        "onset_pred": 419,
+        "onset_behind": 4,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 12259,
+          "pos": 711.767,
+          "paused": 0,
+          "dt": 2017,
+          "cpu_pressure": [
+            56,
+            -1,
+            90,
+            -1
+          ],
+          "wakes": [
+            450,
+            0,
+            103,
+            0
+          ],
+          "mvd_ipc_pct": 92.57,
+          "mvd_calls": 36,
+          "gpu_queue_pct": 17.02,
+          "gpu_samples": 53,
+          "gpu_busy_delta": 16
+        },
+        "reserve": {
+          "line": 12260,
+          "media": 711.767,
+          "paused": 0,
+          "ready": 1,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 5133,
+          "upload_vram": 7672,
+          "ref_linear": 13374,
+          "ref_vram": 20521,
+          "transfer_linear_ms": 19709.875,
+          "transfer_vram_ms": 12842.132,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 12265,
+          "media": 711.767,
+          "paused": 0,
+          "ahead_KiB": [
+            16384,
+            16384
+          ],
+          "past_KiB": [
+            2044,
+            2048
+          ],
+          "span_s": 29.567,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 12209,
+          "media": 710.0,
+          "paused": 0,
+          "ready": 2,
+          "occupied": 4,
+          "pinned": 4,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 6,
+          "pending_serial": 21300,
+          "blocked_id": 21,
+          "blocked_serial": 21302,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 12284,
+          "start": 21277,
+          "n": 98,
+          "disposable": 37,
+          "eligible": 37,
+          "assigned": 33,
+          "ceiling": 0,
+          "backlog": 3,
+          "balance": 1,
+          "incompatible": 0,
+          "relative": 3
+        }
+      },
+      "end": {
+        "line": 12251,
+        "media": 711.432,
+        "active": 0,
+        "wall_ms": 4007227212354,
+        "duration_ms": 46,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 12276,
+        "media": 712.058,
+        "active": 1,
+        "wall_ms": 4007227212987,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 12279,
+        "mask": 4,
+        "media": 712.058,
+        "ring": 0,
+        "kind": 3,
+        "serial": 21359,
+        "age": 462,
+        "predicted": 526,
+        "deadline": 387,
+        "empty_ms": 40,
+        "behind": 5,
+        "meta_ref": 0,
+        "cpu_serial": 21359,
+        "onset_media": 712.019,
+        "onset_serial": 21359,
+        "onset_kind": 3,
+        "onset_age": 422,
+        "onset_pred": 526,
+        "onset_behind": 4,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 12259,
+          "pos": 711.767,
+          "paused": 0,
+          "dt": 2017,
+          "cpu_pressure": [
+            56,
+            -1,
+            90,
+            -1
+          ],
+          "wakes": [
+            450,
+            0,
+            103,
+            0
+          ],
+          "mvd_ipc_pct": 92.57,
+          "mvd_calls": 36,
+          "gpu_queue_pct": 17.02,
+          "gpu_samples": 53,
+          "gpu_busy_delta": 16
+        },
+        "reserve": {
+          "line": 12260,
+          "media": 711.767,
+          "paused": 0,
+          "ready": 1,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 5133,
+          "upload_vram": 7672,
+          "ref_linear": 13374,
+          "ref_vram": 20521,
+          "transfer_linear_ms": 19709.875,
+          "transfer_vram_ms": 12842.132,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 12265,
+          "media": 711.767,
+          "paused": 0,
+          "ahead_KiB": [
+            16384,
+            16384
+          ],
+          "past_KiB": [
+            2044,
+            2048
+          ],
+          "span_s": 29.567,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 12209,
+          "media": 710.0,
+          "paused": 0,
+          "ready": 2,
+          "occupied": 4,
+          "pinned": 4,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 6,
+          "pending_serial": 21300,
+          "blocked_id": 21,
+          "blocked_serial": 21302,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 12284,
+          "start": 21277,
+          "n": 98,
+          "disposable": 37,
+          "eligible": 37,
+          "assigned": 33,
+          "ceiling": 0,
+          "backlog": 3,
+          "balance": 1,
+          "incompatible": 0,
+          "relative": 3
+        }
+      },
+      "end": {
+        "line": 12281,
+        "media": 712.063,
+        "active": 0,
+        "wall_ms": 4007227213107,
+        "duration_ms": 120,
+        "ring": 3
+      }
+    },
+    {
+      "start": {
+        "line": 12331,
+        "media": 714.062,
+        "active": 1,
+        "wall_ms": 4007227215112,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 12334,
+        "mask": 4,
+        "media": 714.062,
+        "ring": 0,
+        "kind": 3,
+        "serial": 21419,
+        "age": 432,
+        "predicted": 454,
+        "deadline": 354,
+        "empty_ms": 42,
+        "behind": 4,
+        "meta_ref": 0,
+        "cpu_serial": 21419,
+        "onset_media": 714.018,
+        "onset_serial": 21419,
+        "onset_kind": 3,
+        "onset_age": 390,
+        "onset_pred": 454,
+        "onset_behind": 4,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 12311,
+          "pos": 713.667,
+          "paused": 0,
+          "dt": 2002,
+          "cpu_pressure": [
+            41,
+            -1,
+            69,
+            -1
+          ],
+          "wakes": [
+            600,
+            0,
+            317,
+            0
+          ],
+          "mvd_ipc_pct": 91.29,
+          "mvd_calls": 38,
+          "gpu_queue_pct": 14.86,
+          "gpu_samples": 57,
+          "gpu_busy_delta": 2
+        },
+        "reserve": {
+          "line": 12312,
+          "media": 713.667,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 5133,
+          "upload_vram": 7711,
+          "ref_linear": 13374,
+          "ref_vram": 20589,
+          "transfer_linear_ms": 19709.875,
+          "transfer_vram_ms": 12907.237,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 12317,
+          "media": 713.667,
+          "paused": 0,
+          "ahead_KiB": [
+            16382,
+            16384
+          ],
+          "past_KiB": [
+            2044,
+            2048
+          ],
+          "span_s": 32.5,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 12209,
+          "media": 710.0,
+          "paused": 0,
+          "ready": 2,
+          "occupied": 4,
+          "pinned": 4,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 6,
+          "pending_serial": 21300,
+          "blocked_id": 21,
+          "blocked_serial": 21302,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 12339,
+          "start": 21375,
+          "n": 59,
+          "disposable": 21,
+          "eligible": 21,
+          "assigned": 19,
+          "ceiling": 0,
+          "backlog": 2,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 2
+        }
+      },
+      "end": {
+        "line": 12336,
+        "media": 714.067,
+        "active": 0,
+        "wall_ms": 4007227215234,
+        "duration_ms": 122,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 12389,
+        "media": 716.927,
+        "active": 1,
+        "wall_ms": 4007227218097,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 12392,
+        "mask": 4,
+        "media": 716.927,
+        "ring": 0,
+        "kind": 2,
+        "serial": 21505,
+        "age": 174,
+        "predicted": 221,
+        "deadline": 82,
+        "empty_ms": 316,
+        "behind": 1,
+        "meta_ref": 0,
+        "cpu_serial": 21506,
+        "onset_media": 716.609,
+        "onset_serial": 21497,
+        "onset_kind": 2,
+        "onset_age": 212,
+        "onset_pred": 171,
+        "onset_behind": 0,
+        "onset_meta": 0
+      },
+      "reason": "MVD",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 12416,
+          "pos": 717.267,
+          "paused": 0,
+          "dt": 2008,
+          "cpu_pressure": [
+            43,
+            -1,
+            53,
+            -1
+          ],
+          "wakes": [
+            573,
+            0,
+            473,
+            0
+          ],
+          "mvd_ipc_pct": 93.79,
+          "mvd_calls": 42,
+          "gpu_queue_pct": 11.66,
+          "gpu_samples": 52,
+          "gpu_busy_delta": 4
+        },
+        "reserve": {
+          "line": 12417,
+          "media": 717.267,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 8,
+          "upload_linear": 5134,
+          "upload_vram": 7789,
+          "ref_linear": 13374,
+          "ref_vram": 20711,
+          "transfer_linear_ms": 19713.08,
+          "transfer_vram_ms": 13033.333,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 12422,
+          "media": 717.267,
+          "paused": 0,
+          "ahead_KiB": [
+            15180,
+            16384
+          ],
+          "past_KiB": [
+            2009,
+            2048
+          ],
+          "span_s": 36.5,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 12209,
+          "media": 710.0,
+          "paused": 0,
+          "ready": 2,
+          "occupied": 4,
+          "pinned": 4,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 6,
+          "pending_serial": 21300,
+          "blocked_id": 21,
+          "blocked_serial": 21302,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 12415,
+          "start": 21472,
+          "n": 60,
+          "disposable": 15,
+          "eligible": 15,
+          "assigned": 15,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 12395,
+        "media": 716.932,
+        "active": 0,
+        "wall_ms": 4007227218226,
+        "duration_ms": 129,
+        "ring": 0
+      }
+    },
+    {
+      "start": {
+        "line": 12399,
+        "media": 717.196,
+        "active": 1,
+        "wall_ms": 4007227218493,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 12402,
+        "mask": 4,
+        "media": 717.196,
+        "ring": 0,
+        "kind": 3,
+        "serial": 21514,
+        "age": 257,
+        "predicted": 257,
+        "deadline": 163,
+        "empty_ms": 93,
+        "behind": 3,
+        "meta_ref": 0,
+        "cpu_serial": 21514,
+        "onset_media": 717.103,
+        "onset_serial": 21514,
+        "onset_kind": 5,
+        "onset_age": 164,
+        "onset_pred": 257,
+        "onset_behind": 1,
+        "onset_meta": 21513
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU metadata",
+      "context": {
+        "hardware": {
+          "line": 12416,
+          "pos": 717.267,
+          "paused": 0,
+          "dt": 2008,
+          "cpu_pressure": [
+            43,
+            -1,
+            53,
+            -1
+          ],
+          "wakes": [
+            573,
+            0,
+            473,
+            0
+          ],
+          "mvd_ipc_pct": 93.79,
+          "mvd_calls": 42,
+          "gpu_queue_pct": 11.66,
+          "gpu_samples": 52,
+          "gpu_busy_delta": 4
+        },
+        "reserve": {
+          "line": 12417,
+          "media": 717.267,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 8,
+          "upload_linear": 5134,
+          "upload_vram": 7789,
+          "ref_linear": 13374,
+          "ref_vram": 20711,
+          "transfer_linear_ms": 19713.08,
+          "transfer_vram_ms": 13033.333,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 12422,
+          "media": 717.267,
+          "paused": 0,
+          "ahead_KiB": [
+            15180,
+            16384
+          ],
+          "past_KiB": [
+            2009,
+            2048
+          ],
+          "span_s": 36.5,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 12209,
+          "media": 710.0,
+          "paused": 0,
+          "ready": 2,
+          "occupied": 4,
+          "pinned": 4,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 6,
+          "pending_serial": 21300,
+          "blocked_id": 21,
+          "blocked_serial": 21302,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": {
+          "line": 12408,
+          "serial": 21514,
+          "pts": 717.1,
+          "compute_us": 101493,
+          "meta_us": 113587,
+          "publish_us": 2317,
+          "parse_sample_us": [
+            1300,
+            127
+          ],
+          "geometry_sample_us": [
+            208,
+            127
+          ],
+          "bytes": 53374
+        },
+        "slow_geometry": {
+          "line": 12409,
+          "serial": 21514,
+          "row_merge_us": 5795,
+          "row_enqueue_us": 0,
+          "row_wait_us": 0,
+          "rows": 68
+        },
+        "gop": {
+          "line": 12415,
+          "start": 21472,
+          "n": 60,
+          "disposable": 15,
+          "eligible": 15,
+          "assigned": 15,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 12404,
+        "media": 717.201,
+        "active": 0,
+        "wall_ms": 4007227218646,
+        "duration_ms": 153,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 12432,
+        "media": 717.455,
+        "active": 1,
+        "wall_ms": 4007227218903,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 12435,
+        "mask": 4,
+        "media": 717.455,
+        "ring": 0,
+        "kind": 3,
+        "serial": 21522,
+        "age": 432,
+        "predicted": 424,
+        "deadline": 200,
+        "empty_ms": 52,
+        "behind": 6,
+        "meta_ref": 0,
+        "cpu_serial": 21522,
+        "onset_media": 717.401,
+        "onset_serial": 21522,
+        "onset_kind": 3,
+        "onset_age": 380,
+        "onset_pred": 424,
+        "onset_behind": 5,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 12416,
+          "pos": 717.267,
+          "paused": 0,
+          "dt": 2008,
+          "cpu_pressure": [
+            43,
+            -1,
+            53,
+            -1
+          ],
+          "wakes": [
+            573,
+            0,
+            473,
+            0
+          ],
+          "mvd_ipc_pct": 93.79,
+          "mvd_calls": 42,
+          "gpu_queue_pct": 11.66,
+          "gpu_samples": 52,
+          "gpu_busy_delta": 4
+        },
+        "reserve": {
+          "line": 12417,
+          "media": 717.267,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 8,
+          "upload_linear": 5134,
+          "upload_vram": 7789,
+          "ref_linear": 13374,
+          "ref_vram": 20711,
+          "transfer_linear_ms": 19713.08,
+          "transfer_vram_ms": 13033.333,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 12422,
+          "media": 717.267,
+          "paused": 0,
+          "ahead_KiB": [
+            15180,
+            16384
+          ],
+          "past_KiB": [
+            2009,
+            2048
+          ],
+          "span_s": 36.5,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 12209,
+          "media": 710.0,
+          "paused": 0,
+          "ready": 2,
+          "occupied": 4,
+          "pinned": 4,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 6,
+          "pending_serial": 21300,
+          "blocked_id": 21,
+          "blocked_serial": 21302,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 12415,
+          "start": 21472,
+          "n": 60,
+          "disposable": 15,
+          "eligible": 15,
+          "assigned": 15,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 12438,
+        "media": 717.46,
+        "active": 0,
+        "wall_ms": 4007227219039,
+        "duration_ms": 136,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 12444,
+        "media": 717.724,
+        "active": 1,
+        "wall_ms": 4007227219305,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 12447,
+        "mask": 4,
+        "media": 717.724,
+        "ring": 0,
+        "kind": 3,
+        "serial": 21529,
+        "age": 600,
+        "predicted": 620,
+        "deadline": 378,
+        "empty_ms": 57,
+        "behind": 10,
+        "meta_ref": 0,
+        "cpu_serial": 21529,
+        "onset_media": 717.665,
+        "onset_serial": 21529,
+        "onset_kind": 3,
+        "onset_age": 543,
+        "onset_pred": 620,
+        "onset_behind": 9,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 12416,
+          "pos": 717.267,
+          "paused": 0,
+          "dt": 2008,
+          "cpu_pressure": [
+            43,
+            -1,
+            53,
+            -1
+          ],
+          "wakes": [
+            573,
+            0,
+            473,
+            0
+          ],
+          "mvd_ipc_pct": 93.79,
+          "mvd_calls": 42,
+          "gpu_queue_pct": 11.66,
+          "gpu_samples": 52,
+          "gpu_busy_delta": 4
+        },
+        "reserve": {
+          "line": 12417,
+          "media": 717.267,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 8,
+          "upload_linear": 5134,
+          "upload_vram": 7789,
+          "ref_linear": 13374,
+          "ref_vram": 20711,
+          "transfer_linear_ms": 19713.08,
+          "transfer_vram_ms": 13033.333,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 12422,
+          "media": 717.267,
+          "paused": 0,
+          "ahead_KiB": [
+            15180,
+            16384
+          ],
+          "past_KiB": [
+            2009,
+            2048
+          ],
+          "span_s": 36.5,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 12209,
+          "media": 710.0,
+          "paused": 0,
+          "ready": 2,
+          "occupied": 4,
+          "pinned": 4,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 6,
+          "pending_serial": 21300,
+          "blocked_id": 21,
+          "blocked_serial": 21302,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": {
+          "line": 12495,
+          "serial": 21529,
+          "pts": 717.633,
+          "compute_us": 96802,
+          "meta_us": 4,
+          "publish_us": 1816,
+          "parse_sample_us": [
+            1000,
+            127
+          ],
+          "geometry_sample_us": [
+            229,
+            127
+          ],
+          "bytes": 41685
+        },
+        "slow_geometry": {
+          "line": 12496,
+          "serial": 21529,
+          "row_merge_us": 5433,
+          "row_enqueue_us": 0,
+          "row_wait_us": 0,
+          "rows": 68
+        },
+        "gop": {
+          "line": 12415,
+          "start": 21472,
+          "n": 60,
+          "disposable": 15,
+          "eligible": 15,
+          "assigned": 15,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 12450,
+        "media": 717.729,
+        "active": 0,
+        "wall_ms": 4007227219357,
+        "duration_ms": 52,
+        "ring": 9
+      }
+    },
+    {
+      "start": {
+        "line": 13305,
+        "media": 788.859,
+        "active": 1,
+        "wall_ms": 4007227290489,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 13308,
+        "mask": 4,
+        "media": 788.859,
+        "ring": 0,
+        "kind": 0,
+        "serial": 23663,
+        "age": 260,
+        "predicted": 180,
+        "deadline": 171,
+        "empty_ms": 46,
+        "behind": 3,
+        "meta_ref": 0,
+        "cpu_serial": 23664,
+        "onset_media": 788.81,
+        "onset_serial": 23663,
+        "onset_kind": 3,
+        "onset_age": 214,
+        "onset_pred": 180,
+        "onset_behind": 2,
+        "onset_meta": 0
+      },
+      "reason": "unknown",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 13318,
+          "pos": 789.267,
+          "paused": 0,
+          "dt": 2006,
+          "cpu_pressure": [
+            45,
+            -1,
+            62,
+            -1
+          ],
+          "wakes": [
+            561,
+            0,
+            390,
+            0
+          ],
+          "mvd_ipc_pct": 92.26,
+          "mvd_calls": 41,
+          "gpu_queue_pct": 15.75,
+          "gpu_samples": 57,
+          "gpu_busy_delta": 5
+        },
+        "reserve": {
+          "line": 13319,
+          "media": 789.267,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 5666,
+          "upload_vram": 8507,
+          "ref_linear": 14902,
+          "ref_vram": 22774,
+          "transfer_linear_ms": 21791.183,
+          "transfer_vram_ms": 14247.886,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 13324,
+          "media": 789.267,
+          "paused": 0,
+          "ahead_KiB": [
+            16291,
+            16384
+          ],
+          "past_KiB": [
+            1983,
+            2048
+          ],
+          "span_s": 44.2,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 13390,
+          "media": 793.2,
+          "paused": 0,
+          "ready": 10,
+          "occupied": 11,
+          "pinned": 8,
+          "reclaimable": 0,
+          "pending": 1,
+          "pending_id": 1,
+          "pending_serial": 23806,
+          "blocked_id": 21,
+          "blocked_serial": 23808,
+          "missing_refs": 2,
+          "pending_needed": 1
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 13333,
+          "start": 23631,
+          "n": 60,
+          "disposable": 18,
+          "eligible": 18,
+          "assigned": 18,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 13310,
+        "media": 788.864,
+        "active": 0,
+        "wall_ms": 4007227290577,
+        "duration_ms": 88,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 13338,
+        "media": 790.487,
+        "active": 1,
+        "wall_ms": 4007227292206,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 13341,
+        "mask": 4,
+        "media": 790.487,
+        "ring": 0,
+        "kind": 3,
+        "serial": 23712,
+        "age": 286,
+        "predicted": 166,
+        "deadline": 201,
+        "empty_ms": 35,
+        "behind": 3,
+        "meta_ref": 0,
+        "cpu_serial": 23712,
+        "onset_media": 790.453,
+        "onset_serial": 23712,
+        "onset_kind": 3,
+        "onset_age": 251,
+        "onset_pred": 166,
+        "onset_behind": 2,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 13350,
+          "pos": 791.167,
+          "paused": 0,
+          "dt": 2002,
+          "cpu_pressure": [
+            50,
+            -1,
+            86,
+            -1
+          ],
+          "wakes": [
+            505,
+            0,
+            146,
+            0
+          ],
+          "mvd_ipc_pct": 91.28,
+          "mvd_calls": 33,
+          "gpu_queue_pct": 18.93,
+          "gpu_samples": 57,
+          "gpu_busy_delta": 9
+        },
+        "reserve": {
+          "line": 13351,
+          "media": 791.167,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 7,
+          "upload_linear": 5666,
+          "upload_vram": 8540,
+          "ref_linear": 14902,
+          "ref_vram": 22872,
+          "transfer_linear_ms": 21791.183,
+          "transfer_vram_ms": 14312.054,
+          "peak": 43,
+          "pool_full": 0
+        },
+        "queue": {
+          "line": 13356,
+          "media": 791.167,
+          "paused": 0,
+          "ahead_KiB": [
+            16391,
+            16384
+          ],
+          "past_KiB": [
+            2015,
+            2048
+          ],
+          "span_s": 46.0,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 13390,
+          "media": 793.2,
+          "paused": 0,
+          "ready": 10,
+          "occupied": 11,
+          "pinned": 8,
+          "reclaimable": 0,
+          "pending": 1,
+          "pending_id": 1,
+          "pending_serial": 23806,
+          "blocked_id": 21,
+          "blocked_serial": 23808,
+          "missing_refs": 2,
+          "pending_needed": 1
+        },
+        "slow_cpu": {
+          "line": 13386,
+          "serial": 23712,
+          "pts": 790.4,
+          "compute_us": 73764,
+          "meta_us": 5,
+          "publish_us": 1971,
+          "parse_sample_us": [
+            633,
+            128
+          ],
+          "geometry_sample_us": [
+            201,
+            128
+          ],
+          "bytes": 10146
+        },
+        "slow_geometry": {
+          "line": 13387,
+          "serial": 23712,
+          "row_merge_us": 4708,
+          "row_enqueue_us": 0,
+          "row_wait_us": 0,
+          "rows": 68
+        },
+        "gop": {
+          "line": 13373,
+          "start": 23691,
+          "n": 69,
+          "disposable": 34,
+          "eligible": 34,
+          "assigned": 28,
+          "ceiling": 6,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 13345,
+        "media": 790.492,
+        "active": 0,
+        "wall_ms": 4007227292305,
+        "duration_ms": 99,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 18070,
+        "media": 1206.629,
+        "active": 1,
+        "wall_ms": 4007227708449,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18073,
+        "mask": 4,
+        "media": 1206.629,
+        "ring": 0,
+        "kind": 3,
+        "serial": 36196,
+        "age": 204,
+        "predicted": 233,
+        "deadline": 114,
+        "empty_ms": 289,
+        "behind": 1,
+        "meta_ref": 0,
+        "cpu_serial": 36196,
+        "onset_media": 1206.341,
+        "onset_serial": 36189,
+        "onset_kind": 2,
+        "onset_age": 200,
+        "onset_pred": 217,
+        "onset_behind": 0,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 18054,
+          "pos": 1206.3,
+          "paused": 0,
+          "dt": 2002,
+          "cpu_pressure": [
+            36,
+            -1,
+            65,
+            -1
+          ],
+          "wakes": [
+            645,
+            0,
+            353,
+            0
+          ],
+          "mvd_ipc_pct": 92.6,
+          "mvd_calls": 38,
+          "gpu_queue_pct": 17.07,
+          "gpu_samples": 59,
+          "gpu_busy_delta": 7
+        },
+        "reserve": {
+          "line": 18055,
+          "media": 1206.3,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 1,
+          "upload_linear": 10320,
+          "upload_vram": 11285,
+          "ref_linear": 27278,
+          "ref_vram": 30514,
+          "transfer_linear_ms": 39205.784,
+          "transfer_vram_ms": 18791.742,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18061,
+          "media": 1206.3,
+          "paused": 0,
+          "ahead_KiB": [
+            16393,
+            16384
+          ],
+          "past_KiB": [
+            2045,
+            2048
+          ],
+          "span_s": 20.0,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 18056,
+          "media": 1206.3,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 20,
+          "pending_serial": 36188,
+          "blocked_id": 8,
+          "blocked_serial": 36189,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18193,
+          "start": 36137,
+          "n": 226,
+          "disposable": 55,
+          "eligible": 55,
+          "assigned": 54,
+          "ceiling": 0,
+          "backlog": 1,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 1
+        }
+      },
+      "end": {
+        "line": 18075,
+        "media": 1206.634,
+        "active": 0,
+        "wall_ms": 4007227708500,
+        "duration_ms": 51,
+        "ring": 0
+      }
+    },
+    {
+      "start": {
+        "line": 18078,
+        "media": 1207.025,
+        "active": 1,
+        "wall_ms": 4007227708895,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18081,
+        "mask": 4,
+        "media": 1207.025,
+        "ring": 0,
+        "kind": 3,
+        "serial": 36208,
+        "age": 196,
+        "predicted": 227,
+        "deadline": 108,
+        "empty_ms": 360,
+        "behind": 1,
+        "meta_ref": 0,
+        "cpu_serial": 36208,
+        "onset_media": 1206.668,
+        "onset_serial": 36199,
+        "onset_kind": 2,
+        "onset_age": 168,
+        "onset_pred": 159,
+        "onset_behind": 0,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 18054,
+          "pos": 1206.3,
+          "paused": 0,
+          "dt": 2002,
+          "cpu_pressure": [
+            36,
+            -1,
+            65,
+            -1
+          ],
+          "wakes": [
+            645,
+            0,
+            353,
+            0
+          ],
+          "mvd_ipc_pct": 92.6,
+          "mvd_calls": 38,
+          "gpu_queue_pct": 17.07,
+          "gpu_samples": 59,
+          "gpu_busy_delta": 7
+        },
+        "reserve": {
+          "line": 18055,
+          "media": 1206.3,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 1,
+          "upload_linear": 10320,
+          "upload_vram": 11285,
+          "ref_linear": 27278,
+          "ref_vram": 30514,
+          "transfer_linear_ms": 39205.784,
+          "transfer_vram_ms": 18791.742,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18061,
+          "media": 1206.3,
+          "paused": 0,
+          "ahead_KiB": [
+            16393,
+            16384
+          ],
+          "past_KiB": [
+            2045,
+            2048
+          ],
+          "span_s": 20.0,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 18056,
+          "media": 1206.3,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 20,
+          "pending_serial": 36188,
+          "blocked_id": 8,
+          "blocked_serial": 36189,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18193,
+          "start": 36137,
+          "n": 226,
+          "disposable": 55,
+          "eligible": 55,
+          "assigned": 54,
+          "ceiling": 0,
+          "backlog": 1,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 1
+        }
+      },
+      "end": {
+        "line": 18083,
+        "media": 1207.03,
+        "active": 0,
+        "wall_ms": 4007227708959,
+        "duration_ms": 64,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 18097,
+        "media": 1208.101,
+        "active": 1,
+        "wall_ms": 4007227710034,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18100,
+        "mask": 4,
+        "media": 1208.101,
+        "ring": 0,
+        "kind": 2,
+        "serial": 36240,
+        "age": 182,
+        "predicted": 193,
+        "deadline": 89,
+        "empty_ms": 460,
+        "behind": 1,
+        "meta_ref": 0,
+        "cpu_serial": 36241,
+        "onset_media": 1207.641,
+        "onset_serial": 36228,
+        "onset_kind": 2,
+        "onset_age": 157,
+        "onset_pred": 159,
+        "onset_behind": 0,
+        "onset_meta": 0
+      },
+      "reason": "MVD",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 18105,
+          "pos": 1208.1,
+          "paused": 0,
+          "dt": 2000,
+          "cpu_pressure": [
+            20,
+            -1,
+            22,
+            -1
+          ],
+          "wakes": [
+            803,
+            0,
+            789,
+            0
+          ],
+          "mvd_ipc_pct": 97.67,
+          "mvd_calls": 48,
+          "gpu_queue_pct": 11.35,
+          "gpu_samples": 54,
+          "gpu_busy_delta": 0
+        },
+        "reserve": {
+          "line": 18106,
+          "media": 1208.1,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 1,
+          "upload_linear": 10320,
+          "upload_vram": 11333,
+          "ref_linear": 27278,
+          "ref_vram": 30538,
+          "transfer_linear_ms": 39205.784,
+          "transfer_vram_ms": 18859.535,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18112,
+          "media": 1208.1,
+          "paused": 0,
+          "ahead_KiB": [
+            16396,
+            16384
+          ],
+          "past_KiB": [
+            2033,
+            2048
+          ],
+          "span_s": 19.333,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 18107,
+          "media": 1208.1,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 0,
+          "pending_serial": 36242,
+          "blocked_id": 19,
+          "blocked_serial": 36243,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18193,
+          "start": 36137,
+          "n": 226,
+          "disposable": 55,
+          "eligible": 55,
+          "assigned": 54,
+          "ceiling": 0,
+          "backlog": 1,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 1
+        }
+      },
+      "end": {
+        "line": 18102,
+        "media": 1208.106,
+        "active": 0,
+        "wall_ms": 4007227710104,
+        "duration_ms": 70,
+        "ring": 0
+      }
+    },
+    {
+      "start": {
+        "line": 18122,
+        "media": 1208.663,
+        "active": 1,
+        "wall_ms": 4007227710669,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18125,
+        "mask": 4,
+        "media": 1208.663,
+        "ring": 0,
+        "kind": 5,
+        "serial": 36258,
+        "age": 120,
+        "predicted": 222,
+        "deadline": 21,
+        "empty_ms": 565,
+        "behind": 0,
+        "meta_ref": 36257,
+        "cpu_serial": 36258,
+        "onset_media": 1208.106,
+        "onset_serial": 36242,
+        "onset_kind": 2,
+        "onset_age": 170,
+        "onset_pred": 153,
+        "onset_behind": 0,
+        "onset_meta": 0
+      },
+      "reason": "CPU metadata",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 18105,
+          "pos": 1208.1,
+          "paused": 0,
+          "dt": 2000,
+          "cpu_pressure": [
+            20,
+            -1,
+            22,
+            -1
+          ],
+          "wakes": [
+            803,
+            0,
+            789,
+            0
+          ],
+          "mvd_ipc_pct": 97.67,
+          "mvd_calls": 48,
+          "gpu_queue_pct": 11.35,
+          "gpu_samples": 54,
+          "gpu_busy_delta": 0
+        },
+        "reserve": {
+          "line": 18106,
+          "media": 1208.1,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 1,
+          "upload_linear": 10320,
+          "upload_vram": 11333,
+          "ref_linear": 27278,
+          "ref_vram": 30538,
+          "transfer_linear_ms": 39205.784,
+          "transfer_vram_ms": 18859.535,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18112,
+          "media": 1208.1,
+          "paused": 0,
+          "ahead_KiB": [
+            16396,
+            16384
+          ],
+          "past_KiB": [
+            2033,
+            2048
+          ],
+          "span_s": 19.333,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 18107,
+          "media": 1208.1,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 0,
+          "pending_serial": 36242,
+          "blocked_id": 19,
+          "blocked_serial": 36243,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18193,
+          "start": 36137,
+          "n": 226,
+          "disposable": 55,
+          "eligible": 55,
+          "assigned": 54,
+          "ceiling": 0,
+          "backlog": 1,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 1
+        }
+      },
+      "end": {
+        "line": 18127,
+        "media": 1208.673,
+        "active": 0,
+        "wall_ms": 4007227710848,
+        "duration_ms": 179,
+        "ring": 2
+      }
+    },
+    {
+      "start": {
+        "line": 18135,
+        "media": 1209.792,
+        "active": 1,
+        "wall_ms": 4007227711971,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18138,
+        "mask": 4,
+        "media": 1209.792,
+        "ring": 0,
+        "kind": 3,
+        "serial": 36291,
+        "age": 330,
+        "predicted": 268,
+        "deadline": 235,
+        "empty_ms": 48,
+        "behind": 3,
+        "meta_ref": 0,
+        "cpu_serial": 36291,
+        "onset_media": 1209.743,
+        "onset_serial": 36291,
+        "onset_kind": 3,
+        "onset_age": 282,
+        "onset_pred": 268,
+        "onset_behind": 2,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 18144,
+          "pos": 1209.867,
+          "paused": 0,
+          "dt": 2008,
+          "cpu_pressure": [
+            39,
+            -1,
+            57,
+            -1
+          ],
+          "wakes": [
+            614,
+            0,
+            440,
+            0
+          ],
+          "mvd_ipc_pct": 93.65,
+          "mvd_calls": 41,
+          "gpu_queue_pct": 13.65,
+          "gpu_samples": 53,
+          "gpu_busy_delta": 3
+        },
+        "reserve": {
+          "line": 18145,
+          "media": 1209.867,
+          "paused": 0,
+          "ready": 1,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 7,
+          "upload_linear": 10320,
+          "upload_vram": 11374,
+          "ref_linear": 27278,
+          "ref_vram": 30598,
+          "transfer_linear_ms": 39205.784,
+          "transfer_vram_ms": 18927.808,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18150,
+          "media": 1209.867,
+          "paused": 0,
+          "ahead_KiB": [
+            16406,
+            16384
+          ],
+          "past_KiB": [
+            2038,
+            2048
+          ],
+          "span_s": 19.167,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 18107,
+          "media": 1208.1,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 0,
+          "pending_serial": 36242,
+          "blocked_id": 19,
+          "blocked_serial": 36243,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18193,
+          "start": 36137,
+          "n": 226,
+          "disposable": 55,
+          "eligible": 55,
+          "assigned": 54,
+          "ceiling": 0,
+          "backlog": 1,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 1
+        }
+      },
+      "end": {
+        "line": 18140,
+        "media": 1209.797,
+        "active": 0,
+        "wall_ms": 4007227712072,
+        "duration_ms": 101,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 18166,
+        "media": 1211.723,
+        "active": 1,
+        "wall_ms": 4007227714005,
+        "duration_ms": 0,
+        "ring": 1
+      },
+      "onset": {
+        "line": 18169,
+        "mask": 4,
+        "media": 1211.723,
+        "ring": 1,
+        "kind": 2,
+        "serial": 36350,
+        "age": 197,
+        "predicted": 180,
+        "deadline": 143,
+        "empty_ms": 152,
+        "behind": 1,
+        "meta_ref": 0,
+        "cpu_serial": 36351,
+        "onset_media": 1211.572,
+        "onset_serial": 36346,
+        "onset_kind": 2,
+        "onset_age": 200,
+        "onset_pred": 177,
+        "onset_behind": 0,
+        "onset_meta": 36347
+      },
+      "reason": "MVD",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 18173,
+          "pos": 1211.767,
+          "paused": 0,
+          "dt": 2007,
+          "cpu_pressure": [
+            34,
+            -1,
+            53,
+            -1
+          ],
+          "wakes": [
+            669,
+            0,
+            479,
+            0
+          ],
+          "mvd_ipc_pct": 96.18,
+          "mvd_calls": 41,
+          "gpu_queue_pct": 13.96,
+          "gpu_samples": 57,
+          "gpu_busy_delta": 2
+        },
+        "reserve": {
+          "line": 18176,
+          "media": 1211.767,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 3,
+          "upload_linear": 10320,
+          "upload_vram": 11415,
+          "ref_linear": 27278,
+          "ref_vram": 30654,
+          "transfer_linear_ms": 39205.784,
+          "transfer_vram_ms": 18992.467,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18182,
+          "media": 1211.767,
+          "paused": 0,
+          "ahead_KiB": [
+            16399,
+            16384
+          ],
+          "past_KiB": [
+            2046,
+            2048
+          ],
+          "span_s": 18.867,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 18177,
+          "media": 1211.767,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 3,
+          "pinned": 3,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 8,
+          "pending_serial": 36353,
+          "blocked_id": 0,
+          "blocked_serial": 36354,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18193,
+          "start": 36137,
+          "n": 226,
+          "disposable": 55,
+          "eligible": 55,
+          "assigned": 54,
+          "ceiling": 0,
+          "backlog": 1,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 1
+        }
+      },
+      "end": {
+        "line": 18170,
+        "media": 1211.728,
+        "active": 0,
+        "wall_ms": 4007227714056,
+        "duration_ms": 51,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 18195,
+        "media": 1212.124,
+        "active": 1,
+        "wall_ms": 4007227714456,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18198,
+        "mask": 4,
+        "media": 1212.124,
+        "ring": 0,
+        "kind": 3,
+        "serial": 36362,
+        "age": 211,
+        "predicted": 264,
+        "deadline": 124,
+        "empty_ms": 118,
+        "behind": 2,
+        "meta_ref": 0,
+        "cpu_serial": 36362,
+        "onset_media": 1212.002,
+        "onset_serial": 36359,
+        "onset_kind": 2,
+        "onset_age": 207,
+        "onset_pred": 189,
+        "onset_behind": 0,
+        "onset_meta": 36361
+      },
+      "reason": "CPU",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 18173,
+          "pos": 1211.767,
+          "paused": 0,
+          "dt": 2007,
+          "cpu_pressure": [
+            34,
+            -1,
+            53,
+            -1
+          ],
+          "wakes": [
+            669,
+            0,
+            479,
+            0
+          ],
+          "mvd_ipc_pct": 96.18,
+          "mvd_calls": 41,
+          "gpu_queue_pct": 13.96,
+          "gpu_samples": 57,
+          "gpu_busy_delta": 2
+        },
+        "reserve": {
+          "line": 18176,
+          "media": 1211.767,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 3,
+          "upload_linear": 10320,
+          "upload_vram": 11415,
+          "ref_linear": 27278,
+          "ref_vram": 30654,
+          "transfer_linear_ms": 39205.784,
+          "transfer_vram_ms": 18992.467,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18182,
+          "media": 1211.767,
+          "paused": 0,
+          "ahead_KiB": [
+            16399,
+            16384
+          ],
+          "past_KiB": [
+            2046,
+            2048
+          ],
+          "span_s": 18.867,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 18177,
+          "media": 1211.767,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 3,
+          "pinned": 3,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 8,
+          "pending_serial": 36353,
+          "blocked_id": 0,
+          "blocked_serial": 36354,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18193,
+          "start": 36137,
+          "n": 226,
+          "disposable": 55,
+          "eligible": 55,
+          "assigned": 54,
+          "ceiling": 0,
+          "backlog": 1,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 1
+        }
+      },
+      "end": {
+        "line": 18211,
+        "media": 1212.129,
+        "active": 0,
+        "wall_ms": 4007227714595,
+        "duration_ms": 139,
+        "ring": 2
+      }
+    },
+    {
+      "start": {
+        "line": 18218,
+        "media": 1213.19,
+        "active": 1,
+        "wall_ms": 4007227715662,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18221,
+        "mask": 4,
+        "media": 1213.19,
+        "ring": 0,
+        "kind": 3,
+        "serial": 36394,
+        "age": 349,
+        "predicted": 364,
+        "deadline": 262,
+        "empty_ms": 53,
+        "behind": 5,
+        "meta_ref": 0,
+        "cpu_serial": 36394,
+        "onset_media": 1213.136,
+        "onset_serial": 36394,
+        "onset_kind": 3,
+        "onset_age": 296,
+        "onset_pred": 364,
+        "onset_behind": 4,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 18232,
+          "pos": 1213.6,
+          "paused": 0,
+          "dt": 2006,
+          "cpu_pressure": [
+            41,
+            -1,
+            79,
+            -1
+          ],
+          "wakes": [
+            600,
+            0,
+            217,
+            0
+          ],
+          "mvd_ipc_pct": 94.32,
+          "mvd_calls": 41,
+          "gpu_queue_pct": 14.52,
+          "gpu_samples": 55,
+          "gpu_busy_delta": 5
+        },
+        "reserve": {
+          "line": 18233,
+          "media": 1213.6,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 1,
+          "live_vram": 8,
+          "upload_linear": 10321,
+          "upload_vram": 11455,
+          "ref_linear": 27278,
+          "ref_vram": 30728,
+          "transfer_linear_ms": 39207.911,
+          "transfer_vram_ms": 19061.804,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18238,
+          "media": 1213.6,
+          "paused": 0,
+          "ahead_KiB": [
+            15986,
+            16384
+          ],
+          "past_KiB": [
+            2004,
+            2048
+          ],
+          "span_s": 18.7,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 18177,
+          "media": 1211.767,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 3,
+          "pinned": 3,
+          "reclaimable": 0,
+          "pending": 0,
+          "pending_id": 8,
+          "pending_serial": 36353,
+          "blocked_id": 0,
+          "blocked_serial": 36354,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18303,
+          "start": 36363,
+          "n": 230,
+          "disposable": 61,
+          "eligible": 61,
+          "assigned": 59,
+          "ceiling": 0,
+          "backlog": 2,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 2
+        }
+      },
+      "end": {
+        "line": 18223,
+        "media": 1213.195,
+        "active": 0,
+        "wall_ms": 4007227715711,
+        "duration_ms": 49,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 18279,
+        "media": 1219.389,
+        "active": 1,
+        "wall_ms": 4007227721911,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18282,
+        "mask": 4,
+        "media": 1219.389,
+        "ring": 0,
+        "kind": 2,
+        "serial": 36578,
+        "age": 201,
+        "predicted": 205,
+        "deadline": 116,
+        "empty_ms": 453,
+        "behind": 0,
+        "meta_ref": 36579,
+        "cpu_serial": 36580,
+        "onset_media": 1218.939,
+        "onset_serial": 36567,
+        "onset_kind": 2,
+        "onset_age": 179,
+        "onset_pred": 165,
+        "onset_behind": 0,
+        "onset_meta": 0
+      },
+      "reason": "MVD",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 18287,
+          "pos": 1219.5,
+          "paused": 0,
+          "dt": 2004,
+          "cpu_pressure": [
+            29,
+            -1,
+            18,
+            -1
+          ],
+          "wakes": [
+            718,
+            0,
+            823,
+            0
+          ],
+          "mvd_ipc_pct": 97.52,
+          "mvd_calls": 46,
+          "gpu_queue_pct": 11.53,
+          "gpu_samples": 55,
+          "gpu_busy_delta": 1
+        },
+        "reserve": {
+          "line": 18288,
+          "media": 1219.5,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 1,
+          "upload_linear": 10327,
+          "upload_vram": 11577,
+          "ref_linear": 27282,
+          "ref_vram": 30896,
+          "transfer_linear_ms": 39226.723,
+          "transfer_vram_ms": 19245.33,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18294,
+          "media": 1219.5,
+          "paused": 0,
+          "ahead_KiB": [
+            14876,
+            16384
+          ],
+          "past_KiB": [
+            2028,
+            2048
+          ],
+          "span_s": 16.033,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 18289,
+          "media": 1219.5,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 18,
+          "pending_serial": 36584,
+          "blocked_id": 21,
+          "blocked_serial": 36585,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18303,
+          "start": 36363,
+          "n": 230,
+          "disposable": 61,
+          "eligible": 61,
+          "assigned": 59,
+          "ceiling": 0,
+          "backlog": 2,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 2
+        }
+      },
+      "end": {
+        "line": 18284,
+        "media": 1219.394,
+        "active": 0,
+        "wall_ms": 4007227722048,
+        "duration_ms": 137,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 18307,
+        "media": 1219.956,
+        "active": 1,
+        "wall_ms": 4007227722614,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18310,
+        "mask": 4,
+        "media": 1219.956,
+        "ring": 0,
+        "kind": 2,
+        "serial": 36596,
+        "age": 217,
+        "predicted": 205,
+        "deadline": 130,
+        "empty_ms": 173,
+        "behind": 1,
+        "meta_ref": 0,
+        "cpu_serial": 36597,
+        "onset_media": 1219.785,
+        "onset_serial": 36592,
+        "onset_kind": 2,
+        "onset_age": 177,
+        "onset_pred": 159,
+        "onset_behind": 0,
+        "onset_meta": 0
+      },
+      "reason": "MVD",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 18287,
+          "pos": 1219.5,
+          "paused": 0,
+          "dt": 2004,
+          "cpu_pressure": [
+            29,
+            -1,
+            18,
+            -1
+          ],
+          "wakes": [
+            718,
+            0,
+            823,
+            0
+          ],
+          "mvd_ipc_pct": 97.52,
+          "mvd_calls": 46,
+          "gpu_queue_pct": 11.53,
+          "gpu_samples": 55,
+          "gpu_busy_delta": 1
+        },
+        "reserve": {
+          "line": 18288,
+          "media": 1219.5,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 1,
+          "upload_linear": 10327,
+          "upload_vram": 11577,
+          "ref_linear": 27282,
+          "ref_vram": 30896,
+          "transfer_linear_ms": 39226.723,
+          "transfer_vram_ms": 19245.33,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18294,
+          "media": 1219.5,
+          "paused": 0,
+          "ahead_KiB": [
+            14876,
+            16384
+          ],
+          "past_KiB": [
+            2028,
+            2048
+          ],
+          "span_s": 16.033,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 18289,
+          "media": 1219.5,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 18,
+          "pending_serial": 36584,
+          "blocked_id": 21,
+          "blocked_serial": 36585,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18418,
+          "start": 36593,
+          "n": 156,
+          "disposable": 48,
+          "eligible": 48,
+          "assigned": 48,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 18312,
+        "media": 1219.961,
+        "active": 0,
+        "wall_ms": 4007227722684,
+        "duration_ms": 70,
+        "ring": 0
+      }
+    },
+    {
+      "start": {
+        "line": 18317,
+        "media": 1220.254,
+        "active": 1,
+        "wall_ms": 4007227722982,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18320,
+        "mask": 4,
+        "media": 1220.254,
+        "ring": 0,
+        "kind": 2,
+        "serial": 36605,
+        "age": 221,
+        "predicted": 180,
+        "deadline": 142,
+        "empty_ms": 62,
+        "behind": 1,
+        "meta_ref": 0,
+        "cpu_serial": 36606,
+        "onset_media": 1220.19,
+        "onset_serial": 36605,
+        "onset_kind": 2,
+        "onset_age": 159,
+        "onset_pred": 180,
+        "onset_behind": 0,
+        "onset_meta": 36604
+      },
+      "reason": "MVD",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 18287,
+          "pos": 1219.5,
+          "paused": 0,
+          "dt": 2004,
+          "cpu_pressure": [
+            29,
+            -1,
+            18,
+            -1
+          ],
+          "wakes": [
+            718,
+            0,
+            823,
+            0
+          ],
+          "mvd_ipc_pct": 97.52,
+          "mvd_calls": 46,
+          "gpu_queue_pct": 11.53,
+          "gpu_samples": 55,
+          "gpu_busy_delta": 1
+        },
+        "reserve": {
+          "line": 18288,
+          "media": 1219.5,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 1,
+          "upload_linear": 10327,
+          "upload_vram": 11577,
+          "ref_linear": 27282,
+          "ref_vram": 30896,
+          "transfer_linear_ms": 39226.723,
+          "transfer_vram_ms": 19245.33,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18294,
+          "media": 1219.5,
+          "paused": 0,
+          "ahead_KiB": [
+            14876,
+            16384
+          ],
+          "past_KiB": [
+            2028,
+            2048
+          ],
+          "span_s": 16.033,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 18289,
+          "media": 1219.5,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 18,
+          "pending_serial": 36584,
+          "blocked_id": 21,
+          "blocked_serial": 36585,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18418,
+          "start": 36593,
+          "n": 156,
+          "disposable": 48,
+          "eligible": 48,
+          "assigned": 48,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 18322,
+        "media": 1220.259,
+        "active": 0,
+        "wall_ms": 4007227723021,
+        "duration_ms": 39,
+        "ring": 0
+      }
+    },
+    {
+      "start": {
+        "line": 18327,
+        "media": 1220.557,
+        "active": 1,
+        "wall_ms": 4007227723325,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18330,
+        "mask": 4,
+        "media": 1220.557,
+        "ring": 0,
+        "kind": 2,
+        "serial": 36614,
+        "age": 225,
+        "predicted": 192,
+        "deadline": 144,
+        "empty_ms": 72,
+        "behind": 1,
+        "meta_ref": 0,
+        "cpu_serial": 36615,
+        "onset_media": 1220.484,
+        "onset_serial": 36614,
+        "onset_kind": 2,
+        "onset_age": 153,
+        "onset_pred": 192,
+        "onset_behind": 0,
+        "onset_meta": 36613
+      },
+      "reason": "MVD",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 18356,
+          "pos": 1221.2,
+          "paused": 0,
+          "dt": 2004,
+          "cpu_pressure": [
+            42,
+            -1,
+            57,
+            -1
+          ],
+          "wakes": [
+            585,
+            0,
+            433,
+            0
+          ],
+          "mvd_ipc_pct": 97.22,
+          "mvd_calls": 39,
+          "gpu_queue_pct": 12.97,
+          "gpu_samples": 51,
+          "gpu_busy_delta": 6
+        },
+        "reserve": {
+          "line": 18357,
+          "media": 1221.2,
+          "paused": 0,
+          "ready": 2,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 10327,
+          "upload_vram": 11615,
+          "ref_linear": 27282,
+          "ref_vram": 30959,
+          "transfer_linear_ms": 39226.723,
+          "transfer_vram_ms": 19312.479,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18362,
+          "media": 1221.2,
+          "paused": 0,
+          "ahead_KiB": [
+            16135,
+            16384
+          ],
+          "past_KiB": [
+            2034,
+            2048
+          ],
+          "span_s": 16.667,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 18289,
+          "media": 1219.5,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 18,
+          "pending_serial": 36584,
+          "blocked_id": 21,
+          "blocked_serial": 36585,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18418,
+          "start": 36593,
+          "n": 156,
+          "disposable": 48,
+          "eligible": 48,
+          "assigned": 48,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 18332,
+        "media": 1220.562,
+        "active": 0,
+        "wall_ms": 4007227723369,
+        "duration_ms": 44,
+        "ring": 0
+      }
+    },
+    {
+      "start": {
+        "line": 18338,
+        "media": 1220.958,
+        "active": 1,
+        "wall_ms": 4007227723772,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18341,
+        "mask": 4,
+        "media": 1220.958,
+        "ring": 0,
+        "kind": 2,
+        "serial": 36626,
+        "age": 224,
+        "predicted": 195,
+        "deadline": 133,
+        "empty_ms": 72,
+        "behind": 1,
+        "meta_ref": 0,
+        "cpu_serial": 36627,
+        "onset_media": 1220.885,
+        "onset_serial": 36626,
+        "onset_kind": 2,
+        "onset_age": 152,
+        "onset_pred": 195,
+        "onset_behind": 0,
+        "onset_meta": 36625
+      },
+      "reason": "MVD",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 18356,
+          "pos": 1221.2,
+          "paused": 0,
+          "dt": 2004,
+          "cpu_pressure": [
+            42,
+            -1,
+            57,
+            -1
+          ],
+          "wakes": [
+            585,
+            0,
+            433,
+            0
+          ],
+          "mvd_ipc_pct": 97.22,
+          "mvd_calls": 39,
+          "gpu_queue_pct": 12.97,
+          "gpu_samples": 51,
+          "gpu_busy_delta": 6
+        },
+        "reserve": {
+          "line": 18357,
+          "media": 1221.2,
+          "paused": 0,
+          "ready": 2,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 10327,
+          "upload_vram": 11615,
+          "ref_linear": 27282,
+          "ref_vram": 30959,
+          "transfer_linear_ms": 39226.723,
+          "transfer_vram_ms": 19312.479,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18362,
+          "media": 1221.2,
+          "paused": 0,
+          "ahead_KiB": [
+            16135,
+            16384
+          ],
+          "past_KiB": [
+            2034,
+            2048
+          ],
+          "span_s": 16.667,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 18289,
+          "media": 1219.5,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 18,
+          "pending_serial": 36584,
+          "blocked_id": 21,
+          "blocked_serial": 36585,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18418,
+          "start": 36593,
+          "n": 156,
+          "disposable": 48,
+          "eligible": 48,
+          "assigned": 48,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 18343,
+        "media": 1220.963,
+        "active": 0,
+        "wall_ms": 4007227723812,
+        "duration_ms": 40,
+        "ring": 0
+      }
+    },
+    {
+      "start": {
+        "line": 18347,
+        "media": 1221.158,
+        "active": 1,
+        "wall_ms": 4007227724011,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18350,
+        "mask": 4,
+        "media": 1221.158,
+        "ring": 0,
+        "kind": 3,
+        "serial": 36633,
+        "age": 175,
+        "predicted": 216,
+        "deadline": 89,
+        "empty_ms": 88,
+        "behind": 2,
+        "meta_ref": 0,
+        "cpu_serial": 36633,
+        "onset_media": 1221.07,
+        "onset_serial": 36633,
+        "onset_kind": 5,
+        "onset_age": 87,
+        "onset_pred": 216,
+        "onset_behind": 0,
+        "onset_meta": 36632
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU metadata",
+      "context": {
+        "hardware": {
+          "line": 18356,
+          "pos": 1221.2,
+          "paused": 0,
+          "dt": 2004,
+          "cpu_pressure": [
+            42,
+            -1,
+            57,
+            -1
+          ],
+          "wakes": [
+            585,
+            0,
+            433,
+            0
+          ],
+          "mvd_ipc_pct": 97.22,
+          "mvd_calls": 39,
+          "gpu_queue_pct": 12.97,
+          "gpu_samples": 51,
+          "gpu_busy_delta": 6
+        },
+        "reserve": {
+          "line": 18357,
+          "media": 1221.2,
+          "paused": 0,
+          "ready": 2,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 10327,
+          "upload_vram": 11615,
+          "ref_linear": 27282,
+          "ref_vram": 30959,
+          "transfer_linear_ms": 39226.723,
+          "transfer_vram_ms": 19312.479,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18362,
+          "media": 1221.2,
+          "paused": 0,
+          "ahead_KiB": [
+            16135,
+            16384
+          ],
+          "past_KiB": [
+            2034,
+            2048
+          ],
+          "span_s": 16.667,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 18289,
+          "media": 1219.5,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 18,
+          "pending_serial": 36584,
+          "blocked_id": 21,
+          "blocked_serial": 36585,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": {
+          "line": 18379,
+          "serial": 36633,
+          "pts": 1221.067,
+          "compute_us": 67911,
+          "meta_us": 72703,
+          "publish_us": 735,
+          "parse_sample_us": [
+            704,
+            128
+          ],
+          "geometry_sample_us": [
+            226,
+            128
+          ],
+          "bytes": 7558
+        },
+        "slow_geometry": {
+          "line": 18380,
+          "serial": 36633,
+          "row_merge_us": 4424,
+          "row_enqueue_us": 0,
+          "row_wait_us": 0,
+          "rows": 68
+        },
+        "gop": {
+          "line": 18418,
+          "start": 36593,
+          "n": 156,
+          "disposable": 48,
+          "eligible": 48,
+          "assigned": 48,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 18352,
+        "media": 1221.163,
+        "active": 0,
+        "wall_ms": 4007227724115,
+        "duration_ms": 104,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 18390,
+        "media": 1223.089,
+        "active": 1,
+        "wall_ms": 4007227726046,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18393,
+        "mask": 4,
+        "media": 1223.089,
+        "ring": 0,
+        "kind": 3,
+        "serial": 36691,
+        "age": 227,
+        "predicted": 256,
+        "deadline": 150,
+        "empty_ms": 78,
+        "behind": 2,
+        "meta_ref": 0,
+        "cpu_serial": 36691,
+        "onset_media": 1223.006,
+        "onset_serial": 36691,
+        "onset_kind": 5,
+        "onset_age": 149,
+        "onset_pred": 256,
+        "onset_behind": 0,
+        "onset_meta": 36690
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU metadata",
+      "context": {
+        "hardware": {
+          "line": 18398,
+          "pos": 1223.1,
+          "paused": 0,
+          "dt": 2001,
+          "cpu_pressure": [
+            34,
+            -1,
+            57,
+            -1
+          ],
+          "wakes": [
+            664,
+            0,
+            438,
+            0
+          ],
+          "mvd_ipc_pct": 94.85,
+          "mvd_calls": 40,
+          "gpu_queue_pct": 14.04,
+          "gpu_samples": 57,
+          "gpu_busy_delta": 1
+        },
+        "reserve": {
+          "line": 18399,
+          "media": 1223.1,
+          "paused": 0,
+          "ready": 1,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 10327,
+          "upload_vram": 11655,
+          "ref_linear": 27282,
+          "ref_vram": 31023,
+          "transfer_linear_ms": 39226.723,
+          "transfer_vram_ms": 19379.278,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18405,
+          "media": 1223.1,
+          "paused": 0,
+          "ahead_KiB": [
+            16392,
+            16384
+          ],
+          "past_KiB": [
+            1988,
+            2048
+          ],
+          "span_s": 16.167,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 18400,
+          "media": 1223.1,
+          "paused": 0,
+          "ready": 1,
+          "occupied": 6,
+          "pinned": 4,
+          "reclaimable": 2,
+          "pending": 1,
+          "pending_id": 0,
+          "pending_serial": 36696,
+          "blocked_id": 5,
+          "blocked_serial": 36695,
+          "missing_refs": 0,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18418,
+          "start": 36593,
+          "n": 156,
+          "disposable": 48,
+          "eligible": 48,
+          "assigned": 48,
+          "ceiling": 0,
+          "backlog": 0,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 0
+        }
+      },
+      "end": {
+        "line": 18395,
+        "media": 1223.094,
+        "active": 0,
+        "wall_ms": 4007227726164,
+        "duration_ms": 118,
+        "ring": 2
+      }
+    },
+    {
+      "start": {
+        "line": 18446,
+        "media": 1226.12,
+        "active": 1,
+        "wall_ms": 4007227729191,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18449,
+        "mask": 4,
+        "media": 1226.12,
+        "ring": 0,
+        "kind": 3,
+        "serial": 36782,
+        "age": 281,
+        "predicted": 224,
+        "deadline": 211,
+        "empty_ms": 46,
+        "behind": 3,
+        "meta_ref": 0,
+        "cpu_serial": 36782,
+        "onset_media": 1226.071,
+        "onset_serial": 36782,
+        "onset_kind": 3,
+        "onset_age": 235,
+        "onset_pred": 224,
+        "onset_behind": 2,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 18467,
+          "pos": 1226.9,
+          "paused": 0,
+          "dt": 2008,
+          "cpu_pressure": [
+            57,
+            -1,
+            93,
+            -1
+          ],
+          "wakes": [
+            432,
+            0,
+            74,
+            0
+          ],
+          "mvd_ipc_pct": 91.73,
+          "mvd_calls": 32,
+          "gpu_queue_pct": 18.0,
+          "gpu_samples": 54,
+          "gpu_busy_delta": 14
+        },
+        "reserve": {
+          "line": 18468,
+          "media": 1226.9,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 10327,
+          "upload_vram": 11730,
+          "ref_linear": 27282,
+          "ref_vram": 31185,
+          "transfer_linear_ms": 39226.723,
+          "transfer_vram_ms": 19512.006,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18473,
+          "media": 1226.9,
+          "paused": 0,
+          "ahead_KiB": [
+            16422,
+            16384
+          ],
+          "past_KiB": [
+            1944,
+            2048
+          ],
+          "span_s": 16.0,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 18400,
+          "media": 1223.1,
+          "paused": 0,
+          "ready": 1,
+          "occupied": 6,
+          "pinned": 4,
+          "reclaimable": 2,
+          "pending": 1,
+          "pending_id": 0,
+          "pending_serial": 36696,
+          "blocked_id": 5,
+          "blocked_serial": 36695,
+          "missing_refs": 0,
+          "pending_needed": 0
+        },
+        "slow_cpu": {
+          "line": 18457,
+          "serial": 36782,
+          "pts": 1226.033,
+          "compute_us": 82156,
+          "meta_us": 4,
+          "publish_us": 1719,
+          "parse_sample_us": [
+            813,
+            128
+          ],
+          "geometry_sample_us": [
+            225,
+            128
+          ],
+          "bytes": 16996
+        },
+        "slow_geometry": {
+          "line": 18458,
+          "serial": 36782,
+          "row_merge_us": 5006,
+          "row_enqueue_us": 0,
+          "row_wait_us": 0,
+          "rows": 68
+        },
+        "gop": {
+          "line": 18626,
+          "start": 36749,
+          "n": 250,
+          "disposable": 115,
+          "eligible": 115,
+          "assigned": 104,
+          "ceiling": 6,
+          "backlog": 5,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 5
+        }
+      },
+      "end": {
+        "line": 18451,
+        "media": 1226.125,
+        "active": 0,
+        "wall_ms": 4007227729307,
+        "duration_ms": 116,
+        "ring": 2
+      }
+    },
+    {
+      "start": {
+        "line": 18483,
+        "media": 1227.093,
+        "active": 1,
+        "wall_ms": 4007227730277,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18486,
+        "mask": 4,
+        "media": 1227.093,
+        "ring": 0,
+        "kind": 3,
+        "serial": 36810,
+        "age": 433,
+        "predicted": 466,
+        "deadline": 341,
+        "empty_ms": 33,
+        "behind": 4,
+        "meta_ref": 0,
+        "cpu_serial": 36810,
+        "onset_media": 1227.059,
+        "onset_serial": 36810,
+        "onset_kind": 3,
+        "onset_age": 400,
+        "onset_pred": 466,
+        "onset_behind": 4,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 18467,
+          "pos": 1226.9,
+          "paused": 0,
+          "dt": 2008,
+          "cpu_pressure": [
+            57,
+            -1,
+            93,
+            -1
+          ],
+          "wakes": [
+            432,
+            0,
+            74,
+            0
+          ],
+          "mvd_ipc_pct": 91.73,
+          "mvd_calls": 32,
+          "gpu_queue_pct": 18.0,
+          "gpu_samples": 54,
+          "gpu_busy_delta": 14
+        },
+        "reserve": {
+          "line": 18468,
+          "media": 1226.9,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 10327,
+          "upload_vram": 11730,
+          "ref_linear": 27282,
+          "ref_vram": 31185,
+          "transfer_linear_ms": 39226.723,
+          "transfer_vram_ms": 19512.006,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18473,
+          "media": 1226.9,
+          "paused": 0,
+          "ahead_KiB": [
+            16422,
+            16384
+          ],
+          "past_KiB": [
+            1944,
+            2048
+          ],
+          "span_s": 16.0,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 18400,
+          "media": 1223.1,
+          "paused": 0,
+          "ready": 1,
+          "occupied": 6,
+          "pinned": 4,
+          "reclaimable": 2,
+          "pending": 1,
+          "pending_id": 0,
+          "pending_serial": 36696,
+          "blocked_id": 5,
+          "blocked_serial": 36695,
+          "missing_refs": 0,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18626,
+          "start": 36749,
+          "n": 250,
+          "disposable": 115,
+          "eligible": 115,
+          "assigned": 104,
+          "ceiling": 6,
+          "backlog": 5,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 5
+        }
+      },
+      "end": {
+        "line": 18488,
+        "media": 1227.098,
+        "active": 0,
+        "wall_ms": 4007227730325,
+        "duration_ms": 48,
+        "ring": 0
+      }
+    },
+    {
+      "start": {
+        "line": 18495,
+        "media": 1227.421,
+        "active": 1,
+        "wall_ms": 4007227730657,
+        "duration_ms": 0,
+        "ring": 3
+      },
+      "onset": {
+        "line": 18498,
+        "mask": 4,
+        "media": 1227.421,
+        "ring": 3,
+        "kind": 3,
+        "serial": 36823,
+        "age": 350,
+        "predicted": 389,
+        "deadline": 335,
+        "empty_ms": 89,
+        "behind": 2,
+        "meta_ref": 0,
+        "cpu_serial": 36823,
+        "onset_media": 1227.333,
+        "onset_serial": 36819,
+        "onset_kind": 3,
+        "onset_age": 401,
+        "onset_pred": 466,
+        "onset_behind": 4,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 18467,
+          "pos": 1226.9,
+          "paused": 0,
+          "dt": 2008,
+          "cpu_pressure": [
+            57,
+            -1,
+            93,
+            -1
+          ],
+          "wakes": [
+            432,
+            0,
+            74,
+            0
+          ],
+          "mvd_ipc_pct": 91.73,
+          "mvd_calls": 32,
+          "gpu_queue_pct": 18.0,
+          "gpu_samples": 54,
+          "gpu_busy_delta": 14
+        },
+        "reserve": {
+          "line": 18468,
+          "media": 1226.9,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 10327,
+          "upload_vram": 11730,
+          "ref_linear": 27282,
+          "ref_vram": 31185,
+          "transfer_linear_ms": 39226.723,
+          "transfer_vram_ms": 19512.006,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18473,
+          "media": 1226.9,
+          "paused": 0,
+          "ahead_KiB": [
+            16422,
+            16384
+          ],
+          "past_KiB": [
+            1944,
+            2048
+          ],
+          "span_s": 16.0,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 18400,
+          "media": 1223.1,
+          "paused": 0,
+          "ready": 1,
+          "occupied": 6,
+          "pinned": 4,
+          "reclaimable": 2,
+          "pending": 1,
+          "pending_id": 0,
+          "pending_serial": 36696,
+          "blocked_id": 5,
+          "blocked_serial": 36695,
+          "missing_refs": 0,
+          "pending_needed": 0
+        },
+        "slow_cpu": {
+          "line": 18605,
+          "serial": 36823,
+          "pts": 1227.433,
+          "compute_us": 82060,
+          "meta_us": 2,
+          "publish_us": 2516,
+          "parse_sample_us": [
+            851,
+            127
+          ],
+          "geometry_sample_us": [
+            243,
+            127
+          ],
+          "bytes": 17681
+        },
+        "slow_geometry": {
+          "line": 18606,
+          "serial": 36823,
+          "row_merge_us": 6086,
+          "row_enqueue_us": 0,
+          "row_wait_us": 0,
+          "rows": 68
+        },
+        "gop": {
+          "line": 18626,
+          "start": 36749,
+          "n": 250,
+          "disposable": 115,
+          "eligible": 115,
+          "assigned": 104,
+          "ceiling": 6,
+          "backlog": 5,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 5
+        }
+      },
+      "end": {
+        "line": 18499,
+        "media": 1227.426,
+        "active": 0,
+        "wall_ms": 4007227730678,
+        "duration_ms": 21,
+        "ring": 0
+      }
+    },
+    {
+      "start": {
+        "line": 18506,
+        "media": 1227.856,
+        "active": 1,
+        "wall_ms": 4007227731115,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18509,
+        "mask": 4,
+        "media": 1227.856,
+        "ring": 0,
+        "kind": 3,
+        "serial": 36834,
+        "age": 356,
+        "predicted": 394,
+        "deadline": 272,
+        "empty_ms": 46,
+        "behind": 4,
+        "meta_ref": 0,
+        "cpu_serial": 36834,
+        "onset_media": 1227.812,
+        "onset_serial": 36834,
+        "onset_kind": 3,
+        "onset_age": 310,
+        "onset_pred": 394,
+        "onset_behind": 3,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 18467,
+          "pos": 1226.9,
+          "paused": 0,
+          "dt": 2008,
+          "cpu_pressure": [
+            57,
+            -1,
+            93,
+            -1
+          ],
+          "wakes": [
+            432,
+            0,
+            74,
+            0
+          ],
+          "mvd_ipc_pct": 91.73,
+          "mvd_calls": 32,
+          "gpu_queue_pct": 18.0,
+          "gpu_samples": 54,
+          "gpu_busy_delta": 14
+        },
+        "reserve": {
+          "line": 18468,
+          "media": 1226.9,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 6,
+          "upload_linear": 10327,
+          "upload_vram": 11730,
+          "ref_linear": 27282,
+          "ref_vram": 31185,
+          "transfer_linear_ms": 39226.723,
+          "transfer_vram_ms": 19512.006,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18473,
+          "media": 1226.9,
+          "paused": 0,
+          "ahead_KiB": [
+            16422,
+            16384
+          ],
+          "past_KiB": [
+            1944,
+            2048
+          ],
+          "span_s": 16.0,
+          "reader_cap": 1
+        },
+        "pressure": {
+          "line": 18400,
+          "media": 1223.1,
+          "paused": 0,
+          "ready": 1,
+          "occupied": 6,
+          "pinned": 4,
+          "reclaimable": 2,
+          "pending": 1,
+          "pending_id": 0,
+          "pending_serial": 36696,
+          "blocked_id": 5,
+          "blocked_serial": 36695,
+          "missing_refs": 0,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18626,
+          "start": 36749,
+          "n": 250,
+          "disposable": 115,
+          "eligible": 115,
+          "assigned": 104,
+          "ceiling": 6,
+          "backlog": 5,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 5
+        }
+      },
+      "end": {
+        "line": 18511,
+        "media": 1227.861,
+        "active": 0,
+        "wall_ms": 4007227731166,
+        "duration_ms": 51,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 18548,
+        "media": 1229.322,
+        "active": 1,
+        "wall_ms": 4007227732633,
+        "duration_ms": 0,
+        "ring": 1
+      },
+      "onset": {
+        "line": 18551,
+        "mask": 4,
+        "media": 1229.322,
+        "ring": 1,
+        "kind": 3,
+        "serial": 36878,
+        "age": 366,
+        "predicted": 460,
+        "deadline": 310,
+        "empty_ms": 80,
+        "behind": 4,
+        "meta_ref": 0,
+        "cpu_serial": 36878,
+        "onset_media": 1229.239,
+        "onset_serial": 36877,
+        "onset_kind": 3,
+        "onset_age": 286,
+        "onset_pred": 384,
+        "onset_behind": 3,
+        "onset_meta": 0
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU",
+      "context": {
+        "hardware": {
+          "line": 18527,
+          "pos": 1228.833,
+          "paused": 0,
+          "dt": 2007,
+          "cpu_pressure": [
+            56,
+            -1,
+            97,
+            -1
+          ],
+          "wakes": [
+            446,
+            0,
+            34,
+            0
+          ],
+          "mvd_ipc_pct": 89.74,
+          "mvd_calls": 32,
+          "gpu_queue_pct": 18.92,
+          "gpu_samples": 58,
+          "gpu_busy_delta": 15
+        },
+        "reserve": {
+          "line": 18528,
+          "media": 1228.833,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 7,
+          "upload_linear": 10327,
+          "upload_vram": 11762,
+          "ref_linear": 27282,
+          "ref_vram": 31281,
+          "transfer_linear_ms": 39226.723,
+          "transfer_vram_ms": 19571.774,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18533,
+          "media": 1228.833,
+          "paused": 0,
+          "ahead_KiB": [
+            16383,
+            16384
+          ],
+          "past_KiB": [
+            2044,
+            2048
+          ],
+          "span_s": 18.233,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 18612,
+          "media": 1232.867,
+          "paused": 0,
+          "ready": 2,
+          "occupied": 8,
+          "pinned": 4,
+          "reclaimable": 2,
+          "pending": 1,
+          "pending_id": 5,
+          "pending_serial": 36992,
+          "blocked_id": 3,
+          "blocked_serial": 36990,
+          "missing_refs": 0,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18626,
+          "start": 36749,
+          "n": 250,
+          "disposable": 115,
+          "eligible": 115,
+          "assigned": 104,
+          "ceiling": 6,
+          "backlog": 5,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 5
+        }
+      },
+      "end": {
+        "line": 18553,
+        "media": 1229.327,
+        "active": 0,
+        "wall_ms": 4007227732700,
+        "duration_ms": 67,
+        "ring": 0
+      }
+    },
+    {
+      "start": {
+        "line": 18761,
+        "media": 1245.093,
+        "active": 1,
+        "wall_ms": 4007227748467,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18764,
+        "mask": 4,
+        "media": 1245.093,
+        "ring": 0,
+        "kind": 2,
+        "serial": 37350,
+        "age": 211,
+        "predicted": 213,
+        "deadline": 121,
+        "empty_ms": 253,
+        "behind": 1,
+        "meta_ref": 0,
+        "cpu_serial": 37351,
+        "onset_media": 1244.839,
+        "onset_serial": 37344,
+        "onset_kind": 2,
+        "onset_age": 204,
+        "onset_pred": 229,
+        "onset_behind": 0,
+        "onset_meta": 0
+      },
+      "reason": "MVD",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 18745,
+          "pos": 1244.833,
+          "paused": 0,
+          "dt": 2002,
+          "cpu_pressure": [
+            43,
+            -1,
+            67,
+            -1
+          ],
+          "wakes": [
+            575,
+            0,
+            339,
+            0
+          ],
+          "mvd_ipc_pct": 94.05,
+          "mvd_calls": 37,
+          "gpu_queue_pct": 15.29,
+          "gpu_samples": 59,
+          "gpu_busy_delta": 2
+        },
+        "reserve": {
+          "line": 18746,
+          "media": 1244.833,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 1,
+          "upload_linear": 10381,
+          "upload_vram": 11997,
+          "ref_linear": 27422,
+          "ref_vram": 31893,
+          "transfer_linear_ms": 39421.165,
+          "transfer_vram_ms": 19944.555,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18752,
+          "media": 1244.833,
+          "paused": 0,
+          "ahead_KiB": [
+            10106,
+            16384
+          ],
+          "past_KiB": [
+            2035,
+            2048
+          ],
+          "span_s": 26.467,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 18747,
+          "media": 1244.833,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 5,
+          "pending_serial": 37344,
+          "blocked_id": 8,
+          "blocked_serial": 37345,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18855,
+          "start": 37249,
+          "n": 250,
+          "disposable": 92,
+          "eligible": 92,
+          "assigned": 88,
+          "ceiling": 2,
+          "backlog": 2,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 2
+        }
+      },
+      "end": {
+        "line": 18766,
+        "media": 1245.098,
+        "active": 0,
+        "wall_ms": 4007227748512,
+        "duration_ms": 45,
+        "ring": 0
+      }
+    },
+    {
+      "start": {
+        "line": 18777,
+        "media": 1245.597,
+        "active": 1,
+        "wall_ms": 4007227749017,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18780,
+        "mask": 4,
+        "media": 1245.597,
+        "ring": 0,
+        "kind": 3,
+        "serial": 37365,
+        "age": 198,
+        "predicted": 201,
+        "deadline": 108,
+        "empty_ms": 109,
+        "behind": 2,
+        "meta_ref": 0,
+        "cpu_serial": 37365,
+        "onset_media": 1245.489,
+        "onset_serial": 37363,
+        "onset_kind": 2,
+        "onset_age": 194,
+        "onset_pred": 171,
+        "onset_behind": 0,
+        "onset_meta": 37364
+      },
+      "reason": "CPU",
+      "preceding_reason": "MVD",
+      "context": {
+        "hardware": {
+          "line": 18745,
+          "pos": 1244.833,
+          "paused": 0,
+          "dt": 2002,
+          "cpu_pressure": [
+            43,
+            -1,
+            67,
+            -1
+          ],
+          "wakes": [
+            575,
+            0,
+            339,
+            0
+          ],
+          "mvd_ipc_pct": 94.05,
+          "mvd_calls": 37,
+          "gpu_queue_pct": 15.29,
+          "gpu_samples": 59,
+          "gpu_busy_delta": 2
+        },
+        "reserve": {
+          "line": 18746,
+          "media": 1244.833,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 1,
+          "upload_linear": 10381,
+          "upload_vram": 11997,
+          "ref_linear": 27422,
+          "ref_vram": 31893,
+          "transfer_linear_ms": 39421.165,
+          "transfer_vram_ms": 19944.555,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18752,
+          "media": 1244.833,
+          "paused": 0,
+          "ahead_KiB": [
+            10106,
+            16384
+          ],
+          "past_KiB": [
+            2035,
+            2048
+          ],
+          "span_s": 26.467,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 18747,
+          "media": 1244.833,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 5,
+          "pending_serial": 37344,
+          "blocked_id": 8,
+          "blocked_serial": 37345,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18855,
+          "start": 37249,
+          "n": 250,
+          "disposable": 92,
+          "eligible": 92,
+          "assigned": 88,
+          "ceiling": 2,
+          "backlog": 2,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 2
+        }
+      },
+      "end": {
+        "line": 18783,
+        "media": 1245.602,
+        "active": 0,
+        "wall_ms": 4007227749096,
+        "duration_ms": 79,
+        "ring": 1
+      }
+    },
+    {
+      "start": {
+        "line": 18821,
+        "media": 1247.523,
+        "active": 1,
+        "wall_ms": 4007227751022,
+        "duration_ms": 0,
+        "ring": 0
+      },
+      "onset": {
+        "line": 18824,
+        "mask": 4,
+        "media": 1247.523,
+        "ring": 0,
+        "kind": 3,
+        "serial": 37424,
+        "age": 205,
+        "predicted": 195,
+        "deadline": 120,
+        "empty_ms": 82,
+        "behind": 2,
+        "meta_ref": 0,
+        "cpu_serial": 37424,
+        "onset_media": 1247.445,
+        "onset_serial": 37424,
+        "onset_kind": 5,
+        "onset_age": 123,
+        "onset_pred": 195,
+        "onset_behind": 1,
+        "onset_meta": 37423
+      },
+      "reason": "CPU",
+      "preceding_reason": "CPU metadata",
+      "context": {
+        "hardware": {
+          "line": 18800,
+          "pos": 1246.667,
+          "paused": 0,
+          "dt": 2009,
+          "cpu_pressure": [
+            33,
+            -1,
+            60,
+            -1
+          ],
+          "wakes": [
+            680,
+            0,
+            402,
+            0
+          ],
+          "mvd_ipc_pct": 95.88,
+          "mvd_calls": 40,
+          "gpu_queue_pct": 13.88,
+          "gpu_samples": 55,
+          "gpu_busy_delta": 5
+        },
+        "reserve": {
+          "line": 18801,
+          "media": 1246.667,
+          "paused": 0,
+          "ready": 0,
+          "cap": 48,
+          "geometry": 0,
+          "live_linear": 0,
+          "live_vram": 5,
+          "upload_linear": 10381,
+          "upload_vram": 12037,
+          "ref_linear": 27422,
+          "ref_vram": 31965,
+          "transfer_linear_ms": 39421.165,
+          "transfer_vram_ms": 20013.898,
+          "peak": 48,
+          "pool_full": 2
+        },
+        "queue": {
+          "line": 18806,
+          "media": 1246.667,
+          "paused": 0,
+          "ahead_KiB": [
+            10776,
+            16384
+          ],
+          "past_KiB": [
+            2030,
+            2048
+          ],
+          "span_s": 27.567,
+          "reader_cap": 0
+        },
+        "pressure": {
+          "line": 18747,
+          "media": 1244.833,
+          "paused": 0,
+          "ready": 0,
+          "occupied": 1,
+          "pinned": 0,
+          "reclaimable": 1,
+          "pending": 0,
+          "pending_id": 5,
+          "pending_serial": 37344,
+          "blocked_id": 8,
+          "blocked_serial": 37345,
+          "missing_refs": 1,
+          "pending_needed": 0
+        },
+        "slow_cpu": null,
+        "slow_geometry": null,
+        "gop": {
+          "line": 18855,
+          "start": 37249,
+          "n": 250,
+          "disposable": 92,
+          "eligible": 92,
+          "assigned": 88,
+          "ceiling": 2,
+          "backlog": 2,
+          "balance": 0,
+          "incompatible": 0,
+          "relative": 2
+        }
+      },
+      "end": {
+        "line": 18826,
+        "media": 1247.528,
+        "active": 0,
+        "wall_ms": 4007227751108,
+        "duration_ms": 86,
+        "ring": 1
+      }
+    }
+  ],
+  "last_progress": {
+    "line": 19347,
+    "started": 1,
+    "ring": 21,
+    "vq": 0,
+    "aq": 0,
+    "ahead": 0.69,
+    "phase": 0,
+    "frames": 38925,
+    "shown": 38904,
+    "skip": 0,
+    "rfail": 0,
+    "nproc": 0,
+    "r": 0,
+    "rr": 0,
+    "pos": 1296.8
+  },
+  "min_sampled_heap_kib": 20138,
+  "peak_compressed_span_s": 50.567,
+  "av_sample_min_ms": -67,
+  "av_sample_max_ms": 139,
+  "sd_loss_indicators": 1,
+  "planned_fixture": false,
+  "terminal": {
+    "player_final": {
+      "line": 19396,
+      "mode": 5,
+      "intentional": 0,
+      "reset_drops": 0,
+      "resets": 0,
+      "holds": 53,
+      "hold_ms": 4577
+    },
+    "decoder_final": {
+      "line": 19402,
+      "groups": 1,
+      "emitted": 38925,
+      "shown": 38925,
+      "skipped": 0,
+      "mvd_shown": 23362,
+      "pred_shown": 15563,
+      "mvd_dropped": 0,
+      "pred_dropped": 0
+    },
+    "pool_final": {
+      "line": 19401,
+      "cap": 28,
+      "used": 0,
+      "peak": 21,
+      "acquire": 17473,
+      "release": 17473,
+      "recycle": 17452,
+      "exhaust": 0,
+      "bad": 0,
+      "teardown": 0
+    },
+    "audio_final": {
+      "line": 19388,
+      "mode": -1,
+      "packets": 60822,
+      "frames": 60822,
+      "samples": 62281728,
+      "decode_ms": 0.0,
+      "swr_ms": 0.0,
+      "dsp_call_ms": 776119.041,
+      "peak": 32767,
+      "errors": 0
+    },
+    "dsp_final": {
+      "line": 19389,
+      "dsp_frames": 60822,
+      "fallback": 0,
+      "auto": 1,
+      "raw": 0,
+      "channels": 2
+    },
+    "reuse_final": {
+      "line": 19378,
+      "mode": 1,
+      "skipped": 0,
+      "unexpected_raw": 0
+    },
+    "exact_final": {
+      "line": 19379,
+      "requested": 42,
+      "ready": 0,
+      "late": 1,
+      "unsupported": 41,
+      "chain": 0,
+      "budget": 0,
+      "legacy": 0,
+      "refs_planned": 0,
+      "committed": 0,
+      "targets_assigned": 0,
+      "ref_direct": 0,
+      "target_direct": 0,
+      "ref_ms": 0.0,
+      "ewma_us": 65000,
+      "refs_done": 0,
+      "targets_done": 0
+    }
+  },
+  "natural_eof_proven": false
+}

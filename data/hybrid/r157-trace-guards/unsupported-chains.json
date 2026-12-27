@@ -1,0 +1,656 @@
+[
+  {
+    "serial": 11,
+    "pts_ms": 333,
+    "chain": [
+      {
+        "serial": 10,
+        "slice_type": 3,
+        "weight": 2,
+        "exact_supported": 1,
+        "exact_kind": 2,
+        "exact_col_serial": 9
+      },
+      {
+        "serial": 9,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 15,
+    "pts_ms": 467,
+    "chain": [
+      {
+        "serial": 14,
+        "slice_type": 3,
+        "weight": 2,
+        "exact_supported": 1,
+        "exact_kind": 2,
+        "exact_col_serial": 13
+      },
+      {
+        "serial": 13,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 19,
+    "pts_ms": 600,
+    "chain": [
+      {
+        "serial": 18,
+        "slice_type": 3,
+        "weight": 2,
+        "exact_supported": 1,
+        "exact_kind": 2,
+        "exact_col_serial": 17
+      },
+      {
+        "serial": 17,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 23,
+    "pts_ms": 733,
+    "chain": [
+      {
+        "serial": 22,
+        "slice_type": 3,
+        "weight": 2,
+        "exact_supported": 1,
+        "exact_kind": 2,
+        "exact_col_serial": 21
+      },
+      {
+        "serial": 21,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 27,
+    "pts_ms": 867,
+    "chain": [
+      {
+        "serial": 26,
+        "slice_type": 3,
+        "weight": 2,
+        "exact_supported": 1,
+        "exact_kind": 2,
+        "exact_col_serial": 25
+      },
+      {
+        "serial": 25,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 10650,
+    "pts_ms": 354967,
+    "chain": [
+      {
+        "serial": 10649,
+        "slice_type": 3,
+        "weight": 2,
+        "exact_supported": 1,
+        "exact_kind": 2,
+        "exact_col_serial": 10648
+      },
+      {
+        "serial": 10648,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21017,
+    "pts_ms": 700567,
+    "chain": [
+      {
+        "serial": 21016,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21023,
+    "pts_ms": 700767,
+    "chain": [
+      {
+        "serial": 21022,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21025,
+    "pts_ms": 700833,
+    "chain": [
+      {
+        "serial": 21024,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21027,
+    "pts_ms": 700900,
+    "chain": [
+      {
+        "serial": 21026,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21029,
+    "pts_ms": 700967,
+    "chain": [
+      {
+        "serial": 21028,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21031,
+    "pts_ms": 701033,
+    "chain": [
+      {
+        "serial": 21030,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21033,
+    "pts_ms": 701100,
+    "chain": [
+      {
+        "serial": 21032,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21035,
+    "pts_ms": 701167,
+    "chain": [
+      {
+        "serial": 21034,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21037,
+    "pts_ms": 701233,
+    "chain": [
+      {
+        "serial": 21036,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21039,
+    "pts_ms": 701300,
+    "chain": [
+      {
+        "serial": 21038,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21041,
+    "pts_ms": 701367,
+    "chain": [
+      {
+        "serial": 21040,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21043,
+    "pts_ms": 701433,
+    "chain": [
+      {
+        "serial": 21042,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21045,
+    "pts_ms": 701500,
+    "chain": [
+      {
+        "serial": 21044,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21047,
+    "pts_ms": 701567,
+    "chain": [
+      {
+        "serial": 21046,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21049,
+    "pts_ms": 701633,
+    "chain": [
+      {
+        "serial": 21048,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21051,
+    "pts_ms": 701700,
+    "chain": [
+      {
+        "serial": 21050,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21053,
+    "pts_ms": 701767,
+    "chain": [
+      {
+        "serial": 21052,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21055,
+    "pts_ms": 701833,
+    "chain": [
+      {
+        "serial": 21054,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21057,
+    "pts_ms": 701900,
+    "chain": [
+      {
+        "serial": 21056,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21059,
+    "pts_ms": 701967,
+    "chain": [
+      {
+        "serial": 21058,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21061,
+    "pts_ms": 702033,
+    "chain": [
+      {
+        "serial": 21060,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21064,
+    "pts_ms": 702100,
+    "chain": [
+      {
+        "serial": 21063,
+        "slice_type": 3,
+        "weight": 2,
+        "exact_supported": 1,
+        "exact_kind": 2,
+        "exact_col_serial": 21062
+      },
+      {
+        "serial": 21062,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21067,
+    "pts_ms": 702233,
+    "chain": [
+      {
+        "serial": 21066,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21072,
+    "pts_ms": 702367,
+    "chain": [
+      {
+        "serial": 21071,
+        "slice_type": 3,
+        "weight": 2,
+        "exact_supported": 1,
+        "exact_kind": 2,
+        "exact_col_serial": 21070
+      },
+      {
+        "serial": 21070,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21075,
+    "pts_ms": 702500,
+    "chain": [
+      {
+        "serial": 21074,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21077,
+    "pts_ms": 702567,
+    "chain": [
+      {
+        "serial": 21076,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21083,
+    "pts_ms": 702767,
+    "chain": [
+      {
+        "serial": 21082,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21085,
+    "pts_ms": 702833,
+    "chain": [
+      {
+        "serial": 21084,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21087,
+    "pts_ms": 702900,
+    "chain": [
+      {
+        "serial": 21086,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21119,
+    "pts_ms": 703967,
+    "chain": [
+      {
+        "serial": 21118,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21121,
+    "pts_ms": 704033,
+    "chain": [
+      {
+        "serial": 21120,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21123,
+    "pts_ms": 704100,
+    "chain": [
+      {
+        "serial": 21122,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21125,
+    "pts_ms": 704167,
+    "chain": [
+      {
+        "serial": 21124,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21145,
+    "pts_ms": 704800,
+    "chain": [
+      {
+        "serial": 21144,
+        "slice_type": 3,
+        "weight": 2,
+        "exact_supported": 1,
+        "exact_kind": 2,
+        "exact_col_serial": 21143
+      },
+      {
+        "serial": 21143,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  },
+  {
+    "serial": 21149,
+    "pts_ms": 704933,
+    "chain": [
+      {
+        "serial": 21148,
+        "slice_type": 3,
+        "weight": 2,
+        "exact_supported": 1,
+        "exact_kind": 2,
+        "exact_col_serial": 21147
+      },
+      {
+        "serial": 21147,
+        "slice_type": 2,
+        "weight": 1,
+        "exact_supported": 0,
+        "exact_kind": 0,
+        "exact_col_serial": 0
+      }
+    ]
+  }
+]
