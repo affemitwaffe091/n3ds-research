@@ -99,3 +99,5 @@ ffmpeg -i example.264 -pix_fmt nv12 -f rawvideo reference.nv12
 ```
 
 The pack helper writes a little-endian 32-bit length followed by each payload. Strip that length before submission. It only unwraps containers and does not validate the compressed syntax. Use known valid inputs and validate resource limits separately.
+
+The recovered command definitions are TuxSH’s prior reverse engineering; the physical qualification and bounded recipes here are our experimental work. [Acknowledgments](../ACKNOWLEDGMENTS.md).

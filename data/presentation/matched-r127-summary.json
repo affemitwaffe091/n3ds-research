@@ -1,0 +1,172 @@
+{
+  "source": {
+    "name": "r127-real.ts",
+    "sha256": "e02771e218f96fe0ca50bba4e754792e0e7c26988fd0cfc6c69b825249766daa",
+    "pictures": 1194,
+    "normalized_packets": 1218,
+    "reencoded": false
+  },
+  "prior_physical": {
+    "serial_complete_fps": 24.458766162758007,
+    "overlap_complete_fps": 26.656914285538267,
+    "two_bank_complete_fps": 27.391908147867426,
+    "two_bank_all_picture_qualification": false
+  },
+  "new_physical_performance_results": [],
+  "host_geometry": {
+    "vertices": 89912,
+    "rectangles": 22478,
+    "first_rectangle": {
+      "x": 0,
+      "y": 0,
+      "w": 2,
+      "h": 2
+    },
+    "fixed_point_min": [
+      -240,
+      -256,
+      -128,
+      256,
+      -1016,
+      -22,
+      -1020,
+      -10
+    ],
+    "fixed_point_max": [
+      208,
+      144,
+      -128,
+      256,
+      3068,
+      2074,
+      3068,
+      2070
+    ],
+    "formats": {
+      "32": {
+        "vertex_bytes": 2877184,
+        "index_bytes": 98304,
+        "total_bytes": 2975488,
+        "vertex_reduction_pct": 0.0
+      },
+      "24": {
+        "vertex_bytes": 2157888,
+        "index_bytes": 98304,
+        "total_bytes": 2256192,
+        "vertex_reduction_pct": 25.0
+      },
+      "16": {
+        "vertex_bytes": 1438592,
+        "index_bytes": 98304,
+        "total_bytes": 1536896,
+        "vertex_reduction_pct": 50.0
+      },
+      "12": {
+        "vertex_bytes": 1078944,
+        "index_bytes": 98304,
+        "total_bytes": 1177248,
+        "vertex_reduction_pct": 62.5
+      }
+    }
+  },
+  "host_parser": {
+    "sessions": [
+      1194,
+      120,
+      1194
+    ],
+    "total_matching_jobs": 2508,
+    "total_matching_outputs": 2508,
+    "errors": 0,
+    "allocations": 20,
+    "frees": 20,
+    "physical_hardware": false
+  },
+  "prior_contention_analysis": {
+    "pictures": 1194,
+    "measured_hw_interval_ms": {
+      "mean": 33.700608659244686,
+      "median": 33.52347089044805,
+      "p95": 40.68355708969468,
+      "min": 19.769196629633566,
+      "max": 49.24666218415943
+    },
+    "next_picture_prep_upper_bound_ms": {
+      "mean": 2.922126518938223,
+      "median": 2.480099201581,
+      "p95": 5.914807437683771,
+      "min": 0.5742826978900926,
+      "max": 31.01923996975352
+    },
+    "hw_minus_next_prep_upper_bound_ms": {
+      "mean": 30.778482140306465,
+      "median": 30.7574984673561,
+      "p95": 36.832388344661645,
+      "min": 4.7480183047183075,
+      "max": 43.281084891672975
+    },
+    "hw_interval_le_next_prep": 0,
+    "hw_interval_le_next_prep_plus_1ms": 0,
+    "per_type": {
+      "I": {
+        "n": 12,
+        "serial_hw_ms": 34.99012616087618,
+        "overlap_hw_ms": 35.05489079652387,
+        "staged_hw_ms": 36.016364503229326,
+        "stage_vs_overlap_paired_ms": {
+          "mean": 0.9614737067054581,
+          "median": 0.8623863317704235,
+          "p95": 1.9779431163984036,
+          "min": 0.0027749612087277485,
+          "max": 1.9779431163984036
+        }
+      },
+      "P": {
+        "n": 594,
+        "serial_hw_ms": 28.461197873541952,
+        "overlap_hw_ms": 31.501830724823684,
+        "staged_hw_ms": 33.15983063939454,
+        "stage_vs_overlap_paired_ms": {
+          "mean": 1.6579999145708586,
+          "median": 1.4746718250311168,
+          "p95": 3.5196429358946366,
+          "min": -3.608068715916837,
+          "max": 9.917047457983358
+        }
+      },
+      "B": {
+        "n": 588,
+        "serial_hw_ms": 32.397297458641326,
+        "overlap_hw_ms": 33.78368041472736,
+        "staged_hw_ms": 34.198415504091784,
+        "stage_vs_overlap_paired_ms": {
+          "mean": 0.41473508936442977,
+          "median": 0.16977988470603106,
+          "p95": 1.5684946062213676,
+          "min": -0.6811709214381031,
+          "max": 4.150111138688324
+        }
+      }
+    },
+    "interpretation": "Next row prep includes staging plus its own nonnegative pre-dispatch work; it is an upper bound on timed staging, not a completion timestamp. Cannot infer the exact completion-observation lag; positive gap is not proof of actual hardware busy time because scheduling delays and polling remain."
+  },
+  "checkpoint_directories": [
+    "matched-r127-stock",
+    "matched-r127-flush",
+    "matched-r127-retained",
+    "matched-r127-geometry",
+    "matched-r127-parser-events"
+  ],
+  "blockers": [
+    "Decoder module switching operation was blocked. No module change performed.",
+    "CIA installer returned 0xd8e08027 twice and timed out after reboot; exact package readback matched. Previous fully verified lab app opened normally from HOME and was closed."
+  ],
+  "console": {
+    "last_verified_app": "genuine-full-split",
+    "state": "HOME, no running app",
+    "reachable": true,
+    "module_switch": false,
+    "production_ani3ds_changed": false,
+    "clock_settings_changed": false
+  }
+}

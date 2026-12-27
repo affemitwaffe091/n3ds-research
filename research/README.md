@@ -7,3 +7,5 @@
 [GPU presentation](gpu-presentation/) · [Memory benchmark](memory/) · [Wi-Fi replay](wifi/).
 
 [Stock MVD labs](mvd-service/).
+
+[Player test tools](player-tests/).

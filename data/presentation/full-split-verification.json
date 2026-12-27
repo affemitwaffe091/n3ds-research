@@ -1,0 +1,9 @@
+{
+  "pictures": 1194,
+  "crc_matches": 1194,
+  "rgb_checks": 1194,
+  "rgb_max": 6,
+  "rgb_mae": 1.5768947945331817,
+  "hardware_fps": 32.33238510257339,
+  "wall_fps": 3.1197686787753454
+}

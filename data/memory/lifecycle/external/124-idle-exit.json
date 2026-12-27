@@ -1,0 +1,52 @@
+[
+  {
+    "elapsed_s": 0.146,
+    "kind": "pre",
+    "value": {
+      "mem_app_kb": 126976,
+      "mem_sys_kb": 21148,
+      "mem_base_kb": 22096,
+      "uptime": 353
+    }
+  },
+  {
+    "elapsed_s": 0.216,
+    "kind": "input",
+    "value": "returned"
+  },
+  {
+    "elapsed_s": 0.327,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 0.957,
+    "kind": "app",
+    "value": "none"
+  },
+  {
+    "elapsed_s": 4.967,
+    "kind": "screen",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 7.339,
+    "kind": "screen",
+    "value": "capture_returned"
+  },
+  {
+    "elapsed_s": 7.476,
+    "kind": "post",
+    "value": {
+      "mem_app_kb": 0,
+      "mem_sys_kb": 27292,
+      "mem_base_kb": 20824,
+      "uptime": 361
+    }
+  },
+  {
+    "elapsed_s": 7.679,
+    "kind": "trace",
+    "value": "retrieved"
+  }
+]

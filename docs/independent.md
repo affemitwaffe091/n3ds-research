@@ -56,3 +56,5 @@ The later legacy-codec-probe recorded a 64 × 64 MPEG-4 Part 2 Simple Profile su
 See [source fingerprints](inputs.sha256) for local evidence identifiers.
 
 [Standalone timeline](hardware/standalone.md) · [Host core](../research/independent-driver/host-core/) · [Hardware data](hardware/).
+
+[Driver progression and source inventory](hardware/driver-progression.md) · [Original contributions](../CONTRIBUTIONS.md) · [Attribution](../ACKNOWLEDGMENTS.md).

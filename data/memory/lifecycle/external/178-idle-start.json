@@ -1,0 +1,142 @@
+[
+  {
+    "elapsed_s": 0.117,
+    "kind": "pre",
+    "value": {
+      "mem_app_kb": 0,
+      "mem_sys_kb": 27292,
+      "mem_base_kb": 20824,
+      "uptime": 318
+    }
+  },
+  {
+    "elapsed_s": 0.206,
+    "kind": "input",
+    "value": "returned"
+  },
+  {
+    "elapsed_s": 0.32,
+    "kind": "app",
+    "value": "none"
+  },
+  {
+    "elapsed_s": 1.107,
+    "kind": "app",
+    "value": "none"
+  },
+  {
+    "elapsed_s": 1.736,
+    "kind": "app",
+    "value": "none"
+  },
+  {
+    "elapsed_s": 2.359,
+    "kind": "app",
+    "value": "none"
+  },
+  {
+    "elapsed_s": 2.987,
+    "kind": "app",
+    "value": "none"
+  },
+  {
+    "elapsed_s": 3.639,
+    "kind": "app",
+    "value": "none"
+  },
+  {
+    "elapsed_s": 6.146,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 8.653,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 11.162,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 13.669,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 16.174,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 18.679,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 21.185,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 23.692,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 24.323,
+    "kind": "app",
+    "value": "connection_refused"
+  },
+  {
+    "elapsed_s": 24.938,
+    "kind": "app",
+    "value": "connection_refused"
+  },
+  {
+    "elapsed_s": 25.494,
+    "kind": "app",
+    "value": "connection_refused"
+  },
+  {
+    "elapsed_s": 26.051,
+    "kind": "app",
+    "value": "connection_refused"
+  },
+  {
+    "elapsed_s": 26.632,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 28.871,
+    "kind": "screen",
+    "value": "capture_returned"
+  },
+  {
+    "elapsed_s": 31.637,
+    "kind": "screen",
+    "value": "capture_returned"
+  },
+  {
+    "elapsed_s": 34.36,
+    "kind": "screen",
+    "value": "capture_returned"
+  },
+  {
+    "elapsed_s": 34.425,
+    "kind": "post",
+    "value": {
+      "mem_app_kb": 182272,
+      "mem_sys_kb": 21148,
+      "mem_base_kb": 22092,
+      "uptime": 25
+    }
+  },
+  {
+    "elapsed_s": 34.579,
+    "kind": "trace",
+    "value": "retrieved"
+  }
+]

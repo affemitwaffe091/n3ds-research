@@ -1545,5 +1545,530 @@
     "original_sha256": "a00c8bf019e9ae1241c9314f9dccee325ec52f2c692c716485538d5bf67db31b",
     "archived_sha256": "9d371553535f92261d3d25913423b5503fed56f272f68f927b64590a0de41b58",
     "transformation": "key/value text to JSON; retained original values"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/app-124-controlled.rsf",
+    "archived": "data/memory/lifecycle/configuration-124.json",
+    "original_sha256": "b9d174d5e4bdce7785a66d57156c2617ccacaf15f2131408cdf7203b3ede5b55",
+    "archived_sha256": "69d0eaa1ecb157ab8c6c079f0f769c95e3e058346bfeba082061421c7fe01d83",
+    "transformation": "selected memory/CPU settings; operational packaging identifiers excluded"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/app-178-controlled.rsf",
+    "archived": "data/memory/lifecycle/configuration-178.json",
+    "original_sha256": "26b036bd54149154625d2942db401c59fa82277506fa92efbc98872971515c72",
+    "archived_sha256": "c08fa3da6cddcaba518bd2cef046a1fe50d9c18ddbd604e65a13c55fa0b17884",
+    "transformation": "selected memory/CPU settings; operational packaging identifiers excluded"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/124-hardware-exit.csv",
+    "archived": "data/memory/lifecycle/internal/124-hardware-exit.csv",
+    "original_sha256": "057346754f5b84af6a610e013c0f3cd3b2dbea88256628cbcc3436a242e403e3",
+    "archived_sha256": "057346754f5b84af6a610e013c0f3cd3b2dbea88256628cbcc3436a242e403e3",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/124-idle-exit.csv",
+    "archived": "data/memory/lifecycle/internal/124-idle-exit.csv",
+    "original_sha256": "062484d324539813e073ff34070ebc8bc25791dd76dbde4fe7c9ea7087081553",
+    "archived_sha256": "062484d324539813e073ff34070ebc8bc25791dd76dbde4fe7c9ea7087081553",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/124-software-exit.csv",
+    "archived": "data/memory/lifecycle/internal/124-software-exit.csv",
+    "original_sha256": "28e0ecf18f490fdac0e18e2faef6f1a05ebc77a40c6461e4144b570b6c931177",
+    "archived_sha256": "28e0ecf18f490fdac0e18e2faef6f1a05ebc77a40c6461e4144b570b6c931177",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/178-hardware-exit.csv",
+    "archived": "data/memory/lifecycle/internal/178-hardware-exit.csv",
+    "original_sha256": "70074d7125779ca8d2381a1fd6c5b65c6787c80bca5bdb09fc98eb67174e6126",
+    "archived_sha256": "70074d7125779ca8d2381a1fd6c5b65c6787c80bca5bdb09fc98eb67174e6126",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/178-hardware-start.csv",
+    "archived": "data/memory/lifecycle/internal/178-hardware-start.csv",
+    "original_sha256": "57d1487d0f48bdef9c40879e9094aa5d4d04a878b70e4fd002cf458a97ff80ea",
+    "archived_sha256": "57d1487d0f48bdef9c40879e9094aa5d4d04a878b70e4fd002cf458a97ff80ea",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/178-idle-exit.csv",
+    "archived": "data/memory/lifecycle/internal/178-idle-exit.csv",
+    "original_sha256": "55ef1ba8a34edd11114d3a08957fb626ec373efe11b80b5a2f65a898fcfc65f7",
+    "archived_sha256": "55ef1ba8a34edd11114d3a08957fb626ec373efe11b80b5a2f65a898fcfc65f7",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/178-idle-start.csv",
+    "archived": "data/memory/lifecycle/internal/178-idle-start.csv",
+    "original_sha256": "72001e8a055455ae85e61bfa1efe2019d8000c804b5d00a00d155f9c69248e14",
+    "archived_sha256": "72001e8a055455ae85e61bfa1efe2019d8000c804b5d00a00d155f9c69248e14",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/178-software-exit.csv",
+    "archived": "data/memory/lifecycle/internal/178-software-exit.csv",
+    "original_sha256": "50da282456ce6e9b458604f24c0155795a15f0f7aa6758d9b96932307e55944d",
+    "archived_sha256": "50da282456ce6e9b458604f24c0155795a15f0f7aa6758d9b96932307e55944d",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/178-software-start.csv",
+    "archived": "data/memory/lifecycle/internal/178-software-start.csv",
+    "original_sha256": "27b7a55d6b8fbdc11ce050afd241fe7f4322dd750cb48d8acb03946888de720a",
+    "archived_sha256": "27b7a55d6b8fbdc11ce050afd241fe7f4322dd750cb48d8acb03946888de720a",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/124-hardware-exit.jsonl",
+    "archived": "data/memory/lifecycle/external/124-hardware-exit.json",
+    "original_sha256": "17703150bcd6f474fb5eed518ae1987d0cfbf5e50dc87a49d51b57b868a64156",
+    "archived_sha256": "9ccbd21c4c8d00425e73569204d84a6bc7aa086cd23cd03330b919ba00e7d065",
+    "transformation": "external event times retained; device/connection identifiers and paths replaced by states"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/124-idle-exit.jsonl",
+    "archived": "data/memory/lifecycle/external/124-idle-exit.json",
+    "original_sha256": "090d137bc8a2d09856780f5707f2de001de4d71d7f746d7af37121514cdaca30",
+    "archived_sha256": "07ffbe652180039e6ea2af41ae08f1332d46189cda2e3e53c1a825a93419a992",
+    "transformation": "external event times retained; device/connection identifiers and paths replaced by states"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/124-idle-start.jsonl",
+    "archived": "data/memory/lifecycle/external/124-idle-start.json",
+    "original_sha256": "fc8a39c47d4edffe7c94f0ad09ae4c926acc56d63ba0815d04721e3bafc70351",
+    "archived_sha256": "41509bdaa0cfc52e86fd82dba27eba6c36e72562656aac0b22a1bde8a246c852",
+    "transformation": "external event times retained; device/connection identifiers and paths replaced by states"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/124-software-exit.jsonl",
+    "archived": "data/memory/lifecycle/external/124-software-exit.json",
+    "original_sha256": "1612fc4bb99c25ecc97697793c40ac3fc03ab56687150e4505665aac1eb2e5f1",
+    "archived_sha256": "a957144279c4afe0abadd890e47654432cdb6fbcd916a41e560a208f2d35871e",
+    "transformation": "external event times retained; device/connection identifiers and paths replaced by states"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/178-hardware-exit.jsonl",
+    "archived": "data/memory/lifecycle/external/178-hardware-exit.json",
+    "original_sha256": "a6294fefb45bfb3fcfe625421f909d1cfdda67caf9fdb18a4a7694d0a3dacf85",
+    "archived_sha256": "c7effe12e994b0c348d2491367b2436179c1faab366cd1a32bc456632d1d00bf",
+    "transformation": "external event times retained; device/connection identifiers and paths replaced by states"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/178-hardware-start.jsonl",
+    "archived": "data/memory/lifecycle/external/178-hardware-start.json",
+    "original_sha256": "b859f9583e16901ce53054799add73a316312c664531232ba06084e9bd90b1f1",
+    "archived_sha256": "fcfaf372bfa9ed0da2eb749a3622f8a5da3ad95cf5f9ceec59785860d77c31c2",
+    "transformation": "external event times retained; device/connection identifiers and paths replaced by states"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/178-idle-exit.jsonl",
+    "archived": "data/memory/lifecycle/external/178-idle-exit.json",
+    "original_sha256": "5b71b318806ff3aeb6ece0838f494af5f6a86525ef2d1e2edb1d791d6d380739",
+    "archived_sha256": "b658fe5433f309fdc9d0a38ebd8d876ac7acb66787bd7ae47b876aff28aef954",
+    "transformation": "external event times retained; device/connection identifiers and paths replaced by states"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/178-idle-start.jsonl",
+    "archived": "data/memory/lifecycle/external/178-idle-start.json",
+    "original_sha256": "33b2536a8d5caf92f87c092ae47c8576f9fbdebd345d866f64d3881ce2d3baa2",
+    "archived_sha256": "30a9b85b9e6fe219b5dc10fe5718117321b1d2e2ac815d13867fc0673e0db7bd",
+    "transformation": "external event times retained; device/connection identifiers and paths replaced by states"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/178-software-exit.jsonl",
+    "archived": "data/memory/lifecycle/external/178-software-exit.json",
+    "original_sha256": "9d32447a5f253886c9b0118cd7315307d112caeb5bf2bfa639164b4760508a4b",
+    "archived_sha256": "339f8f9e5aa6bd84523080a7d94961730ac28285be119f39693b59543e6352e4",
+    "transformation": "external event times retained; device/connection identifiers and paths replaced by states"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/178-software-start.jsonl",
+    "archived": "data/memory/lifecycle/external/178-software-start.json",
+    "original_sha256": "0857ea8f478d408c46452978857eb10d242e6e1f0854da6ab856a836f01702bd",
+    "archived_sha256": "a659442ad99fb15cf1b331d479ee6ed7f7a21272400a455b88e01e94a3d911c4",
+    "transformation": "external event times retained; device/connection identifiers and paths replaced by states"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/vp8-178.csv",
+    "archived": "data/memory/lifecycle/vp8-178.json",
+    "original_sha256": "b064644ed14c3593159efca8516db45730e8f0cfc65f83bdbef537347bb7591a",
+    "archived_sha256": "f9787dad63240fe7519e5b6a6994d0dbcac1ccf9d9258101975ac76064b7e443",
+    "transformation": "mixed-width CSV converted losslessly to JSON rows"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/CHECKPOINT.sha256",
+    "archived": "data/memory/lifecycle/checkpoint.sha256",
+    "original_sha256": "52b447513e71b65074b05b01751fc5113020646537691818e6e2bc294dc98aaf",
+    "archived_sha256": "52b447513e71b65074b05b01751fc5113020646537691818e6e2bc294dc98aaf",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/SHA256SUMS",
+    "archived": "data/memory/lifecycle/builds.sha256",
+    "original_sha256": "fc447924cc59b0282763380377264be788eec507c92815674df729e3d6d8de99",
+    "archived_sha256": "fc447924cc59b0282763380377264be788eec507c92815674df729e3d6d8de99",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/checkpoints/controlled-memory-ff06ec9/elf.sha256",
+    "archived": "data/memory/lifecycle/elf.sha256",
+    "original_sha256": "9dc89da60345fd3eec989cc15cbaf99801d8d590ed41e379eab99f617a8d752d",
+    "archived_sha256": "9dc89da60345fd3eec989cc15cbaf99801d8d590ed41e379eab99f617a8d752d",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/v048-evidence/evidence.c",
+    "archived": "research/independent-driver/evidence-format/evidence.c",
+    "original_sha256": "ac538d7f89c9dc65e13b875c5f23d7963bb1bbd89bdf667d52c0a373a83a4ebf",
+    "archived_sha256": "ac538d7f89c9dc65e13b875c5f23d7963bb1bbd89bdf667d52c0a373a83a4ebf",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/v048-evidence/evidence.h",
+    "archived": "research/independent-driver/evidence-format/evidence.h",
+    "original_sha256": "e5b747d5a31eeb8a423335036e61495d7da297fbbf92dcb54bc2567e35810e38",
+    "archived_sha256": "e5b747d5a31eeb8a423335036e61495d7da297fbbf92dcb54bc2567e35810e38",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/v048-evidence/test_evidence.c",
+    "archived": "research/independent-driver/evidence-format/test_evidence.c",
+    "original_sha256": "c2301bfdd051fa9d116d7882c9bf8831744056d82b3ec6506fc9f03bea64a49d",
+    "archived_sha256": "c2301bfdd051fa9d116d7882c9bf8831744056d82b3ec6506fc9f03bea64a49d",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/v048-evidence/analyze.py",
+    "archived": "research/independent-driver/evidence-format/analyze.py",
+    "original_sha256": "8636314622609f61e8438468aeb0a83d0795754d58b29ad39e20d4c78d90528a",
+    "archived_sha256": "8636314622609f61e8438468aeb0a83d0795754d58b29ad39e20d4c78d90528a",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/v048-evidence/compare_sequence.py",
+    "archived": "research/independent-driver/evidence-format/compare_sequence.py",
+    "original_sha256": "e36effadc0f83f7e786a10cbd779962c4e99583fd87dd9146cc605b50ec0360d",
+    "archived_sha256": "e36effadc0f83f7e786a10cbd779962c4e99583fd87dd9146cc605b50ec0360d",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/mvc-stream-adapter/mvc_stream.c",
+    "archived": "research/independent-driver/mvc-software-adapter/mvc_stream.c",
+    "original_sha256": "99f2ae6a28388cabf0145b23e155be69d9d76377524b696d5c7bb2126c18755e",
+    "archived_sha256": "99f2ae6a28388cabf0145b23e155be69d9d76377524b696d5c7bb2126c18755e",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/mvc-stream-adapter/mvc_stream.h",
+    "archived": "research/independent-driver/mvc-software-adapter/mvc_stream.h",
+    "original_sha256": "c3b95f0138d70236e04ee79163911eb07a30e52ae0799658bce0e3dbf4ee4d30",
+    "archived_sha256": "c3b95f0138d70236e04ee79163911eb07a30e52ae0799658bce0e3dbf4ee4d30",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/mvc-stream-adapter/test.c",
+    "archived": "research/independent-driver/mvc-software-adapter/test.c",
+    "original_sha256": "cee832a522345bc5eb5759e287e1046880c745b8d80e87ceb2f94aa99a11eb0a",
+    "archived_sha256": "cee832a522345bc5eb5759e287e1046880c745b8d80e87ceb2f94aa99a11eb0a",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/os033-host/protocol.h",
+    "archived": "research/independent-driver/host-protocol/protocol.h",
+    "original_sha256": "0c089f0937ef4500d7ed3e8e553966b0c49cb18caec2815af1590ce2576df213",
+    "archived_sha256": "0c089f0937ef4500d7ed3e8e553966b0c49cb18caec2815af1590ce2576df213",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/os033-host/test_protocol.c",
+    "archived": "research/independent-driver/host-protocol/test_protocol.c",
+    "original_sha256": "91ee9413201bfff23fd0c7c8a1556ce118ce1c7a9402569f6cacb13cc962ca7e",
+    "archived_sha256": "91ee9413201bfff23fd0c7c8a1556ce118ce1c7a9402569f6cacb13cc962ca7e",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/wide-r129-gs/analyze.py",
+    "archived": "research/gpu-presentation/analysis/analyze.py",
+    "original_sha256": "5ee11844f189a06bbb16f162502a728917b2baf9626ffbb82ed887d3f9d4ead7",
+    "archived_sha256": "5ee11844f189a06bbb16f162502a728917b2baf9626ffbb82ed887d3f9d4ead7",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/wide-r129-gs/locality.py",
+    "archived": "research/gpu-presentation/analysis/locality.py",
+    "original_sha256": "ac77a03e02bf1e6b7aeff889c318125936f2a1f8c1f12afdf0a52e206edcf731",
+    "archived_sha256": "ac77a03e02bf1e6b7aeff889c318125936f2a1f8c1f12afdf0a52e206edcf731",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/wide-r129-gs/reuse.py",
+    "archived": "research/gpu-presentation/analysis/reuse.py",
+    "original_sha256": "193b19831eb2fa291714ed33f85e6dbeb88958cfd03c27bf2a53c027fb4d3dbb",
+    "archived_sha256": "193b19831eb2fa291714ed33f85e6dbeb88958cfd03c27bf2a53c027fb4d3dbb",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/wide-r137-affine-model/model.py",
+    "archived": "research/gpu-presentation/analysis/model.py",
+    "original_sha256": "f86a5f181c2f2ea68fa4d4bf90f3d376540872abb5a788ef54e836106cfd3937",
+    "archived_sha256": "f86a5f181c2f2ea68fa4d4bf90f3d376540872abb5a788ef54e836106cfd3937",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/directgpu-v4/gpu.h",
+    "archived": "research/gpu-presentation/direct-indexed/gpu.h",
+    "original_sha256": "86130f8ef1a738561188d51ccfa25ebaca6f5235d691b8bc7126f05fbb4a8abd",
+    "archived_sha256": "86130f8ef1a738561188d51ccfa25ebaca6f5235d691b8bc7126f05fbb4a8abd",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/directgpu-v4/map.v.pica",
+    "archived": "research/gpu-presentation/direct-indexed/map.v.pica",
+    "original_sha256": "480a1cd0e70c3b7cc16e5c3e9d734e1ee485a9290d1c7aa84b4e0446b0ba573b",
+    "archived_sha256": "480a1cd0e70c3b7cc16e5c3e9d734e1ee485a9290d1c7aa84b4e0446b0ba573b",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/directgpu-v4/client.c",
+    "archived": "research/gpu-presentation/direct-indexed/client.c",
+    "original_sha256": "2e4328d91d0ae8cefab500066698f0e2ccd29fceb8da16677fdcddf7d0797f66",
+    "archived_sha256": "2e4328d91d0ae8cefab500066698f0e2ccd29fceb8da16677fdcddf7d0797f66",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/wide-r139-emit-locked/gpu.h",
+    "archived": "research/gpu-presentation/locked-emitter/gpu.h",
+    "original_sha256": "3414570a0339e7d61c952fa04e85eab624ded8ea5b020f745005f27ee712093a",
+    "archived_sha256": "3414570a0339e7d61c952fa04e85eab624ded8ea5b020f745005f27ee712093a",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/wide-r139-emit-locked/renderer.h",
+    "archived": "research/gpu-presentation/locked-emitter/renderer.h",
+    "original_sha256": "dc186471dc96b8ed22aa87e064d1af37cb655180122036934d94b735f5cf951b",
+    "archived_sha256": "dc186471dc96b8ed22aa87e064d1af37cb655180122036934d94b735f5cf951b",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/wide-r139-emit-locked/map.v.pica",
+    "archived": "research/gpu-presentation/locked-emitter/map.v.pica",
+    "original_sha256": "fb792287a6ef159c17fc57f0104e18b2d65e560697bf31f3ca35e4e40cdcf05b",
+    "archived_sha256": "fb792287a6ef159c17fc57f0104e18b2d65e560697bf31f3ca35e4e40cdcf05b",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/wide-r139-emit-locked/rect.g.pica",
+    "archived": "research/gpu-presentation/locked-emitter/rect.g.pica",
+    "original_sha256": "0a1d41e708a5a47bc30f8d44531205070322ec92a86622f46cb2c87683f54ff9",
+    "archived_sha256": "0a1d41e708a5a47bc30f8d44531205070322ec92a86622f46cb2c87683f54ff9",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/wide-r139-emit-locked/rect4.g.pica",
+    "archived": "research/gpu-presentation/locked-emitter/rect4.g.pica",
+    "original_sha256": "3f249f083f1b72f1fe186473b29b33824cb6376428955bc463ff70bcfcb3a30c",
+    "archived_sha256": "3f249f083f1b72f1fe186473b29b33824cb6376428955bc463ff70bcfcb3a30c",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/player/extended-mvd-tests/ani-scale-test.c",
+    "archived": "research/player-tests/ani-scale-test.c",
+    "original_sha256": "c1a3fac312d6e6428df5bf1e180d4ed79531a7c77c4228f608dad58791ad0683",
+    "archived_sha256": "c1a3fac312d6e6428df5bf1e180d4ed79531a7c77c4228f608dad58791ad0683",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/player/extended-mvd-tests/compare.py",
+    "archived": "research/player-tests/compare.py",
+    "original_sha256": "01b1f9466fd79129f9ee754b0232e8e459a6fdbb0bf42b9b0c9fc8785bf23370",
+    "archived_sha256": "01b1f9466fd79129f9ee754b0232e8e459a6fdbb0bf42b9b0c9fc8785bf23370",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/player/extended-mvd-tests/host_pixels.c",
+    "archived": "research/player-tests/host_pixels.c",
+    "original_sha256": "965e7fc7ee35d139d289bf26678d35820219ffd8a94a26c5c20da2d309944cac",
+    "archived_sha256": "965e7fc7ee35d139d289bf26678d35820219ffd8a94a26c5c20da2d309944cac",
+    "transformation": "none"
+  },
+  {
+    "source": "video-player-extended-mvd/player/extended-mvd-tests/reference.py",
+    "archived": "research/player-tests/reference.py",
+    "original_sha256": "b805c7fa08822d54e8d399b6ac0ea3b42caab3f573e7ed161302e05c25b1f449",
+    "archived_sha256": "b805c7fa08822d54e8d399b6ac0ea3b42caab3f573e7ed161302e05c25b1f449",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/matched-r127-results.json",
+    "archived": "data/presentation/matched-r127-summary.json",
+    "original_sha256": "786c606e3721d448712862657e5453a135138ea58047b00c7d1fcdd23795cc6b",
+    "archived_sha256": "786c606e3721d448712862657e5453a135138ea58047b00c7d1fcdd23795cc6b",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/genuine-full-split/geometry-analysis.json",
+    "archived": "data/presentation/full-split-geometry.json",
+    "original_sha256": "ebece06fc519ebf32d35abf670b850f62eeef6cce2c553b78b911002b7149487",
+    "archived_sha256": "ebece06fc519ebf32d35abf670b850f62eeef6cce2c553b78b911002b7149487",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/genuine-full-split/verify-summary.json",
+    "archived": "data/presentation/full-split-verification.json",
+    "original_sha256": "da9a77e1a355cb54084ec6fd14f95c4c63cda8bb608538f25d1a59722f731ee1",
+    "archived_sha256": "da9a77e1a355cb54084ec6fd14f95c4c63cda8bb608538f25d1a59722f731ee1",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/continuation-20261227/r129gs-400-2-8.analysis.json",
+    "archived": "data/presentation/continuation-20261227/r129gs-400-2-8.analysis.json",
+    "original_sha256": "cc220cf6674316b46ae3e2b9f44de2addf2bfaf745b3f31a8bba630b3cec3f94",
+    "archived_sha256": "cc220cf6674316b46ae3e2b9f44de2addf2bfaf745b3f31a8bba630b3cec3f94",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/buffer-arena/arena.c",
+    "archived": "research/independent-driver/host-core/buffer-arena/arena.c",
+    "original_sha256": "c4da74d8c15cca70c3dd470752ca77630b3421987654777d0495cb74e6748675",
+    "archived_sha256": "c4da74d8c15cca70c3dd470752ca77630b3421987654777d0495cb74e6748675",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/buffer-arena/arena.h",
+    "archived": "research/independent-driver/host-core/buffer-arena/arena.h",
+    "original_sha256": "9d014e2b6da11ec14f0018586c5f73b832f403248c017859e7e76831b16b2ff2",
+    "archived_sha256": "9d014e2b6da11ec14f0018586c5f73b832f403248c017859e7e76831b16b2ff2",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/buffer-arena/test.c",
+    "archived": "research/independent-driver/host-core/buffer-arena/test.c",
+    "original_sha256": "99b97fa5f16ff02b8b51756d967874c73ef7583ea63850b7c27580ec36e906cd",
+    "archived_sha256": "99b97fa5f16ff02b8b51756d967874c73ef7583ea63850b7c27580ec36e906cd",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/os034-service-adapter/adapter.c",
+    "archived": "research/independent-driver/host-core/os034-service-adapter/adapter.c",
+    "original_sha256": "6c09c4a41d4846d6718685202fbc62992c0aeeba926a0dcdf4415feb04bfe94a",
+    "archived_sha256": "6c09c4a41d4846d6718685202fbc62992c0aeeba926a0dcdf4415feb04bfe94a",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/os034-service-adapter/adapter.h",
+    "archived": "research/independent-driver/host-core/os034-service-adapter/adapter.h",
+    "original_sha256": "920cb2ae6f8e24b46807ac37c4e477277dbf70daf77d4939372fa8085ebd1ca1",
+    "archived_sha256": "920cb2ae6f8e24b46807ac37c4e477277dbf70daf77d4939372fa8085ebd1ca1",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/os034-service-adapter/test.c",
+    "archived": "research/independent-driver/host-core/os034-service-adapter/test.c",
+    "original_sha256": "29c0b3953f346681215e588bb397c27023e4c924e9fa3306f4f5eecb70b66cc4",
+    "archived_sha256": "29c0b3953f346681215e588bb397c27023e4c924e9fa3306f4f5eecb70b66cc4",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/os036-owner-backend/owner.c",
+    "archived": "research/independent-driver/host-core/os036-owner-backend/owner.c",
+    "original_sha256": "2046022298de62c2b606fd17daa1e3290bca10f372f5ffa9ae436316cabab536",
+    "archived_sha256": "2046022298de62c2b606fd17daa1e3290bca10f372f5ffa9ae436316cabab536",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/os036-owner-backend/owner.h",
+    "archived": "research/independent-driver/host-core/os036-owner-backend/owner.h",
+    "original_sha256": "362b53e1efcb3af1e4a99800f56774111a0c3dfb9540a519592b76d3d8a47af0",
+    "archived_sha256": "362b53e1efcb3af1e4a99800f56774111a0c3dfb9540a519592b76d3d8a47af0",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/os036-owner-backend/test.c",
+    "archived": "research/independent-driver/host-core/os036-owner-backend/test.c",
+    "original_sha256": "15a9b604475c683c9b097c5c7f67e4ac1704d4b5f3f75309554f295d1dc11929",
+    "archived_sha256": "15a9b604475c683c9b097c5c7f67e4ac1704d4b5f3f75309554f295d1dc11929",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/preparation/base_config.c",
+    "archived": "research/independent-driver/host-core/lab-integration/preparation/base_config.c",
+    "original_sha256": "ff23cdf1a5cb0340ddb6b07207e3b309cafc52c75e8658ab658fbca7275e5970",
+    "archived_sha256": "ff23cdf1a5cb0340ddb6b07207e3b309cafc52c75e8658ab658fbca7275e5970",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/preparation/base_config.h",
+    "archived": "research/independent-driver/host-core/lab-integration/preparation/base_config.h",
+    "original_sha256": "ac08bce31265c836990c52771537175cd5c5f11fb10d950707aea6a5a9f93268",
+    "archived_sha256": "ac08bce31265c836990c52771537175cd5c5f11fb10d950707aea6a5a9f93268",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/preparation/candidate.c",
+    "archived": "research/independent-driver/host-core/lab-integration/preparation/candidate.c",
+    "original_sha256": "56ffc1fe10333cd5edce031ca286bba77eabf31c7dce5005f550d32c8f6b5c01",
+    "archived_sha256": "56ffc1fe10333cd5edce031ca286bba77eabf31c7dce5005f550d32c8f6b5c01",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/preparation/candidate.h",
+    "archived": "research/independent-driver/host-core/lab-integration/preparation/candidate.h",
+    "original_sha256": "8429f568711e92b614008ebb7b2044dd25f3be9d0b86f35495bf207aa39cce42",
+    "archived_sha256": "8429f568711e92b614008ebb7b2044dd25f3be9d0b86f35495bf207aa39cce42",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/preparation/layout.h",
+    "archived": "research/independent-driver/host-core/lab-integration/preparation/layout.h",
+    "original_sha256": "d1959563d38871ae1c22fb4d035ccba64b4175aa05d9c37ece5fbf96af1d6350",
+    "archived_sha256": "d1959563d38871ae1c22fb4d035ccba64b4175aa05d9c37ece5fbf96af1d6350",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/preparation/test_candidate.c",
+    "archived": "research/independent-driver/host-core/lab-integration/preparation/test_candidate.c",
+    "original_sha256": "4173932d1509fc811cfef1a849b29d3ebccec49638db2d7300709f20315f2c2f",
+    "archived_sha256": "4173932d1509fc811cfef1a849b29d3ebccec49638db2d7300709f20315f2c2f",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/service/lab_completion.c",
+    "archived": "research/independent-driver/host-core/lab-integration/service/lab_completion.c",
+    "original_sha256": "a154609725d926262219cb4799d874e10fd1ee9b4f854b9d6825af3a3f977622",
+    "archived_sha256": "a154609725d926262219cb4799d874e10fd1ee9b4f854b9d6825af3a3f977622",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/service/lab_completion.h",
+    "archived": "research/independent-driver/host-core/lab-integration/service/lab_completion.h",
+    "original_sha256": "58fb955b3ed9829cc45992d372e5f37986c80cf3b66fc788e298f50af2addd5f",
+    "archived_sha256": "58fb955b3ed9829cc45992d372e5f37986c80cf3b66fc788e298f50af2addd5f",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/matched-r127-parser-events/host.c",
+    "archived": "research/independent-driver/parser-model/host.c",
+    "original_sha256": "e004b9c8423261872f1be6e26412234b08f66f126ce97fbd24ab8146fca9d8b4",
+    "archived_sha256": "e004b9c8423261872f1be6e26412234b08f66f126ce97fbd24ab8146fca9d8b4",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/matched-r127-parser-events/parser.c",
+    "archived": "research/independent-driver/parser-model/parser.c",
+    "original_sha256": "e481483263164f42bc5acd6c0da221af6a57e7cc856c80bdd6d2418d8369beda",
+    "archived_sha256": "e481483263164f42bc5acd6c0da221af6a57e7cc856c80bdd6d2418d8369beda",
+    "transformation": "none"
+  },
+  {
+    "source": "mvd-independent-driver/lab-integration/independent1080/matched-r127-parser-events/parser_events.h",
+    "archived": "research/independent-driver/parser-model/parser_events.h",
+    "original_sha256": "50f8a0bfabc2c86bbfaf16e976b8ae3ee9cbfed1e0707af9dda64bf2fa96ec13",
+    "archived_sha256": "50f8a0bfabc2c86bbfaf16e976b8ae3ee9cbfed1e0707af9dda64bf2fa96ec13",
+    "transformation": "none"
   }
 ]

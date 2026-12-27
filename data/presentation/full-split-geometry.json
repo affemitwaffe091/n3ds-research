@@ -1,0 +1,218 @@
+[
+  {
+    "W": 400,
+    "H": 224,
+    "baseline": {
+      "y_bpp": 4,
+      "y_width": 1024,
+      "uv_bpp": 4,
+      "uv_width": 512,
+      "rects": 22478,
+      "vertices": 89912
+    },
+    "best": [
+      {
+        "y_bpp": 4,
+        "y_width": 1024,
+        "uv_bpp": 4,
+        "uv_width": 1024,
+        "rects": 22455,
+        "vertices": 89820
+      },
+      {
+        "y_bpp": 4,
+        "y_width": 1024,
+        "uv_bpp": 4,
+        "uv_width": 512,
+        "rects": 22478,
+        "vertices": 89912
+      },
+      {
+        "y_bpp": 4,
+        "y_width": 1024,
+        "uv_bpp": 2,
+        "uv_width": 1024,
+        "rects": 22478,
+        "vertices": 89912
+      },
+      {
+        "y_bpp": 4,
+        "y_width": 512,
+        "uv_bpp": 4,
+        "uv_width": 1024,
+        "rects": 22491,
+        "vertices": 89964
+      },
+      {
+        "y_bpp": 2,
+        "y_width": 1024,
+        "uv_bpp": 4,
+        "uv_width": 1024,
+        "rects": 22491,
+        "vertices": 89964
+      }
+    ]
+  },
+  {
+    "W": 480,
+    "H": 272,
+    "baseline": {
+      "y_bpp": 4,
+      "y_width": 1024,
+      "uv_bpp": 4,
+      "uv_width": 512,
+      "rects": 32640,
+      "vertices": 130560
+    },
+    "best": [
+      {
+        "y_bpp": 4,
+        "y_width": 512,
+        "uv_bpp": 4,
+        "uv_width": 256,
+        "rects": 32640,
+        "vertices": 130560
+      },
+      {
+        "y_bpp": 4,
+        "y_width": 512,
+        "uv_bpp": 4,
+        "uv_width": 512,
+        "rects": 32640,
+        "vertices": 130560
+      },
+      {
+        "y_bpp": 4,
+        "y_width": 512,
+        "uv_bpp": 4,
+        "uv_width": 1024,
+        "rects": 32640,
+        "vertices": 130560
+      },
+      {
+        "y_bpp": 4,
+        "y_width": 512,
+        "uv_bpp": 2,
+        "uv_width": 512,
+        "rects": 32640,
+        "vertices": 130560
+      },
+      {
+        "y_bpp": 4,
+        "y_width": 512,
+        "uv_bpp": 2,
+        "uv_width": 1024,
+        "rects": 32640,
+        "vertices": 130560
+      }
+    ]
+  },
+  {
+    "W": 512,
+    "H": 256,
+    "baseline": {
+      "y_bpp": 4,
+      "y_width": 1024,
+      "uv_bpp": 4,
+      "uv_width": 512,
+      "rects": 32833,
+      "vertices": 131332
+    },
+    "best": [
+      {
+        "y_bpp": 4,
+        "y_width": 1024,
+        "uv_bpp": 4,
+        "uv_width": 1024,
+        "rects": 32817,
+        "vertices": 131268
+      },
+      {
+        "y_bpp": 4,
+        "y_width": 1024,
+        "uv_bpp": 4,
+        "uv_width": 512,
+        "rects": 32833,
+        "vertices": 131332
+      },
+      {
+        "y_bpp": 4,
+        "y_width": 1024,
+        "uv_bpp": 2,
+        "uv_width": 1024,
+        "rects": 32833,
+        "vertices": 131332
+      },
+      {
+        "y_bpp": 4,
+        "y_width": 512,
+        "uv_bpp": 4,
+        "uv_width": 1024,
+        "rects": 32850,
+        "vertices": 131400
+      },
+      {
+        "y_bpp": 2,
+        "y_width": 1024,
+        "uv_bpp": 4,
+        "uv_width": 1024,
+        "rects": 32850,
+        "vertices": 131400
+      }
+    ]
+  },
+  {
+    "W": 800,
+    "H": 224,
+    "baseline": {
+      "y_bpp": 4,
+      "y_width": 1024,
+      "uv_bpp": 4,
+      "uv_width": 512,
+      "rects": 44878,
+      "vertices": 179512
+    },
+    "best": [
+      {
+        "y_bpp": 4,
+        "y_width": 1024,
+        "uv_bpp": 4,
+        "uv_width": 1024,
+        "rects": 44855,
+        "vertices": 179420
+      },
+      {
+        "y_bpp": 4,
+        "y_width": 1024,
+        "uv_bpp": 4,
+        "uv_width": 512,
+        "rects": 44878,
+        "vertices": 179512
+      },
+      {
+        "y_bpp": 4,
+        "y_width": 1024,
+        "uv_bpp": 2,
+        "uv_width": 1024,
+        "rects": 44878,
+        "vertices": 179512
+      },
+      {
+        "y_bpp": 4,
+        "y_width": 512,
+        "uv_bpp": 4,
+        "uv_width": 1024,
+        "rects": 44891,
+        "vertices": 179564
+      },
+      {
+        "y_bpp": 2,
+        "y_width": 1024,
+        "uv_bpp": 4,
+        "uv_width": 1024,
+        "rects": 44891,
+        "vertices": 179564
+      }
+    ]
+  }
+]

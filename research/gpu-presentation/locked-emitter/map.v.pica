@@ -1,0 +1,14 @@
+.constf ps(0.00048828125,0.00048828125,0.00048828125,0.00048828125)
+.constf ts(0.00048828125,0.00048828125,0.00048828125,0.00048828125)
+.out descriptor0 position
+.out descriptor1 color
+.out descriptor2 texcoord0
+.out descriptor3 texcoord1
+.entry vmain
+.proc vmain
+ mul descriptor0, ps, v0
+ mul descriptor1, ts, v1
+ mul descriptor2, ts, v2
+ mul descriptor3, ts, v3
+ end
+.end

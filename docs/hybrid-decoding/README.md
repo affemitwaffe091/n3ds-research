@@ -42,3 +42,5 @@ r157 trace completed the same picture count with natural EOF receipt, no drops/o
 Original r158 checkpoint d2b4a978fd0fe9f64733ef59ca704e4c26233b6a. Live client 980246705e40cd258bdb73a11c78a2e5c4a62ea2; shared transport 7ef48edbb7c1cee98221e34881a380ff949af365. Shared-buffer client retains original CPU reconstruction, scheduling and presentation. Provider core ARM compiled and tested with simulation, but actual service binding, motion metadata and PP equivalence remain unverified. No independent-hybrid playback qualification.
 
 [Revision mapping](revisions.md) · [Archive source fingerprints](../archive-inputs.sha256).
+
+Our hybrid scheduling/metadata and prediction architecture builds on FFmpeg and its established H.264 entropy and motion logic, plus libctru/Citro libraries. See [acknowledgments](../../ACKNOWLEDGMENTS.md) for source distinctions and [original contributions](../../CONTRIBUTIONS.md).

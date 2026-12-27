@@ -49,3 +49,5 @@ Recovered H.264 info and picture replies each 64 bytes. Info contains stored dim
 Linked/separate PP paths produced matching 64×64 VP8 YUYV outputs (65,536 bytes); summed IPC times 21.2323 vs 22.7448 ms for eight frames. First 720p linked attempt received ordinary no-picture-ready, not decoder rejection. A bounded PP DMA test compared all 8,192 destination bytes to an independent oracle with unchanged input and guards; not general decoder DMA isolation. Two normal service sessions (four 64×64 pictures, 24,576 bytes exact) established lifecycle behavior, not independent ownership.
 
 Original source analysis and recovered libctru declarations remain authoritative static references for full structure offsets. No Nintendo binaries or IDA database redistributed.
+
+The recovered command ABI is TuxSH’s prior work, and our additional contribution is physical validation and practical implementation of selected paths, not discovery of all 33 commands. [Acknowledgments](../../ACKNOWLEDGMENTS.md) · [Contributions](../../CONTRIBUTIONS.md).

@@ -19,3 +19,5 @@ For an application using the original service, follow the first guide and compar
 [Hardware and fuse evidence](hardware/) · [33-command IPC inventory](ipc/) · [Hybrid decoder](hybrid-decoding/) · [Memory and contention](memory/) · [Networking](networking/) · [Source implementations](../research/) · [Archive input fingerprints](archive-inputs.sha256).
 
 [Archive coverage and limitations](archive-coverage.md).
+
+[Original contributions](../CONTRIBUTIONS.md) · [Acknowledgments](../ACKNOWLEDGMENTS.md) · [Independent driver progression](hardware/driver-progression.md) · [Memory-mode lifecycle](memory/lifecycle.md).

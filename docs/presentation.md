@@ -56,3 +56,9 @@ Wide revisions r128–r139 explored luma aliases, dual display width, 16-byte in
 Matched 48/120-picture stock tiled wall rates 28.4780/31.8643 FPS; independent tiled 30.0345/32.1624 FPS. Arena placement and instrumentation differ. Layout gain versus raster is much larger than observed stock/independent gap; no proof of independent-driver speed advantage in full playback.
 
 [Additional presentation data](../data/presentation/) · [Hardware/reference-buffer guide](hardware/).
+
+## Upstream attribution and additional renderer evidence
+
+The padded texture receive-gap technique was studied from [Topos converter.c, commit 06019d1](https://github.com/mockmodular/topos_3ds-video-player/blob/06019d12959a11b1d5a67227dc93ab310db2b901/source/system/util/converter.c#L747-L875); the original r117 notes credit this reference. Citro3D/Citro2D and libctru provide the GPU/platform infrastructure. Our direct native tiled aliases, geometry reuse and measured hardware comparisons are separate original research. The player Y2R selector is unqualified; see [player](../player/).
+
+The independent full-split 400-wide path completed all 1,194 CRC and RGB oracle comparisons, with separate overlap 26.657 versus serial 24.459 FPS timing. A 120-picture VRAM geometry experiment had overlap 27.062 versus serial 25.104 FPS, separate 120/120 correctness run. The 800-wide r131 result remains separate; later r138 emitter optimization reduced P3D time without establishing wall-throughput gain, and r139 was only built in the reviewed checkpoint. [Full-split](../data/mvd/genuine-full-split.json) · [VRAM](../data/mvd/overlap-vram.json) · [Continuation](../data/presentation/continuation-20261227/) · [Source](../research/gpu-presentation/) · [Acknowledgments](../ACKNOWLEDGMENTS.md).

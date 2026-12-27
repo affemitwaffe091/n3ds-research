@@ -1,0 +1,217 @@
+[
+  {
+    "elapsed_s": 0.144,
+    "kind": "pre",
+    "value": {
+      "mem_app_kb": 182272,
+      "mem_sys_kb": 21148,
+      "mem_base_kb": 22112,
+      "uptime": 165
+    }
+  },
+  {
+    "elapsed_s": 0.223,
+    "kind": "input",
+    "value": "returned"
+  },
+  {
+    "elapsed_s": 0.358,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 1.003,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 1.647,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 2.279,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 2.937,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 3.595,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 4.246,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 4.889,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 5.529,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 6.182,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 6.875,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 7.523,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 8.161,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 8.796,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 9.444,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 10.089,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 10.731,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 11.365,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 12.005,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 12.643,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 13.287,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 13.933,
+    "kind": "app",
+    "value": "running"
+  },
+  {
+    "elapsed_s": 14.486,
+    "kind": "app",
+    "value": "connection_refused"
+  },
+  {
+    "elapsed_s": 16.995,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 19.502,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 22.01,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 24.517,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 27.023,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 29.529,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 32.037,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 34.545,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 37.05,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 39.558,
+    "kind": "app",
+    "value": "timeout"
+  },
+  {
+    "elapsed_s": 41.174,
+    "kind": "app",
+    "value": "connection_refused"
+  },
+  {
+    "elapsed_s": 41.752,
+    "kind": "app",
+    "value": "connection_refused"
+  },
+  {
+    "elapsed_s": 42.339,
+    "kind": "app",
+    "value": "none"
+  },
+  {
+    "elapsed_s": 43.409,
+    "kind": "screen",
+    "value": "capture_returned"
+  },
+  {
+    "elapsed_s": 43.489,
+    "kind": "post",
+    "value": {
+      "mem_app_kb": 0,
+      "mem_sys_kb": 27292,
+      "mem_base_kb": 20792,
+      "uptime": 23
+    }
+  },
+  {
+    "elapsed_s": 43.668,
+    "kind": "trace",
+    "value": "retrieved"
+  }
+]

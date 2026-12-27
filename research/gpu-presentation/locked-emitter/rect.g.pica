@@ -1,0 +1,55 @@
+.gsh point c0
+.constf maskxy(1.0,1.0,0.0,0.0)
+.constf maskx(1.0,0.0,0.0,0.0)
+.constf masky(0.0,1.0,0.0,0.0)
+.constf tail(0.0,0.0,-0.5,1.0)
+.out pos position
+.out yuv texcoord0
+.out cuv texcoord1
+.entry gmain
+.proc gmain
+ ; v0 = top-left clip xy, delta clip x/y.
+ ; v1 = top-left packed UV; v2 = display horizontal UV delta; v3 = vertical.
+ mul r0, maskxy, v0
+ add r0, tail, r0
+ mul r4, masky, v0.wwww
+ mul r5, maskx, v0.zzzz
+ add r1, r0, r4
+ add r2, r0, r5
+ add r3, r1, r5
+ mov r6, v1
+ add r7, v2, r6
+ add r8, v3, r6
+ add r9, v3, r7
+ setemit 0
+ mov pos, r0
+ mov yuv, r6.xyxy
+ mov cuv, r6.zwzw
+ emit
+ setemit 1
+ mov pos, r1
+ mov yuv, r7.xyxy
+ mov cuv, r7.zwzw
+ emit
+ setemit 2, prim
+ mov pos, r2
+ mov yuv, r8.xyxy
+ mov cuv, r8.zwzw
+ emit
+ setemit 0
+ mov pos, r1
+ mov yuv, r7.xyxy
+ mov cuv, r7.zwzw
+ emit
+ setemit 1
+ mov pos, r3
+ mov yuv, r9.xyxy
+ mov cuv, r9.zwzw
+ emit
+ setemit 2, prim
+ mov pos, r2
+ mov yuv, r8.xyxy
+ mov cuv, r8.zwzw
+ emit
+ end
+.end

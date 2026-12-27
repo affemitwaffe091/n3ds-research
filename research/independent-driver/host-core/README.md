@@ -7,3 +7,5 @@ Original files retained byte-for-byte, including Linux-derived configuration and
 Host tests use a locally generated 64×64 testsrc2 IDR and FFmpeg NV12 oracle, not movie footage. Mock backends simulate completion. No Nintendo software, console connectivity or hardware backend needed.
 
 Run `python3 test_host.py` with C11 compiler and POSIX threads. The script runs original assertions in a temporary directory. [Provenance](../../../data/archive-provenance.json).
+
+[Later portable components and tests](later-components.md).

@@ -1,0 +1,232 @@
+[
+  {
+    "mode_mib": 124,
+    "workload": "idle",
+    "first_frame_ms": 562.026,
+    "exit_ms": 269.966,
+    "video_exit_ms": 0.212,
+    "settings_exit_ms": 146.225,
+    "start": {
+      "last_opposite_state_s": 2.239,
+      "first_target_state_s": 2.881,
+      "capture_return_s": [
+        4.68
+      ],
+      "pre": {
+        "mem_app_kb": 0,
+        "mem_sys_kb": 27292,
+        "mem_base_kb": 20800,
+        "uptime": 319
+      },
+      "post": {
+        "mem_app_kb": 126976,
+        "mem_sys_kb": 21148,
+        "mem_base_kb": 22076,
+        "uptime": 324
+      }
+    },
+    "exit": {
+      "last_opposite_state_s": 0.327,
+      "first_target_state_s": 0.957,
+      "capture_return_s": [
+        7.339
+      ],
+      "pre": {
+        "mem_app_kb": 126976,
+        "mem_sys_kb": 21148,
+        "mem_base_kb": 22096,
+        "uptime": 353
+      },
+      "post": {
+        "mem_app_kb": 0,
+        "mem_sys_kb": 27292,
+        "mem_base_kb": 20824,
+        "uptime": 361
+      }
+    }
+  },
+  {
+    "mode_mib": 124,
+    "workload": "software",
+    "first_frame_ms": 479.921,
+    "exit_ms": 409.646,
+    "video_exit_ms": 168.092,
+    "settings_exit_ms": 156.513,
+    "exit": {
+      "last_opposite_state_s": 0.873,
+      "first_target_state_s": 1.262,
+      "capture_return_s": [],
+      "pre": null,
+      "post": {
+        "mem_app_kb": 0,
+        "mem_sys_kb": 27292,
+        "mem_base_kb": 20824,
+        "uptime": 182
+      }
+    }
+  },
+  {
+    "mode_mib": 124,
+    "workload": "hardware",
+    "first_frame_ms": 546.53,
+    "exit_ms": 403.816,
+    "video_exit_ms": 150.628,
+    "settings_exit_ms": 143.951,
+    "exit": {
+      "last_opposite_state_s": 0.686,
+      "first_target_state_s": 1.066,
+      "capture_return_s": [],
+      "pre": null,
+      "post": {
+        "mem_app_kb": 0,
+        "mem_sys_kb": 27292,
+        "mem_base_kb": 20824,
+        "uptime": 732
+      }
+    }
+  },
+  {
+    "mode_mib": 178,
+    "workload": "idle",
+    "first_frame_ms": 481.375,
+    "exit_ms": 6972.124,
+    "video_exit_ms": 0.212,
+    "settings_exit_ms": 6829.055,
+    "start": {
+      "last_opposite_state_s": 3.639,
+      "first_target_state_s": 26.632,
+      "capture_return_s": [
+        28.871,
+        31.637,
+        34.36
+      ],
+      "pre": {
+        "mem_app_kb": 0,
+        "mem_sys_kb": 27292,
+        "mem_base_kb": 20824,
+        "uptime": 318
+      },
+      "post": {
+        "mem_app_kb": 182272,
+        "mem_sys_kb": 21148,
+        "mem_base_kb": 22092,
+        "uptime": 25
+      }
+    },
+    "exit": {
+      "last_opposite_state_s": 7.386,
+      "first_target_state_s": 35.9,
+      "capture_return_s": [
+        36.918
+      ],
+      "pre": {
+        "mem_app_kb": 182272,
+        "mem_sys_kb": 21148,
+        "mem_base_kb": 22096,
+        "uptime": 54
+      },
+      "post": {
+        "mem_app_kb": 0,
+        "mem_sys_kb": 27292,
+        "mem_base_kb": 20792,
+        "uptime": 23
+      }
+    }
+  },
+  {
+    "mode_mib": 178,
+    "workload": "software",
+    "first_frame_ms": 498.287,
+    "exit_ms": 13813.001,
+    "video_exit_ms": 6869.261,
+    "settings_exit_ms": 6792.911,
+    "start": {
+      "last_opposite_state_s": 3.509,
+      "first_target_state_s": 25.46,
+      "capture_return_s": [
+        26.428,
+        29.262,
+        32.021
+      ],
+      "pre": {
+        "mem_app_kb": 0,
+        "mem_sys_kb": 27292,
+        "mem_base_kb": 20800,
+        "uptime": 59
+      },
+      "post": {
+        "mem_app_kb": 182272,
+        "mem_sys_kb": 21148,
+        "mem_base_kb": 22100,
+        "uptime": 23
+      }
+    },
+    "exit": {
+      "last_opposite_state_s": 13.933,
+      "first_target_state_s": 42.339,
+      "capture_return_s": [
+        43.409
+      ],
+      "pre": {
+        "mem_app_kb": 182272,
+        "mem_sys_kb": 21148,
+        "mem_base_kb": 22112,
+        "uptime": 165
+      },
+      "post": {
+        "mem_app_kb": 0,
+        "mem_sys_kb": 27292,
+        "mem_base_kb": 20792,
+        "uptime": 23
+      }
+    }
+  },
+  {
+    "mode_mib": 178,
+    "workload": "hardware",
+    "first_frame_ms": 483.009,
+    "exit_ms": 13857.036,
+    "video_exit_ms": 6903.735,
+    "settings_exit_ms": 6802.322,
+    "start": {
+      "last_opposite_state_s": 3.523,
+      "first_target_state_s": 25.633,
+      "capture_return_s": [
+        26.646,
+        29.705,
+        32.515
+      ],
+      "pre": {
+        "mem_app_kb": 0,
+        "mem_sys_kb": 27292,
+        "mem_base_kb": 20800,
+        "uptime": 52
+      },
+      "post": {
+        "mem_app_kb": 182272,
+        "mem_sys_kb": 21148,
+        "mem_base_kb": 22092,
+        "uptime": 23
+      }
+    },
+    "exit": {
+      "last_opposite_state_s": 14.359,
+      "first_target_state_s": 42.451,
+      "capture_return_s": [
+        43.455
+      ],
+      "pre": {
+        "mem_app_kb": 182272,
+        "mem_sys_kb": 21148,
+        "mem_base_kb": 22112,
+        "uptime": 183
+      },
+      "post": {
+        "mem_app_kb": 0,
+        "mem_sys_kb": 27292,
+        "mem_base_kb": 20792,
+        "uptime": 23
+      }
+    }
+  }
+]

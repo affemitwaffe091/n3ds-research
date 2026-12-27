@@ -2,7 +2,7 @@
 
 [Guides](../) · [Data](../../data/memory/) · [Hybrid](../hybrid-decoding/)
 
-New 3DS physical FCRAM is 256 MiB; application budget is a separate partition. The verified stock player release uses 124 MiB, while r122 hybrid physical startup committed the 178 MiB application region (96 MiB ordinary heap and 72,449 KiB initial free LINEAR). LINEAR is DMA-suitable contiguous memory, not separate silicon. 6 MiB VRAM is distinct. Ordinary heap allocation limits and largest contiguous free block matter as much as total free bytes. High application modes can affect HOME/system lifecycle; existing archive does not yet include a matched controlled 124/178 startup/shutdown or restart timing study. Do not infer a quantitative delay from memory mode alone.
+New 3DS physical FCRAM is 256 MiB; application budget is a separate partition. The verified stock player release uses 124 MiB, while r122 hybrid physical startup committed the 178 MiB application region (96 MiB ordinary heap and 72,449 KiB initial free LINEAR). LINEAR is DMA-suitable contiguous memory, not separate silicon. 6 MiB VRAM is distinct. Ordinary heap allocation limits and largest contiguous free block matter as much as total free bytes. The [controlled memory-mode experiment](lifecycle.md) compares startup, shutdown and restart observations for otherwise identical 124/178 MiB packaging.
 
 ## Cache and CPU mode
 
@@ -24,3 +24,5 @@ Effective wall timing includes loop and scheduling overhead; not raw DRAM bandwi
 Both VRAM banks qualified as GPU transfer destinations; earlier CPU stores into unmapped VRAM aborted. Allocation success is not access permission. Reference texture lifetime, cache synchronization and heap fragmentation are separate from physical capacity.
 
 See [controlled data](../../data/memory/) and [hybrid guide](../hybrid-decoding/) for allocation pools and packet ownership.
+
+[Controlled lifecycle measurements](lifecycle.md).

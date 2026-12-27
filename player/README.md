@@ -39,3 +39,5 @@ git -C player-src write-tree
 ```
 
 Expected tree is `b071d54ef851986ca75064635706998ffc905c59`. Follow [build instructions](BUILD-AND-USAGE.md). The source archive includes upstream dependencies and the upstream updater package. Use the explicitly named release CIA for the proof of concept. See [license](LICENSE), [toolchain and dependency hashes](build-info/build-provenance.txt) and [clean build comparison](build-info/clean-build-result.txt).
+
+[Upstream acknowledgments and licensing](../ACKNOWLEDGMENTS.md) · [Project contributions](../CONTRIBUTIONS.md) · [Controlled memory-mode lifecycle experiment](../docs/memory/lifecycle.md).

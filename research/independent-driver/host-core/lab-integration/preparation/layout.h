@@ -1,0 +1,29 @@
+#ifndef V049_LAYOUT_H
+#define V049_LAYOUT_H
+#include <stdint.h>
+enum {
+ WIDTH=640, HEIGHT=480, MB=1200,
+ PIXELS=460800, MV_BYTES=76800, PICTURE=537632, AUX_BYTES=4040,
+ BASE_STREAM=0x1000, BASE_STREAM_CAP=0x4000,
+ BASE_PICTURE=0x6000, DEP_PICTURE=0x8b000,
+ BASE_AUX=0x110000, DEP_STREAM=0x113000, DEP_STREAM_CAP=0x2000,
+ DEP_AUX=0x116000, BASE_ORACLE=0x118000, DEP_ORACLE=0x18a000,
+ BASE_SNAPSHOT=0x1fc000, ARENA_BYTES=0x283000
+};
+_Static_assert(PIXELS==WIDTH*HEIGHT*3/2 && MV_BYTES==MB*64 && PICTURE==PIXELS+MV_BYTES+32,"reference size");
+_Static_assert(BASE_STREAM+BASE_STREAM_CAP<BASE_PICTURE &&
+ BASE_PICTURE+PICTURE<DEP_PICTURE && DEP_PICTURE+PICTURE<BASE_AUX &&
+ BASE_AUX+AUX_BYTES<DEP_STREAM && DEP_STREAM+DEP_STREAM_CAP<DEP_AUX &&
+ DEP_AUX+AUX_BYTES<BASE_ORACLE && BASE_ORACLE+PIXELS<DEP_ORACLE &&
+ DEP_ORACLE+PIXELS<BASE_SNAPSHOT && BASE_SNAPSHOT+PICTURE<ARENA_BYTES,
+ "disjoint regions with guard gaps");
+/* New 3DS physical FCRAM range, matching libctru OS_FCRAM_PADDR/SIZE
+ * and the prior v045 platform adapter. All pages must still be verified
+ * against the actual platform allocation before any hardware submission. */
+#define LAB_FCRAM_START UINT32_C(0x20000000)
+#define LAB_FCRAM_END UINT32_C(0x30000000)
+static inline int lab_arena_bus_valid(uint32_t bus){
+ return !(bus & UINT32_C(4095)) && bus >= LAB_FCRAM_START &&
+        bus <= LAB_FCRAM_END - ARENA_BYTES;
+}
+#endif

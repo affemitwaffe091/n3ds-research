@@ -1,0 +1,8 @@
+{
+  "SystemMode": "64MB",
+  "SpecialMemoryArrange": "true",
+  "SystemModeExt": "124MB",
+  "CpuSpeed": "804MHz",
+  "EnableL2Cache": "true",
+  "CanAccessCore2": "true"
+}

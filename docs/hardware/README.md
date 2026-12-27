@@ -15,3 +15,5 @@ The v050 early measurement matched ordinary OS ASIC, synthesis and fuse words be
 Matched 48-picture reference-buffer factorial: baseline, APF=8, reference buffering and both achieved 32.542/32.556/30.754/30.751 hardware FPS. All 192 correctness pictures matched; timed baseline 30.065 FPS versus combined 28.512. Temporal 120-picture timed baseline 32.162 FPS versus adaptive deferred 31.678; baseline deferred invalidation 32.285. Reference hit counts are not percentages. No reference-buffer advantage established for these fixtures. [Presentation data](../../data/presentation/) · [Memory contention](../memory/).
 
 Source report fingerprints: [archive inputs](../archive-inputs.sha256).
+
+[Independent driver progression and source coverage](driver-progression.md).
