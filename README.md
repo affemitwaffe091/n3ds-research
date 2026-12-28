@@ -4,7 +4,7 @@ Hardware decoding on the Hantro G1 (MVD), display conversion on PICA200 and the 
 
 [Download the player](https://github.com/affemitwaffe091/n3ds-research/releases/tag/player-poc-124-v1159) · [Codec support](docs/codecs.md) · [Developer guides](docs/) · [Benchmark data](data/)
 
-[CC0 for original work](LICENSE.md) · [Original contributions](CONTRIBUTIONS.md) · [Acknowledgments and licensing](ACKNOWLEDGMENTS.md) · [Archive coverage](docs/archive-coverage.md)
+[Reuse terms and earlier CC0 material](LICENSE.md) · [Original contributions](CONTRIBUTIONS.md) · [Acknowledgments and licensing](ACKNOWLEDGMENTS.md) · [Archive coverage](docs/archive-coverage.md)
 
 ## Choose a starting point
 
