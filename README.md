@@ -4,7 +4,7 @@ Hardware decoding on the Hantro G1 (MVD), display conversion on PICA200 and the 
 
 [Download the player](https://github.com/affemitwaffe091/n3ds-research/releases/tag/player-poc-124-v1159) · [Codec support](docs/codecs.md) · [Developer guides](docs/) · [Benchmark data](data/)
 
-[Reuse terms and earlier CC0 material](LICENSE.md) · [Original contributions](CONTRIBUTIONS.md) · [Acknowledgments and licensing](ACKNOWLEDGMENTS.md) · [Archive coverage](docs/archive-coverage.md)
+[GPLv3](LICENSE.md) · [Original contributions](CONTRIBUTIONS.md) · [Acknowledgments and licensing](ACKNOWLEDGMENTS.md) · [Archive coverage](docs/archive-coverage.md)
 
 ## Choose a starting point
 
@@ -40,3 +40,9 @@ The [release](https://github.com/affemitwaffe091/n3ds-research/releases/tag/play
 [Hardware](docs/hardware/) · [MVD IPC](docs/ipc/) · [Hybrid decoding](docs/hybrid-decoding/) · [Memory](docs/memory/) · [Networking](docs/networking/) · [Research implementations](research/).
 
 [Archive coverage and limitations](docs/archive-coverage.md).
+
+## License
+
+Unless separately licensed, the repository owner's original contributions are available under the [GNU General Public License, version 3 only](LICENSE.md) (`GPL-3.0-only`). Commercial use is permitted. If you distribute covered binaries, provide corresponding source as required by the GPL.
+
+Previously granted permissions, including [CC0 for earlier material](https://github.com/affemitwaffe091/n3ds-research/blob/816e6f9ceb932645131a88b37e2b30552ed5dad3/LICENSE.md), remain available. Separately licensed components retain their terms, including the [GPL-2.0-only Linux-derived code](research/independent-driver/host-core/README.md). See [licensing and provenance](ACKNOWLEDGMENTS.md#licensing-and-provenance-boundaries) before combining components.
