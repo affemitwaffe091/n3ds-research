@@ -1,0 +1,138 @@
+{
+  "ptmuInit": {
+    "calls": 1,
+    "return_codes": {
+      "00000000": 1
+    },
+    "median_latency_us": 276,
+    "max_latency_us": 276
+  },
+  "ptmGetsInit": {
+    "calls": 1,
+    "return_codes": {
+      "00000000": 1
+    },
+    "median_latency_us": 325,
+    "max_latency_us": 325
+  },
+  "APT_CheckNew3DS": {
+    "calls": 1,
+    "return_codes": {
+      "00000000": 1
+    },
+    "median_latency_us": 4,
+    "max_latency_us": 4
+  },
+  "osGetApplicationMemType": {
+    "calls": 1,
+    "return_codes": {
+      "00000000": 1
+    },
+    "median_latency_us": 4,
+    "max_latency_us": 4
+  },
+  "PTMU_GetBatteryLevel": {
+    "calls": 73,
+    "return_codes": {
+      "00000000": 73
+    },
+    "median_latency_us": 518,
+    "max_latency_us": 2263
+  },
+  "PTMU_GetBatteryChargeState": {
+    "calls": 73,
+    "return_codes": {
+      "00000000": 73
+    },
+    "median_latency_us": 433,
+    "max_latency_us": 2005
+  },
+  "PTMU_GetShellState": {
+    "calls": 73,
+    "return_codes": {
+      "00000000": 73
+    },
+    "median_latency_us": 439,
+    "max_latency_us": 1767
+  },
+  "PTMU_GetPedometerState": {
+    "calls": 73,
+    "return_codes": {
+      "00000000": 73
+    },
+    "median_latency_us": 447,
+    "max_latency_us": 1579
+  },
+  "PTMU_GetAdapterState": {
+    "calls": 73,
+    "return_codes": {
+      "00000000": 73
+    },
+    "median_latency_us": 446,
+    "max_latency_us": 2048
+  },
+  "osGetTime_ms1900": {
+    "calls": 73,
+    "return_codes": {
+      "00000000": 73
+    },
+    "median_latency_us": 6,
+    "max_latency_us": 7
+  },
+  "osGetTimeRef_value_ms": {
+    "calls": 73,
+    "return_codes": {
+      "00000000": 73
+    },
+    "median_latency_us": 4,
+    "max_latency_us": 4
+  },
+  "osGetTimeRef_value_tick": {
+    "calls": 73,
+    "return_codes": {
+      "00000000": 73
+    },
+    "median_latency_us": 8,
+    "max_latency_us": 10
+  },
+  "osGetTimeRef_sysclock_hz": {
+    "calls": 73,
+    "return_codes": {
+      "00000000": 73
+    },
+    "median_latency_us": 13,
+    "max_latency_us": 16
+  },
+  "osGetTimeRef_drift_ms": {
+    "calls": 73,
+    "return_codes": {
+      "00000000": 73
+    },
+    "median_latency_us": 17,
+    "max_latency_us": 22
+  },
+  "PTMGETS_GetSystemTime_ms2000": {
+    "calls": 73,
+    "return_codes": {
+      "C8A0D401": 73
+    },
+    "median_latency_us": 707,
+    "max_latency_us": 1377
+  },
+  "PTMU_GetTotalStepCount_status": {
+    "calls": 1,
+    "return_codes": {
+      "00000000": 1
+    },
+    "median_latency_us": 713,
+    "max_latency_us": 713
+  },
+  "PTMU_GetStepHistory_1h_status": {
+    "calls": 1,
+    "return_codes": {
+      "00000000": 1
+    },
+    "median_latency_us": 17131,
+    "max_latency_us": 17131
+  }
+}

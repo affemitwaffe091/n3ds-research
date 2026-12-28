@@ -1,0 +1,56 @@
+[
+  {
+    "session": "final",
+    "records": 813,
+    "samples": 73,
+    "duration_s": 104.005,
+    "reference_changes": 0,
+    "reference_residual_ms": [
+      -0.96240234375,
+      -0.00439453125
+    ],
+    "error_count": 73,
+    "installed_ptm_version": null,
+    "status_calls": 365,
+    "dropped": {
+      "records_dropped": 0,
+      "events_dropped": 0
+    }
+  },
+  {
+    "session": "session1",
+    "records": 406,
+    "samples": 36,
+    "duration_s": 70.208,
+    "reference_changes": 0,
+    "reference_residual_ms": [
+      -0.9892578125,
+      -0.07470703125
+    ],
+    "error_count": 1,
+    "installed_ptm_version": 11264,
+    "status_calls": 180,
+    "dropped": {
+      "records_dropped": 0,
+      "events_dropped": 0
+    }
+  },
+  {
+    "session": "session2",
+    "records": 637,
+    "samples": 57,
+    "duration_s": 112.33,
+    "reference_changes": 0,
+    "reference_residual_ms": [
+      -0.99755859375,
+      -0.0185546875
+    ],
+    "error_count": 1,
+    "installed_ptm_version": 11264,
+    "status_calls": 285,
+    "dropped": {
+      "records_dropped": 0,
+      "events_dropped": 0
+    }
+  }
+]

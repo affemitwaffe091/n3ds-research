@@ -1,0 +1,113 @@
+{
+  "physical_records": 1907,
+  "sample_count": 170,
+  "periodic_ptmu_calls": 850,
+  "activity_calls": 10,
+  "duration_s": 339.458,
+  "median_sample_interval_s": 2.00564863494884,
+  "max_sample_interval_s": 2.506722664289788,
+  "reference_residual_ms": [
+    -0.99560546875,
+    -0.0078125
+  ],
+  "transitions": {
+    "PTMU_GetBatteryLevel": [
+      {
+        "t_s": -0.002841,
+        "value": 5
+      }
+    ],
+    "PTMU_GetAdapterState": [
+      {
+        "t_s": -0.00042,
+        "value": 0
+      },
+      {
+        "t_s": 124.350926,
+        "value": 1
+      },
+      {
+        "t_s": 158.447815,
+        "value": 0
+      },
+      {
+        "t_s": 291.320979,
+        "value": 1
+      },
+      {
+        "t_s": 297.337487,
+        "value": 0
+      }
+    ],
+    "PTMU_GetBatteryChargeState": [
+      {
+        "t_s": -0.002183,
+        "value": 0
+      },
+      {
+        "t_s": 124.349592,
+        "value": 1
+      },
+      {
+        "t_s": 158.446237,
+        "value": 0
+      },
+      {
+        "t_s": 291.319472,
+        "value": 1
+      },
+      {
+        "t_s": 297.335978,
+        "value": 0
+      }
+    ],
+    "PTMU_GetShellState": [
+      {
+        "t_s": -0.001462,
+        "value": 1
+      },
+      {
+        "t_s": 162.457413,
+        "value": 0
+      },
+      {
+        "t_s": 206.581829,
+        "value": 1
+      },
+      {
+        "t_s": 303.353533,
+        "value": 0
+      },
+      {
+        "t_s": 313.381584,
+        "value": 1
+      }
+    ],
+    "PTMU_GetPedometerState": [
+      {
+        "t_s": -0.000862,
+        "value": 0
+      },
+      {
+        "t_s": 162.457926,
+        "value": 1
+      },
+      {
+        "t_s": 206.582252,
+        "value": 0
+      },
+      {
+        "t_s": 303.353999,
+        "value": 1
+      },
+      {
+        "t_s": 313.382017,
+        "value": 0
+      }
+    ]
+  },
+  "meta": {
+    "records_dropped": 0,
+    "events_dropped": 0
+  }
+}

@@ -1,0 +1,332 @@
+[
+  {
+    "file": "baseline-first.txt",
+    "mode": 1,
+    "description": "tiled only",
+    "verify": false,
+    "complete": true,
+    "reported_pass": true,
+    "frames": 1194,
+    "wall_ms": 38696.0082,
+    "throughput_fps": 30.855895880237075,
+    "stage_ms_per_frame": {
+      "decode_ipc": 31.738609991624788,
+      "input_preparation": 0.4945747487437186,
+      "output_retrieval_ipc": 0.1565958123953099,
+      "output_buffer_acquisition_ipc": 0.0,
+      "diagnostic_cache": 0.0,
+      "diagnostic_crc": 0.0,
+      "gpu_draw_observed": 0.0
+    },
+    "decode_ipc_by_type_ms": {
+      "I ref": {
+        "mean": 40.568124166666664,
+        "p50": 36.346345,
+        "p95": 40.68297,
+        "p99": 40.68297,
+        "max": 78.90821
+      },
+      "P ref": {
+        "mean": 29.95973835016835,
+        "p50": 30.5837,
+        "p95": 34.48654,
+        "p99": 36.12057,
+        "max": 37.36381
+      },
+      "B nonref": {
+        "mean": 33.30991565502183,
+        "p50": 33.66894,
+        "p95": 36.52489,
+        "p99": 38.38996,
+        "max": 39.37832
+      },
+      "B ref": {
+        "mean": 33.443564384615385,
+        "p50": 33.388639999999995,
+        "p95": 36.66187,
+        "p99": 40.68688,
+        "max": 42.34404
+      }
+    },
+    "retirement_intervals_ms": {
+      "mean": 32.25302237859242,
+      "p50": 25.32652640321881,
+      "p95": 111.96753641509983,
+      "p99": 136.83640308692654,
+      "max": 171.06789936212294
+    },
+    "retirement_intervals_over_30hz": 434,
+    "raw_crc_diagnostics": {},
+    "raw_checked": 0,
+    "postprocessor_outputs": 0,
+    "postprocessor_crc_count": 0,
+    "gpu_pp_match_max_channel_error": null,
+    "presentation_detail": null,
+    "actual_pipeline_selection": "unobserved",
+    "scanout_cadence": "unobserved"
+  },
+  {
+    "file": "v2-single272.txt",
+    "mode": 5,
+    "description": "single272",
+    "verify": false,
+    "complete": true,
+    "reported_pass": true,
+    "frames": 1194,
+    "wall_ms": 63421.0095,
+    "throughput_fps": 18.82656882022668,
+    "stage_ms_per_frame": {
+      "decode_ipc": 33.92774617252931,
+      "input_preparation": 0.49866237018425463,
+      "output_retrieval_ipc": 15.66343500837521,
+      "output_buffer_acquisition_ipc": 0.0,
+      "diagnostic_cache": 0.0,
+      "diagnostic_crc": 0.0,
+      "gpu_draw_observed": 2.996787503613756
+    },
+    "decode_ipc_by_type_ms": {
+      "I ref": {
+        "mean": 40.54036583333333,
+        "p50": 36.63964,
+        "p95": 40.56231,
+        "p99": 40.56231,
+        "max": 78.56516
+      },
+      "P ref": {
+        "mean": 32.490888316498314,
+        "p50": 33.94238,
+        "p95": 36.29908,
+        "p99": 37.92167,
+        "max": 38.91583
+      },
+      "B nonref": {
+        "mean": 35.637403406113535,
+        "p50": 36.230095,
+        "p95": 39.05283,
+        "p99": 41.26174,
+        "max": 42.05252
+      },
+      "B ref": {
+        "mean": 33.77557753846154,
+        "p50": 33.70048,
+        "p95": 37.04909,
+        "p99": 41.37102,
+        "max": 42.58219
+      }
+    },
+    "retirement_intervals_ms": {
+      "mean": 52.96864292763661,
+      "p50": 37.55164038698833,
+      "p95": 120.30841336609896,
+      "p99": 145.8325438618425,
+      "max": 175.68674023874573
+    },
+    "retirement_intervals_over_30hz": 1193,
+    "raw_crc_diagnostics": {},
+    "raw_checked": 0,
+    "postprocessor_outputs": 1194,
+    "postprocessor_crc_count": 0,
+    "gpu_pp_match_max_channel_error": null,
+    "presentation_detail": null,
+    "actual_pipeline_selection": "unobserved",
+    "scanout_cadence": "unobserved"
+  },
+  {
+    "file": "v2-multi224.txt",
+    "mode": 2,
+    "description": "multi224",
+    "verify": false,
+    "complete": true,
+    "reported_pass": true,
+    "frames": 1194,
+    "wall_ms": 47978.9009,
+    "throughput_fps": 24.88593897739746,
+    "stage_ms_per_frame": {
+      "decode_ipc": 36.372972261306536,
+      "input_preparation": 0.5033408626465661,
+      "output_retrieval_ipc": 0.2954839195979899,
+      "output_buffer_acquisition_ipc": 0.09686373534338358,
+      "diagnostic_cache": 0.0,
+      "diagnostic_crc": 0.0,
+      "gpu_draw_observed": 2.8824596490994385
+    },
+    "decode_ipc_by_type_ms": {
+      "I ref": {
+        "mean": 41.275088333333336,
+        "p50": 36.633635,
+        "p95": 40.33243,
+        "p99": 40.33243,
+        "max": 85.15881
+      },
+      "P ref": {
+        "mean": 35.41876974747475,
+        "p50": 35.259625,
+        "p95": 37.5884,
+        "p99": 38.92963,
+        "max": 43.98277
+      },
+      "B nonref": {
+        "mean": 37.07425325327511,
+        "p50": 36.943325,
+        "p95": 40.06191,
+        "p99": 41.34798,
+        "max": 43.38058
+      },
+      "B ref": {
+        "mean": 37.72261561538461,
+        "p50": 37.28448,
+        "p95": 40.59215,
+        "p99": 44.32651,
+        "max": 46.23286
+      }
+    },
+    "retirement_intervals_ms": {
+      "mean": 39.99066021324782,
+      "p50": 37.73681683065892,
+      "p95": 127.22228143465614,
+      "p99": 156.42884513096652,
+      "max": 205.83347123597548
+    },
+    "retirement_intervals_over_30hz": 616,
+    "raw_crc_diagnostics": {},
+    "raw_checked": 0,
+    "postprocessor_outputs": 1194,
+    "postprocessor_crc_count": 0,
+    "gpu_pp_match_max_channel_error": null,
+    "presentation_detail": null,
+    "actual_pipeline_selection": "unobserved",
+    "scanout_cadence": "unobserved"
+  },
+  {
+    "file": "v2-multi272.txt",
+    "mode": 6,
+    "description": "multi272",
+    "verify": false,
+    "complete": true,
+    "reported_pass": true,
+    "frames": 1194,
+    "wall_ms": 47777.2282,
+    "throughput_fps": 24.990985140490004,
+    "stage_ms_per_frame": {
+      "decode_ipc": 36.207072118927975,
+      "input_preparation": 0.5003865494137354,
+      "output_retrieval_ipc": 0.23864815745393633,
+      "output_buffer_acquisition_ipc": 0.089821189279732,
+      "diagnostic_cache": 0.0,
+      "diagnostic_crc": 0.0,
+      "gpu_draw_observed": 2.9476481590596615
+    },
+    "decode_ipc_by_type_ms": {
+      "I ref": {
+        "mean": 41.18637833333334,
+        "p50": 36.631035,
+        "p95": 40.27053,
+        "p99": 40.27053,
+        "max": 86.27687
+      },
+      "P ref": {
+        "mean": 35.246391632996634,
+        "p50": 35.237095,
+        "p95": 36.9895,
+        "p99": 37.98338,
+        "max": 38.26622
+      },
+      "B nonref": {
+        "mean": 36.921896812227075,
+        "p50": 36.785135,
+        "p95": 39.64655,
+        "p99": 41.39734,
+        "max": 42.174
+      },
+      "B ref": {
+        "mean": 37.537534384615384,
+        "p50": 37.02603,
+        "p95": 40.57473,
+        "p99": 44.15944,
+        "max": 45.82039
+      }
+    },
+    "retirement_intervals_ms": {
+      "mean": 39.82052545795161,
+      "p50": 37.58256777723399,
+      "p95": 127.98485121821692,
+      "p99": 153.20658553794055,
+      "max": 191.43081833725398
+    },
+    "retirement_intervals_over_30hz": 616,
+    "raw_crc_diagnostics": {},
+    "raw_checked": 0,
+    "postprocessor_outputs": 1194,
+    "postprocessor_crc_count": 0,
+    "gpu_pp_match_max_channel_error": null,
+    "presentation_detail": null,
+    "actual_pipeline_selection": "unobserved",
+    "scanout_cadence": "unobserved"
+  },
+  {
+    "file": "v2-single224.txt",
+    "mode": 4,
+    "description": "single224",
+    "verify": false,
+    "complete": true,
+    "reported_pass": true,
+    "frames": 1194,
+    "wall_ms": 63229.2866,
+    "throughput_fps": 18.88365446147545,
+    "stage_ms_per_frame": {
+      "decode_ipc": 33.88845487437186,
+      "input_preparation": 0.498926432160804,
+      "output_retrieval_ipc": 15.655577470686767,
+      "output_buffer_acquisition_ipc": 0.0,
+      "diagnostic_cache": 0.0,
+      "diagnostic_crc": 0.0,
+      "gpu_draw_observed": 2.8828871751041807
+    },
+    "decode_ipc_by_type_ms": {
+      "I ref": {
+        "mean": 40.53012666666667,
+        "p50": 36.393725,
+        "p95": 40.38584,
+        "p99": 40.38584,
+        "max": 78.90473
+      },
+      "P ref": {
+        "mean": 32.470009595959596,
+        "p50": 33.941869999999994,
+        "p95": 36.12779,
+        "p99": 37.89153,
+        "max": 39.06734
+      },
+      "B nonref": {
+        "mean": 35.5706534279476,
+        "p50": 36.13678,
+        "p95": 38.81884,
+        "p99": 41.01297,
+        "max": 41.88711
+      },
+      "B ref": {
+        "mean": 33.75092269230769,
+        "p50": 33.656525,
+        "p95": 37.02609,
+        "p99": 41.22128,
+        "max": 42.4998
+      }
+    },
+    "retirement_intervals_ms": {
+      "mean": 52.807684810411985,
+      "p50": 37.371864674272366,
+      "p95": 120.50322011869554,
+      "p99": 145.31068704399257,
+      "max": 176.1933422295208
+    },
+    "retirement_intervals_over_30hz": 1193,
+    "raw_crc_diagnostics": {},
+    "raw_checked": 0,
+    "postprocessor_outputs": 1194,
+    "postprocessor_crc_count": 0,
+    "gpu_pp_match_max_channel_error": null,
+    "presentation_detail": null,
+    "actual_pipeline_selection": "unobserved",
+    "scanout_cadence": "unobserved"
+  }
+]

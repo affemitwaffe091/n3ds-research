@@ -1,0 +1,83 @@
+[
+  {
+    "file": "v3-multi272-verify.txt",
+    "mode": 6,
+    "description": "multi272",
+    "verify": true,
+    "complete": true,
+    "reported_pass": false,
+    "frames": 1194,
+    "wall_ms": 372433.6321,
+    "throughput_fps": 3.205940326246922,
+    "stage_ms_per_frame": {
+      "decode_ipc": 36.221821775544385,
+      "input_preparation": 0.5066213819095478,
+      "output_retrieval_ipc": 0.2754400335008375,
+      "output_buffer_acquisition_ipc": 0.13469807370184253,
+      "diagnostic_cache": 0.17405996649916247,
+      "diagnostic_crc": 126.56895795644891,
+      "gpu_draw_observed": 2.977646101485976
+    },
+    "decode_ipc_by_type_ms": {
+      "I ref": {
+        "mean": 41.094458333333336,
+        "p50": 36.52074,
+        "p95": 40.17393,
+        "p99": 40.17393,
+        "max": 85.27132
+      },
+      "P ref": {
+        "mean": 35.27851043771044,
+        "p50": 35.19115,
+        "p95": 37.11019,
+        "p99": 38.16342,
+        "max": 41.16408
+      },
+      "B nonref": {
+        "mean": 36.90719740174673,
+        "p50": 36.68548,
+        "p95": 39.61718,
+        "p99": 41.29,
+        "max": 41.98642
+      },
+      "B ref": {
+        "mean": 37.58662892307692,
+        "p50": 37.181560000000005,
+        "p95": 40.74834,
+        "p99": 44.06963,
+        "max": 46.14445
+      }
+    },
+    "retirement_intervals_ms": {
+      "mean": 311.7658409386674,
+      "p50": 262.66000709793303,
+      "p95": 365.8898321900394,
+      "p99": 409.84636651055075,
+      "max": 12913.676767803958
+    },
+    "retirement_intervals_over_30hz": 1193,
+    "raw_crc_diagnostics": {
+      "reference": {
+        "match": 736,
+        "mismatch": 0
+      },
+      "nonreference": {
+        "match": 458,
+        "mismatch": 0
+      }
+    },
+    "raw_checked": 1194,
+    "postprocessor_outputs": 1194,
+    "postprocessor_crc_count": 1194,
+    "gpu_pp_match_max_channel_error": 255,
+    "presentation_detail": {
+      "upload_ms": "1026.37497",
+      "begin_ms": "4.10264",
+      "submit_ms": "164.03863",
+      "fence_ms": "2356.35473",
+      "bad_frames": "1191"
+    },
+    "actual_pipeline_selection": "unobserved",
+    "scanout_cadence": "unobserved"
+  }
+]

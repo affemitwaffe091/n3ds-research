@@ -1,5 +1,7 @@
 # Measurement index
 
+[28 December 2026 · PTM procedure index, MCU, counters and G1 playback tests](hardware/2026-12-28/)
+
 [Repository home](../) · [Developer guides](../docs/) · [Offline checks](../tools/)
 
 | Dataset | What to compare | Important boundary |

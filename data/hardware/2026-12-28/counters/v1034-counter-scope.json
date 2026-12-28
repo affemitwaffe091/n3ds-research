@@ -1,0 +1,10 @@
+{
+  "scu_cycle_to_tick_range": [
+    0.9999964554969925,
+    1.0000020850187235
+  ],
+  "pp_read_event_rate_idle_ratio": 0.6656501067803873,
+  "pp_write_event_rate_idle_ratio": 0.7814113199989754,
+  "port1_read_and_write_zero_all_timed_groups": true,
+  "scope": "PP has lower SCU transfer rate than idle despite large verified output. CPU memory controls increase observed traffic. Strong evidence against treating SCU as total MVD/FCRAM traffic monitor; not proof of no direct observation of any subset. Timer and SCU agree relatively, no independent absolute calibration. L2 disabled unchanged."
+}

@@ -1,0 +1,191 @@
+{
+  "version": "1035",
+  "qualified_runs": 24,
+  "qualified_pictures": 2784,
+  "counter_samples": 30954,
+  "gpu_controls": [
+    {
+      "block": 0,
+      "wall_ms": 33.346634249549936,
+      "draw_ms": 16.835577
+    },
+    {
+      "block": 1,
+      "wall_ms": 33.29794561565379,
+      "draw_ms": 16.806046
+    },
+    {
+      "block": 2,
+      "wall_ms": 22.116134991061344,
+      "draw_ms": 16.813282
+    },
+    {
+      "block": 3,
+      "wall_ms": 31.24812951203471,
+      "draw_ms": 16.762236
+    },
+    {
+      "block": 4,
+      "wall_ms": 24.025315762239174,
+      "draw_ms": 16.780443
+    },
+    {
+      "block": 5,
+      "wall_ms": 29.328445661873303,
+      "draw_ms": 16.810253
+    }
+  ],
+  "groups": [
+    {
+      "tiled": 0,
+      "load": 0,
+      "qualified_runs": 3,
+      "pictures": 348,
+      "mean_ms": 39.55965233534778,
+      "median_run_mean_ms": 39.534784176306495,
+      "decode_service_fps": 25.278280797894396,
+      "run_mean_ms": [
+        39.534784176306495,
+        39.495369335185494,
+        39.64880349455135
+      ],
+      "by_type_mean_ms": {
+        "I": 82.90637471846824,
+        "P": 32.639266916165575,
+        "B": 44.39704192902234
+      },
+      "median_scu_cycles_per_tick": 0.9999996747325746,
+      "median_scu_read_events_per_tick": 0.007092195216857144,
+      "median_scu_write_events_per_tick": 0.001847149158414604,
+      "median_read_busy_per_tick": 0.24668316003295068,
+      "network_bytes_in_call_windows": 0,
+      "memory_chunks_in_call_windows": 0
+    },
+    {
+      "tiled": 0,
+      "load": 2,
+      "qualified_runs": 3,
+      "pictures": 348,
+      "mean_ms": 48.20711950018799,
+      "median_run_mean_ms": 48.20518609886876,
+      "decode_service_fps": 20.743823948993683,
+      "run_mean_ms": [
+        48.220681111337456,
+        48.195491290357765,
+        48.20518609886876
+      ],
+      "by_type_mean_ms": {
+        "I": 83.06157362420656,
+        "P": 37.984729795868326,
+        "B": 55.808485450129936
+      },
+      "median_scu_cycles_per_tick": 0.9999996065553095,
+      "median_scu_read_events_per_tick": 0.011863620010928288,
+      "median_scu_write_events_per_tick": 0.00717694504646673,
+      "median_read_busy_per_tick": 0.7740376936615121,
+      "network_bytes_in_call_windows": 0,
+      "memory_chunks_in_call_windows": 0
+    },
+    {
+      "tiled": 0,
+      "load": 3,
+      "qualified_runs": 3,
+      "pictures": 348,
+      "mean_ms": 39.84861694973044,
+      "median_run_mean_ms": 39.864026970223534,
+      "decode_service_fps": 25.09497384216655,
+      "run_mean_ms": [
+        39.80216813841232,
+        39.864026970223534,
+        39.879655740555464
+      ],
+      "by_type_mean_ms": {
+        "I": 84.21597737923234,
+        "P": 32.90983826165996,
+        "B": 44.68471621007564
+      },
+      "median_scu_cycles_per_tick": 0.9999995514205278,
+      "median_scu_read_events_per_tick": 0.007297337947786641,
+      "median_scu_write_events_per_tick": 0.0018853303714245332,
+      "median_read_busy_per_tick": 0.25136538903546035,
+      "network_bytes_in_call_windows": 0,
+      "memory_chunks_in_call_windows": 0
+    },
+    {
+      "tiled": 1,
+      "load": 0,
+      "qualified_runs": 3,
+      "pictures": 348,
+      "mean_ms": 33.10004359035005,
+      "median_run_mean_ms": 33.069589047012244,
+      "decode_service_fps": 30.211440576215402,
+      "run_mean_ms": [
+        33.069589047012244,
+        32.9947895277734,
+        33.2357521962645
+      ],
+      "by_type_mean_ms": {
+        "I": 83.3271916181133,
+        "P": 29.247944922605814,
+        "B": 35.384885528274935
+      },
+      "median_scu_cycles_per_tick": 0.9999996425388955,
+      "median_scu_read_events_per_tick": 0.007192455798535906,
+      "median_scu_write_events_per_tick": 0.001869930614438116,
+      "median_read_busy_per_tick": 0.23717457966814198,
+      "network_bytes_in_call_windows": 0,
+      "memory_chunks_in_call_windows": 0
+    },
+    {
+      "tiled": 1,
+      "load": 2,
+      "qualified_runs": 3,
+      "pictures": 348,
+      "mean_ms": 36.82676965698373,
+      "median_run_mean_ms": 36.78652206598634,
+      "decode_service_fps": 27.15416012086639,
+      "run_mean_ms": [
+        36.73757614112347,
+        36.956210763841376,
+        36.78652206598634
+      ],
+      "by_type_mean_ms": {
+        "I": 82.87062844397302,
+        "P": 31.49339793667692,
+        "B": 40.35736495305651
+      },
+      "median_scu_cycles_per_tick": 0.9999995269174199,
+      "median_scu_read_events_per_tick": 0.012410783034642821,
+      "median_scu_write_events_per_tick": 0.007663152835753077,
+      "median_read_busy_per_tick": 0.7514790651317087,
+      "network_bytes_in_call_windows": 0,
+      "memory_chunks_in_call_windows": 0
+    },
+    {
+      "tiled": 1,
+      "load": 3,
+      "qualified_runs": 3,
+      "pictures": 348,
+      "mean_ms": 33.23598899484064,
+      "median_run_mean_ms": 33.234857497634145,
+      "decode_service_fps": 30.087866503844197,
+      "run_mean_ms": [
+        33.224558592312,
+        33.24855089457578,
+        33.234857497634145
+      ],
+      "by_type_mean_ms": {
+        "I": 83.33543941948369,
+        "P": 29.398841312324258,
+        "B": 35.510912141460835
+      },
+      "median_scu_cycles_per_tick": 0.999999476905537,
+      "median_scu_read_events_per_tick": 0.007368605983704754,
+      "median_scu_write_events_per_tick": 0.0018690104045219085,
+      "median_read_busy_per_tick": 0.23975670510522895,
+      "network_bytes_in_call_windows": 0,
+      "memory_chunks_in_call_windows": 0
+    }
+  ],
+  "scope": "Managed service call timings, including module/IPC work; validation and SD logging outside timing windows; sequential counter snapshots include overhead and background activity. v1035 GPU submitted before service, fenced after; exact overlap duration not captured. v1036 network bytes sampled over call/snapshot window."
+}

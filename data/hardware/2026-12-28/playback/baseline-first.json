@@ -1,0 +1,41 @@
+{
+  "frames": 1194,
+  "wall_ms": 38696.0082,
+  "fps": 30.855895880237075,
+  "mean_decode_ipc_ms": 31.738609991624788,
+  "mean_input_prep_ms": 0.4945747487437186,
+  "mean_pop_ipc_ms": 0.1565958123953099,
+  "decode_ipc_ms_by_type": {
+    "I ref": {
+      "count": 12,
+      "mean": 40.568124166666664,
+      "p95": 40.68297,
+      "max": 78.90821
+    },
+    "P ref": {
+      "count": 594,
+      "mean": 29.95973835016835,
+      "p95": 34.48654,
+      "max": 37.36381
+    },
+    "B nonref": {
+      "count": 458,
+      "mean": 33.30991565502183,
+      "p95": 36.52489,
+      "max": 39.37832
+    },
+    "B ref": {
+      "count": 130,
+      "mean": 33.443564384615385,
+      "p95": 36.66187,
+      "max": 42.34404
+    }
+  },
+  "retirement_interval_ms": {
+    "median": 25.32652640321881,
+    "p95": 111.96753641509983,
+    "max": 171.06789936212294,
+    "over_33.333": 434
+  },
+  "scope": "raw tiled decoder-only; no CRC on this physical performance run; no presentation"
+}

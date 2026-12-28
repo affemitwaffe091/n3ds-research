@@ -1,5 +1,7 @@
 # New Nintendo 3DS video research
 
+[28 December 2026 · PTM procedure index, MCU, counters and G1 playback tests](data/hardware/2026-12-28/)
+
 Hardware decoding on the Hantro G1 (MVD), display conversion on PICA200 and the cost of Wi-Fi during playback. The repository includes a working [video player proof of concept](player/) and measurements from a physical New 3DS.
 
 [Download the player](https://github.com/affemitwaffe091/n3ds-research/releases/tag/player-poc-124-v1159) · [Codec support](docs/codecs.md) · [Developer guides](docs/) · [Benchmark data](data/)

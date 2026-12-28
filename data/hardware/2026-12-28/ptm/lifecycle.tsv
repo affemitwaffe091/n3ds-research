@@ -1,0 +1,18 @@
+role	candidate_or_dispatch	evidence_grade	semantic_finding
+initialization	0010b110	static confirmed	Initializes time object UTC pair to invalid zero.
+restore	00102908 / 0010299c	static confirmed	Reads CFG UTC-offset record and restores internal pair during init-mode; zero-initialized read buffer, Result not used to distinguish failed read.
+valid-offset writer	0010ad98	static confirmed	Public SetSystemTime-side worker derives offset against RTC, retains pair, delegates CFG persistence; no successful physical invocation attempted.
+invalidation writer	00106520	static confirmed	Copies invalid reference pair into UTC offset and delegates CFG persistence.
+explicit invalidation	00109964	static confirmed	Public InvalidateSystemTime branch delegates invalidation writer.
+savedata-format invalidation	001097c8	static confirmed	Existing format lifecycle calls same invalidation writer. Not executed.
+startup conditional invalidation	00101bb4 / 00102354 / 00102388	static confirmed	After restoration, startup maintenance conditionally invalidates if either RTC-lost or watchdog-reset flag set; SDK names independently matched. Firmware-updated flag alone enters outer maintenance branch, not sufficient for offset invalidation.
+read predicate	0010adf4	static confirmed	Tests retained pair against invalid sentinel.
+read/compute	0010add0 / 00106fe8	static confirmed	Combines RTC-derived time with normalized UTC offset when valid.
+public getter	001097b8 / 0010ad54	static confirmed + physical Result match	RTC failure propagated; invalid offset gives C8A0D401; otherwise returns timestamp.
+persistent reader	0010299c / 00102170	static confirmed	Reads eight-byte CFG UTC record via configuration service.
+persistent writer	00103690 / 001021bc / 00102204	static confirmed	Updates eight-byte CFG UTC record and requests CFG savegame commit; commit request does not prove durable storage under all errors.
+ordinary user offset	00103664 / 00103580 / 00104594	static confirmed	Separate CFG user-time offset, separate in-memory pair and write/commit path.
+RTC reconciliation	0010069c / 001029c8 / 00103440	static confirmed	MCU event dispatch reaches ordinary shared-reference correction, no identified UTC pair write in this worker.
+alternate reconciliation	00102868	static partial	Conditional branch reaches ordinary reference reconciliation or full initialization/UTC CFG reload; initiating callback provenance unresolved.
+system component	FRD / NASC	public existing	3dbrew documents Friends updating UTC CFG block following NASC login; exact FRD-side IPC route not inspected.
+retail normal use	System Settings / network time	public existing	3dbrew documents network-authenticated time use by System Settings. Current online service/offset state not verified; no login forced.

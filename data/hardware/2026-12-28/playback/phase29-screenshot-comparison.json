@@ -1,0 +1,149 @@
+{
+  "scope": "one completed screenshot per configuration; independent FFmpeg filter differs; not scanout or all-frame qualification",
+  "results": [
+    {
+      "capture": "v2-final.png",
+      "final_rank": 1193,
+      "image": {
+        "mae": 4.89577380952381,
+        "psnr_db": 32.326404019921576
+      },
+      "strips": [
+        {
+          "x": [
+            0,
+            266
+          ],
+          "mae": 4.849970909416398,
+          "psnr_db": 32.64870996691671
+        },
+        {
+          "x": [
+            266,
+            533
+          ],
+          "mae": 5.043617353308364,
+          "psnr_db": 32.38577127696295
+        },
+        {
+          "x": [
+            533,
+            800
+          ],
+          "mae": 4.793561619404316,
+          "psnr_db": 31.97276454195452
+        }
+      ],
+      "identical_even_odd_pixel_pairs": 0.22574776785714284,
+      "reference_pair_rate": 0.6735379464285715
+    },
+    {
+      "capture": "v2-multi272-selection.png",
+      "final_rank": 1193,
+      "image": {
+        "mae": 5.462991071428571,
+        "psnr_db": 29.490508512653474
+      },
+      "strips": [
+        {
+          "x": [
+            0,
+            266
+          ],
+          "mae": 4.664949203365556,
+          "psnr_db": 32.886805635219176
+        },
+        {
+          "x": [
+            266,
+            533
+          ],
+          "mae": 5.491701221687177,
+          "psnr_db": 31.583876860510415
+        },
+        {
+          "x": [
+            533,
+            800
+          ],
+          "mae": 6.229333868378812,
+          "psnr_db": 26.65082238961886
+        }
+      ],
+      "identical_even_odd_pixel_pairs": 0.2363950892857143,
+      "reference_pair_rate": 0.6735379464285715
+    },
+    {
+      "capture": "v2-multi272-final.png",
+      "final_rank": 1193,
+      "image": {
+        "mae": 4.89577380952381,
+        "psnr_db": 32.326404019921576
+      },
+      "strips": [
+        {
+          "x": [
+            0,
+            266
+          ],
+          "mae": 4.849970909416398,
+          "psnr_db": 32.64870996691671
+        },
+        {
+          "x": [
+            266,
+            533
+          ],
+          "mae": 5.043617353308364,
+          "psnr_db": 32.38577127696295
+        },
+        {
+          "x": [
+            533,
+            800
+          ],
+          "mae": 4.793561619404316,
+          "psnr_db": 31.97276454195452
+        }
+      ],
+      "identical_even_odd_pixel_pairs": 0.22574776785714284,
+      "reference_pair_rate": 0.6735379464285715
+    },
+    {
+      "capture": "v2-single224-final.png",
+      "final_rank": 1193,
+      "image": {
+        "mae": 5.462991071428571,
+        "psnr_db": 29.490508512653474
+      },
+      "strips": [
+        {
+          "x": [
+            0,
+            266
+          ],
+          "mae": 4.664949203365556,
+          "psnr_db": 32.886805635219176
+        },
+        {
+          "x": [
+            266,
+            533
+          ],
+          "mae": 5.491701221687177,
+          "psnr_db": 31.583876860510415
+        },
+        {
+          "x": [
+            533,
+            800
+          ],
+          "mae": 6.229333868378812,
+          "psnr_db": 26.65082238961886
+        }
+      ],
+      "identical_even_odd_pixel_pairs": 0.2363950892857143,
+      "reference_pair_rate": 0.6735379464285715
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Hardware characterization
 
+[28 December 2026 · PTM procedure index, MCU, counters and G1 playback tests](../../data/hardware/2026-12-28/)
+
 [Guides](../) · [Hardware data](../../data/hardware/) · [Independent driver](../independent.md)
 
 The observed ASIC ID is 0x67312398 (Hantro G1/9190 family). Decoder synthesis: 0x07b4af80, 0xc09a0000; fuse report: 0x8516ffff. PP synthesis/fuse: 0xff874780 / 0xffffffff. Six stable words were read twice by the application capability probe. An ordinary application without the applicable mapping could not see either queried decoder region.

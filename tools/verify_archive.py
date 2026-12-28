@@ -88,3 +88,21 @@ for path in sorted(ROOT.rglob("*.md")):
         links += 1
 print(f"Verified {len(seen)} imported files, {json_count} JSON documents, {csv_count} CSV tables ({row_count} rows), {links} relative Markdown links.")
 print("Synthetic fixture integrity, VP7, legacy codec, HEVC admission, MVC and r157 trace assertions passed.")
+
+snapshot = ROOT / "data/hardware/2026-12-28"
+with (snapshot / "manifest.tsv").open(encoding="utf-8") as stream:
+    entries = list(csv.DictReader(stream, delimiter="\t"))
+files = {p.relative_to(snapshot).as_posix() for p in snapshot.glob("*/*") if p.is_file()}
+require(len(entries) == len(files) == 21 and files == {r["file"] for r in entries}, "December snapshot inventory")
+for row in entries:
+    path = snapshot / row["file"]
+    require(hashlib.sha256(path.read_bytes()).hexdigest() == row["file_sha256"], str(path))
+    if path.suffix in (".csv", ".tsv"):
+        with path.open(encoding="utf-8") as stream:
+            table = list(csv.reader(stream, delimiter="\t" if path.suffix == ".tsv" else ","))
+        require(all(len(r) == len(table[0]) for r in table), str(path))
+        if path.name == "roles.csv":
+            require(len({r[0] for r in table[1:]}) == len(table)-1 == 742, "PTM roles")
+run = read_json(snapshot / "playback/v3-multi272-verify.json")[0]
+require(run["raw_checked"] == 1194 and not run["reported_pass"], "G1 verification status")
+print("Verified 21 December snapshot files and PTM candidate coverage.")

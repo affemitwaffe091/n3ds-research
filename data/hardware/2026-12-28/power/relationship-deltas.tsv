@@ -1,0 +1,12 @@
+candidate_id	public_role	relationship_class	receiver_evidence	direct_callers	role_grade	physical_rate_evidence
+001030ca	power interrupt history query	event history	same lifecycle receiver; event dispatcher consumer	0010069c;00103f78	static public-catalogue match plus original receiver/body provenance	none established
+00107728	interrupt subscription query	event mediation	same lifecycle receiver	00103f78	static public-catalogue match plus original receiver/body provenance	none established
+00107788	interrupt subscription mediation	event mediation	same lifecycle receiver	00103f78	static public-catalogue match plus original receiver/body provenance	none established
+001077ba	interrupt mode lifecycle	event mediation	same lifecycle receiver	00103f78	static public-catalogue match plus original receiver/body provenance	none established
+001077e6	interrupt mode lifecycle	event mediation	same lifecycle receiver	00103f78	static public-catalogue match plus original receiver/body provenance	none established
+00108106	interrupt notification mediation	event mediation	pending-category cleanup caller	0010537a	static public-catalogue match plus original receiver/body provenance	none established
+001081aa	interrupt read	event mediation	pending-category merge caller	001053ac	static public-catalogue match plus original receiver/body provenance	none established
+0010775c	public-listed power-related operation; actual effect unresolved	unknown power effect	same lifecycle receiver; no extension into operation	00103f78	static public-catalogue match plus original receiver/body provenance	none established
+001022b0	legacy LCD metadata query	display state	same named MCU receiver, paired parent	00101d5c	static public-catalogue match plus original receiver/body provenance	none established
+001022e4	legacy LCD metadata update	display state	same named MCU receiver, paired parent	00101d5c	static public-catalogue match plus original receiver/body provenance	none established
+001023bc	MCU firmware-updated status query	software status	same named MCU receiver, startup caller	00101bb4	static public-catalogue match plus original receiver/body provenance	none established

@@ -1,0 +1,21 @@
+finding	classification	evidence	limits
+Default 124MB and extended 178MB memory modes	Previously documented knowledge	3dbrew Memory layout/Exheader	Public architecture
+Normal reboot on nondefault memory mode return	Previously documented knowledge	3dbrew HOME Menu	Custom firmware variation possible
+Network v1.5 title configured 178MB	Independent confirmation	CIA exheader and installed AM TMD v32768	No physical memory query made inside accidental app
+Phase24 restart explained by memory-mode transition	Unresolved hypothesis	Boot-relative tick reset, normal close, documented mechanism, no matching dump	Strongly favored but historical reboot reason absent
+Friends/NASC produces UTC offset	Previously documented knowledge	3dbrew Config Savegame/Friend Services	Exact firmware IPC route not established
+PTM UTC offset block linkage and invalid sentinel	Newly identified implementation detail	Phase23/24 sealed static evidence	Not live memory read
+PTM startup conditional invalidation	Newly identified implementation detail	Phase24 sealed static and SDK MCU flag identity	No physical flags read
+FRD offline/not logged in and PTM error co-occurrence	Physically verified new behavior	One v1.2.0 session, three public getters	Correlation only
+Service discontinuation caused invalid offset	Unresolved hypothesis	Nintendo official shutdown announcement	No endpoint or offset state checked
+Installed FRD/CFG/HTTP/PTM versions	Independent confirmation	AM metadata reads	Not live image hash
+Battery ordinal thresholds	Independent confirmation	Phase20 original-byte classifier vs public threshold table	Not physically swept
+Separate status flags and both transition values	Independent confirmation	170 samples; two charger cycles	Not atomic or transition latency
+Pedometer status follows shell state	Physically verified new behavior	Two closed intervals and two reopenings on same console	Not universal or step accuracy
+Closed-lid sampling without APT sleep/wake	Physically verified new behavior	Two closed intervals with continuous samples	Not full sleep, cause unknown
+Repeated bounded history and total consistency	Physically verified new behavior	Two batches, comparison booleans	Not step-count accuracy
+One-hour output aligned with last 4h entry	Physically verified new behavior	Two batches, second first-entry mismatch	Not universal chronological proof
+Time reference stability and no drift reported	Independent confirmation	170 same-timebase samples	No actual oscillator measurement
+Cached battery byte two-store refresh	Newly identified implementation detail	Phase19/20 static evidence	Physical transient not observed
+Fine battery sensors exist	Previously documented knowledge	libctru mcuhwc.h and 3dbrew MCU Services	No safe fresh physical sample
+Fine telemetry safe ordinary-app access	Unresolved hypothesis	Single-session restriction; existing menu steal fallback excluded	No attempt to acquire MCU service

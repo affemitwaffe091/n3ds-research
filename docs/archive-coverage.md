@@ -1,8 +1,10 @@
 # Archive coverage and limits
 
+[28 December 2026 · PTM procedure index, MCU, counters and G1 playback tests](../data/hardware/2026-12-28/)
+
 [Home](../) · [Guides](./) · [Provenance](../data/archive-provenance.json)
 
-This is a curated archive of research available on 2026-12-27, not a byte-for-byte backup of all development trees. The previous player release, evidence and measurement files remain unchanged.
+The original snapshot covers research available on 2026-12-27, not a byte-for-byte backup of all development trees. The previous player release, evidence and measurement files remain unchanged.
 
 | Area | Archived material | Boundary |
 |---|---|---|

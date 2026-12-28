@@ -1,0 +1,8 @@
+domain	grade	source	limitation
+System input/status	observed historical normal PTMU flags/ordinal	Phase25 results; 850/850 periodic calls	No calibrated voltage/current or per-domain rail
+MCU→PMIC→LCD supply	public implementation attribution	libn3ds pinned lcd.c comments	Specific LCD supply only; no regulator identity/net/voltages
+MCU early transport/status	independently verified original static code	Phase26 P1/P4 stock and Boot11 reports	Not electrical routing or clock selection
+SoC peripheral software state	independently verified original logical gate/reset/lifecycle	Phase26 consolidated plus earlier PDN/MVD	Not dedicated/shared rail, oscillator or divider
+New3DS board revision/PMIC/BOM	unknown	184 retained text/docs census; no board-specific filename candidate	Requires matching revision-specific board documentation
+MVD dedicated/shared rail	unknown	No direct board net or integration evidence	Requires matching netlist or authoritative SoC power-domain attribution
+MVD oscillator/PLL/rate	unknown	Power and logical control evidence insufficient	Requires independent G1 clock-routing witness or valid G1-synchronous observation

@@ -1,0 +1,65 @@
+{
+  "frames": 1194,
+  "samples_per_frame": 128,
+  "scope": "independent source comparison; hardware and FFmpeg use different filters; exact raw reconstruction CRC is separate",
+  "overall": {
+    "mae": 3.7003463498045783,
+    "psnr_db": 32.1121904605114
+  },
+  "per_frame_mae": {
+    "median": 3.6692708333333335,
+    "max": 92.28645833333333
+  },
+  "worst_frames": [
+    {
+      "rank": 0,
+      "mae": 92.28645833333333,
+      "psnr_db": 7.736862795231026
+    },
+    {
+      "rank": 309,
+      "mae": 5.994791666666667,
+      "psnr_db": 27.723667915351726
+    },
+    {
+      "rank": 294,
+      "mae": 5.794270833333333,
+      "psnr_db": 28.865583889373816
+    },
+    {
+      "rank": 316,
+      "mae": 5.7890625,
+      "psnr_db": 27.936286953387434
+    },
+    {
+      "rank": 317,
+      "mae": 5.734375,
+      "psnr_db": 27.95829580778575
+    },
+    {
+      "rank": 298,
+      "mae": 5.65625,
+      "psnr_db": 27.98489825416805
+    },
+    {
+      "rank": 183,
+      "mae": 5.645833333333333,
+      "psnr_db": 30.39134009440215
+    },
+    {
+      "rank": 182,
+      "mae": 5.6328125,
+      "psnr_db": 30.406784234499277
+    },
+    {
+      "rank": 184,
+      "mae": 5.6328125,
+      "psnr_db": 30.406784234499277
+    },
+    {
+      "rank": 311,
+      "mae": 5.614583333333333,
+      "psnr_db": 29.209567597811382
+    }
+  ]
+}

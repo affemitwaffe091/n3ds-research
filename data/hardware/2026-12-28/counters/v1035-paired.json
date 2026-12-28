@@ -1,0 +1,102 @@
+{
+  "version": "1035",
+  "groups": [
+    {
+      "layout": 0,
+      "load": 0,
+      "blocks": [
+        1,
+        2,
+        3
+      ],
+      "pictures": 348,
+      "mean_ms": 39.55965233534778,
+      "run_mean_min_ms": 39.495369335185494,
+      "run_mean_max_ms": 39.64880349455135,
+      "p95_ms": 50.100387951512296,
+      "over_33_333": 244,
+      "paired_delta_mean_ms": 0.0
+    },
+    {
+      "layout": 0,
+      "load": 2,
+      "blocks": [
+        1,
+        2,
+        3
+      ],
+      "pictures": 348,
+      "mean_ms": 48.20711950018799,
+      "run_mean_min_ms": 48.195491290357765,
+      "run_mean_max_ms": 48.220681111337456,
+      "p95_ms": 65.66656269016318,
+      "over_33_333": 314,
+      "paired_delta_mean_ms": 8.647467164840215
+    },
+    {
+      "layout": 0,
+      "load": 3,
+      "blocks": [
+        1,
+        2,
+        3
+      ],
+      "pictures": 348,
+      "mean_ms": 39.84861694973044,
+      "run_mean_min_ms": 39.80216813841233,
+      "run_mean_max_ms": 39.879655740555464,
+      "p95_ms": 50.61830611474339,
+      "over_33_333": 244,
+      "paired_delta_mean_ms": 0.2889646143826621
+    },
+    {
+      "layout": 1,
+      "load": 0,
+      "blocks": [
+        1,
+        2,
+        3
+      ],
+      "pictures": 348,
+      "mean_ms": 33.10004359035005,
+      "run_mean_min_ms": 32.9947895277734,
+      "run_mean_max_ms": 33.2357521962645,
+      "p95_ms": 39.34798019525105,
+      "over_33_333": 171,
+      "paired_delta_mean_ms": 0.0
+    },
+    {
+      "layout": 1,
+      "load": 2,
+      "blocks": [
+        1,
+        2,
+        3
+      ],
+      "pictures": 348,
+      "mean_ms": 36.82676965698373,
+      "run_mean_min_ms": 36.73757614112347,
+      "run_mean_max_ms": 36.956210763841376,
+      "p95_ms": 45.185155855248716,
+      "over_33_333": 213,
+      "paired_delta_mean_ms": 3.7267260666336797
+    },
+    {
+      "layout": 1,
+      "load": 3,
+      "blocks": [
+        1,
+        2,
+        3
+      ],
+      "pictures": 348,
+      "mean_ms": 33.23598899484064,
+      "run_mean_min_ms": 33.224558592312,
+      "run_mean_max_ms": 33.24855089457578,
+      "p95_ms": 39.59046107979648,
+      "over_33_333": 171,
+      "paired_delta_mean_ms": 0.13594540449059325
+    }
+  ],
+  "scope": "Per-picture summed decode IPC time incl header calls. Deadline exceedances are not presentation holds. Warmup block 0 omitted in 1035."
+}
