@@ -24,7 +24,7 @@ The project depends on the work of the Nintendo 3DS homebrew community and many 
 
 ## Licensing and provenance boundaries
 
-[Reuse terms](LICENSE.md) cover new owner-authored material from commit `ea57dfb` onward. Earlier CC0 material remains CC0. Separately licensed components keep their own terms.
+The default for original contributions by the repository owner is [GPL-3.0-only](LICENSE.md). This replaces the noncommercial default going forward. Earlier grants remain valid, including [CC0 for material covered through `816e6f9`](https://github.com/affemitwaffe091/n3ds-research/blob/816e6f9ceb932645131a88b37e2b30552ed5dad3/LICENSE.md). Existing file and component licenses take precedence.
 
 - [Player GPLv3 license](player/LICENSE) and the [player patch](player/extended-mvd.patch) retain upstream project and recovered libctru notices. The source distribution is the existing release's source archive; its bundled headers/static libraries and build recipes require dependency-by-dependency review before any public binary redistribution.
 - [Linux-derived host core](research/independent-driver/host-core/) retains GPL-2.0 notices and [GPL-2.0 license text](research/independent-driver/host-core/COPYING). Linux-derived preparation files also retain their source notices. Use of a shared dependency does not assign upstream developers authorship of new work.
