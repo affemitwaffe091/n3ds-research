@@ -24,12 +24,14 @@ The project depends on the work of the Nintendo 3DS homebrew community and many 
 
 ## Licensing and provenance boundaries
 
+[CC0 1.0](LICENSE.md) covers the repository owner’s original contributions unless separately licensed.
+
 - [Player GPLv3 license](player/LICENSE) and the [player patch](player/extended-mvd.patch) retain upstream project and recovered libctru notices. The source distribution is the existing release's source archive; its bundled headers/static libraries and build recipes require dependency-by-dependency review before any public binary redistribution.
-- [Linux-derived host core](research/independent-driver/host-core/) retains GPL-2.0 notices and [GPL-2.0 license text](research/independent-driver/host-core/COPYING). Linux-derived preparation files also retain their source notices. Project-owned files without a standalone license are not automatically relicensed; use of a shared dependency does not assign upstream developers authorship of new work.
+- [Linux-derived host core](research/independent-driver/host-core/) retains GPL-2.0 notices and [GPL-2.0 license text](research/independent-driver/host-core/COPYING). Linux-derived preparation files also retain their source notices. Use of a shared dependency does not assign upstream developers authorship of new work.
 - [Ani3DS snapshots](research/hybrid-decoder/) preserve the original GPLv3 notices and source context. Do not combine GPL-2.0-only and GPLv3 components for distribution without resolving compatibility and applicable exceptions/permissions; the archive stores separate experiments and does not claim a new combined license.
 - Proprietary SDK source, Nintendo binaries, commercial media, raw console logs containing identifiers and deployment payloads remain excluded. Some project excerpts require separately obtained public dependencies. The archive is public; visibility does not grant additional redistribution rights.
 - No individual authorship is assigned to project-specific changes absent evidence. The [provenance manifest](data/archive-provenance.json) preserves exact input/output hashes and transformations. [Coverage](docs/archive-coverage.md) explains what remains local.
 
-For continued public distribution, confirm rights and source obligations for each experimental component and retained player dependency, review source notices and establish an explicit license for original contributions. Use the existing release source pins and original manifests rather than assuming every file is independently redistributable.
+For continued public distribution, confirm rights and source obligations for each experimental component and retained player dependency, and review source notices. Use the existing release source pins and original manifests rather than assuming every file is independently redistributable.
 
 The pinned MVD reverse-engineering reference also documents the software MVC capability gate and native-to-Result error mapping. See [status and results](docs/hardware/status-and-results.md). The G1 SDK reference DPB allocation and inter-view validity convention are prior work; our allocation adaptation and physical measurements are separate. [Benchmark methodology](docs/benchmark-methodology.md).
