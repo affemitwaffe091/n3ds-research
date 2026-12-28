@@ -92,7 +92,7 @@ print("Synthetic fixture integrity, VP7, legacy codec, HEVC admission, MVC and r
 snapshot = ROOT / "data/hardware/2026-12-28"
 with (snapshot / "manifest.tsv").open(encoding="utf-8") as stream:
     entries = list(csv.DictReader(stream, delimiter="\t"))
-files = {p.relative_to(snapshot).as_posix() for p in snapshot.glob("*/*") if p.is_file()}
+files = {p.relative_to(snapshot).as_posix() for p in snapshot.glob("*/*") if p.is_file() and p.parent.name != "modules"}
 require(len(entries) == len(files) == 21 and files == {r["file"] for r in entries}, "December snapshot inventory")
 for row in entries:
     path = snapshot / row["file"]

@@ -1,0 +1,86 @@
+{
+  "ptm": {
+    "title_id": "0004013020002202",
+    "title_version": 11264,
+    "cia_sha256": "199f9fb00b3c6f28d41f0b1fcfa76381f87c338a1bb3fd0e9c2411b1b5f6b4db",
+    "code_sha256": "920abbf491f85333fdfda1fcd65f6dc156de0c873ce4f0b0b287f94ac9d9d8aa",
+    "expanded_bytes": 61440,
+    "segments": {
+      "text": {
+        "address": "0x100000",
+        "size": 50416
+      },
+      "rodata": {
+        "address": "0x10d000",
+        "size": 2212
+      },
+      "data": {
+        "address": "0x10e000",
+        "size": 1168
+      }
+    }
+  },
+  "mcu": {
+    "title_id": "0004013020001f02",
+    "title_version": 9216,
+    "cia_sha256": "3c82e8966146c7b497f2ac8b247cb49542c8a89199dc7c5702f1b1d274dde02f",
+    "code_sha256": "ff4491673c829d7f4a4408c5e8a4d1875ee5d0dd557e6bb058536dbb6d7ee80d",
+    "expanded_bytes": 61440,
+    "segments": {
+      "text": {
+        "address": "0x100000",
+        "size": 33580
+      },
+      "rodata": {
+        "address": "0x109000",
+        "size": 16960
+      },
+      "data": {
+        "address": "0x10e000",
+        "size": 216
+      }
+    }
+  },
+  "pdn": {
+    "title_id": "0004013000002102",
+    "title_version": 2048,
+    "cia_sha256": "92140c5e862cd8bf08ccce8fab2685377195f114d851f7038e72df93ffc776c1",
+    "code_sha256": "a3e92f76b2a92b4b49a135310101a0be1886d1a212554fb80940260e491368e8",
+    "expanded_bytes": 20480,
+    "segments": {
+      "text": {
+        "address": "0x100000",
+        "size": 9060
+      },
+      "rodata": {
+        "address": "0x103000",
+        "size": 572
+      },
+      "data": {
+        "address": "0x104000",
+        "size": 144
+      }
+    }
+  },
+  "mvd": {
+    "title_id": "0004013020004102",
+    "title_version": 1024,
+    "cia_sha256": "4a1eaecffb847bfa5b923271cdba7a59e35a77f997a4058a2dddd359756588c5",
+    "code_sha256": "cb65d1243ed28a60ca99c508bc08539d76e9122a58313f324002e2363b4f44a4",
+    "expanded_bytes": 139264,
+    "segments": {
+      "text": {
+        "address": "0x100000",
+        "size": 106248
+      },
+      "rodata": {
+        "address": "0x11a000",
+        "size": 26600
+      },
+      "data": {
+        "address": "0x121000",
+        "size": 256
+      }
+    }
+  }
+}

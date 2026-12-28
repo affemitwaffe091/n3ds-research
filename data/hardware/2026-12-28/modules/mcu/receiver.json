@@ -1,0 +1,13 @@
+{
+  "image_sha256": "ff4491673c829d7f4a4408c5e8a4d1875ee5d0dd557e6bb058536dbb6d7ee80d",
+  "public_revision": "8f2ddec01ca2f26e453d32e7669a32055d186ed9",
+  "ordinary_status_receiver_literal_equality": true,
+  "ordinary_status_sync_literal_equality": true,
+  "direct_named_init_dependencies": [
+    "i2c::MCU",
+    "gpio:MCU"
+  ],
+  "common_status_exchange_direct_edge_verified": true,
+  "grade": "direct static data/call evidence; acquisition-to-every-use runtime ownership not established",
+  "scope": "ordinary status and named service mediation, no physical clock rate or generator identification"
+}

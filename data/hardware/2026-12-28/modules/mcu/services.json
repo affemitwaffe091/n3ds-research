@@ -1,0 +1,151 @@
+{
+  "public_revision": "8f2ddec01ca2f26e453d32e7669a32055d186ed9",
+  "stock_services": [
+    {
+      "service": "mcu::CAM",
+      "thread_entry": "0x107e74",
+      "receive_loop": "0x102350",
+      "handler": "0x102350",
+      "original_branch_count": 2,
+      "public_branch_count": 2,
+      "same_command_set": true,
+      "grade": "direct stock table and call binding; public command inventory parity, individual semantics not implied"
+    },
+    {
+      "service": "mcu::GPU",
+      "thread_entry": "0x107f7c",
+      "receive_loop": "0x101eec",
+      "handler": "0x102558",
+      "original_branch_count": 14,
+      "public_branch_count": 14,
+      "same_command_set": true,
+      "grade": "direct stock table and call binding; public command inventory parity, individual semantics not implied"
+    },
+    {
+      "service": "mcu::HID",
+      "thread_entry": "0x108078",
+      "receive_loop": "0x101f98",
+      "handler": "0x10294c",
+      "original_branch_count": 15,
+      "public_branch_count": 15,
+      "same_command_set": true,
+      "grade": "direct stock table and call binding; public command inventory parity, individual semantics not implied"
+    },
+    {
+      "service": "mcu::RTC",
+      "thread_entry": "0x1081c8",
+      "receive_loop": "0x1020f0",
+      "handler": "0x10498c",
+      "original_branch_count": 92,
+      "public_branch_count": 92,
+      "same_command_set": true,
+      "grade": "direct stock table and call binding; public command inventory parity, individual semantics not implied"
+    },
+    {
+      "service": "mcu::SND",
+      "thread_entry": "0x1082d4",
+      "receive_loop": "0x1022a4",
+      "handler": "0x10649c",
+      "original_branch_count": 3,
+      "public_branch_count": 3,
+      "same_command_set": true,
+      "grade": "direct stock table and call binding; public command inventory parity, individual semantics not implied"
+    },
+    {
+      "service": "mcu::NWM",
+      "thread_entry": "0x108170",
+      "receive_loop": "0x102044",
+      "handler": "0x1046e4",
+      "original_branch_count": 8,
+      "public_branch_count": 8,
+      "same_command_set": true,
+      "grade": "direct stock table and call binding; public command inventory parity, individual semantics not implied"
+    },
+    {
+      "service": "mcu::HWC",
+      "thread_entry": "0x107ecc",
+      "receive_loop": "0x1024ac",
+      "handler": "0x10659c",
+      "original_branch_count": 17,
+      "public_branch_count": 17,
+      "same_command_set": true,
+      "grade": "direct stock table and call binding; public command inventory parity, individual semantics not implied"
+    },
+    {
+      "service": "mcu::PLS",
+      "thread_entry": "0x107f24",
+      "receive_loop": "0x1063f0",
+      "handler": "0x106b38",
+      "original_branch_count": 9,
+      "public_branch_count": 9,
+      "same_command_set": true,
+      "grade": "direct stock table and call binding; public command inventory parity, individual semantics not implied"
+    },
+    {
+      "service": "mcu::CDC",
+      "thread_entry": "0x10827c",
+      "receive_loop": "0x10219c",
+      "handler": "0x10219c",
+      "original_branch_count": 1,
+      "public_branch_count": 1,
+      "same_command_set": true,
+      "grade": "direct stock table and call binding; public command inventory parity, individual semantics not implied"
+    }
+  ],
+  "branch_count": 161,
+  "bounded_read_paths": {
+    "GPU backlight status": [
+      "0x102558",
+      "0x107674",
+      "0x103aa4",
+      "0x101760"
+    ],
+    "GPU LCD status": [
+      "0x102558",
+      "0x1071a0",
+      "0x103aa4",
+      "0x101760"
+    ],
+    "RTC shell status": [
+      "0x10498c",
+      "0x107430",
+      "0x103aa4",
+      "0x101760"
+    ],
+    "RTC adapter presence": [
+      "0x10498c",
+      "0x107530",
+      "0x103aa4",
+      "0x101760"
+    ],
+    "RTC charge status": [
+      "0x10498c",
+      "0x107808",
+      "0x103aa4",
+      "0x101760"
+    ],
+    "RTC battery read": [
+      "0x10498c",
+      "0x103f40",
+      "0x103aa4",
+      "0x101760"
+    ],
+    "RTC interrupt subscription read": [
+      "0x10498c",
+      "0x103134",
+      "0x103aa4",
+      "0x101760"
+    ],
+    "RTC received interrupt read": [
+      "0x10498c",
+      "0x106e2c",
+      "0x103bb8",
+      "0x103aa4",
+      "0x101760"
+    ]
+  },
+  "functions": 248,
+  "successful_decompiles": 248,
+  "instruction_rows": 7551,
+  "scope": "ARM11 code, named service/thread table and read-only status path roles; no embedded MCU firmware or operational control analysis."
+}

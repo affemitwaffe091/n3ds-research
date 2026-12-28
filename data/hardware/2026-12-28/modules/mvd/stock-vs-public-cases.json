@@ -1,0 +1,243 @@
+{
+  "summary": {
+    "prior_function_map_rows": 786,
+    "actual_stock_function_objects": 619,
+    "shared_exact_entry_addresses": 607,
+    "documented_commands_parsed": 33,
+    "expected_handlers_called_directly_in_original_cases": 33,
+    "missing_or_indirect": []
+  },
+  "cases": [
+    {
+      "documented_id": 1,
+      "documented_name": "Initialize",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_Initialize",
+      "other_call_name_count": 4
+    },
+    {
+      "documented_id": 2,
+      "documented_name": "Shutdown",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_Shutdown",
+      "other_call_name_count": 1
+    },
+    {
+      "documented_id": 3,
+      "documented_name": "CalculateWorkBufSize",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_CalculateWorkBufSize",
+      "other_call_name_count": 1
+    },
+    {
+      "documented_id": 4,
+      "documented_name": "CalculateImageSize",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_CalculateImageSize",
+      "other_call_name_count": 1
+    },
+    {
+      "documented_id": 5,
+      "documented_name": "H264Initialize",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_H264Initialize",
+      "other_call_name_count": 1
+    },
+    {
+      "documented_id": 6,
+      "documented_name": "H264EnableMvc",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_H264EnableMvc",
+      "other_call_name_count": 1
+    },
+    {
+      "documented_id": 7,
+      "documented_name": "H264Release",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_H264Release",
+      "other_call_name_count": 1
+    },
+    {
+      "documented_id": 8,
+      "documented_name": "H264Decode / ProcessNALUnit",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_H264Decode",
+      "other_call_name_count": 5
+    },
+    {
+      "documented_id": 9,
+      "documented_name": "H264NextPicture / ControlFrameRendering",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_H264NextPicture",
+      "other_call_name_count": 5
+    },
+    {
+      "documented_id": 10,
+      "documented_name": "H264GetInfo",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_H264GetInfo",
+      "other_call_name_count": 2
+    },
+    {
+      "documented_id": 11,
+      "documented_name": "H264Peek",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_H264Peek",
+      "other_call_name_count": 2
+    },
+    {
+      "documented_id": 12,
+      "documented_name": "Vp8Initialize",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_Vp8Initialize",
+      "other_call_name_count": 1
+    },
+    {
+      "documented_id": 13,
+      "documented_name": "Vp8Release",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_Vp8Release",
+      "other_call_name_count": 1
+    },
+    {
+      "documented_id": 14,
+      "documented_name": "Vp8Decode",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_Vp8Decode",
+      "other_call_name_count": 7
+    },
+    {
+      "documented_id": 15,
+      "documented_name": "Vp8NextPicture",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_Vp8NextPicture",
+      "other_call_name_count": 9
+    },
+    {
+      "documented_id": 16,
+      "documented_name": "Vp8GetInfo",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_Vp8GetInfo",
+      "other_call_name_count": 2
+    },
+    {
+      "documented_id": 17,
+      "documented_name": "Vp8Peek",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_Vp8Peek",
+      "other_call_name_count": 2
+    },
+    {
+      "documented_id": 18,
+      "documented_name": "Vp6Initialize",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_Vp6Initialize",
+      "other_call_name_count": 1
+    },
+    {
+      "documented_id": 19,
+      "documented_name": "Vp6Release",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_Vp6Release",
+      "other_call_name_count": 1
+    },
+    {
+      "documented_id": 20,
+      "documented_name": "Vp6Decode",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_Vp6Decode",
+      "other_call_name_count": 10
+    },
+    {
+      "documented_id": 21,
+      "documented_name": "Vp6NextPicture",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_Vp6NextPicture",
+      "other_call_name_count": 12
+    },
+    {
+      "documented_id": 22,
+      "documented_name": "Vp6GetInfo",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_Vp6GetInfo",
+      "other_call_name_count": 2
+    },
+    {
+      "documented_id": 23,
+      "documented_name": "Vp6Peek",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_Vp6Peek",
+      "other_call_name_count": 2
+    },
+    {
+      "documented_id": 24,
+      "documented_name": "PpInitialize",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_PpInitialize",
+      "other_call_name_count": 1
+    },
+    {
+      "documented_id": 25,
+      "documented_name": "PpRelease",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_PpRelease",
+      "other_call_name_count": 1
+    },
+    {
+      "documented_id": 26,
+      "documented_name": "PpGetResult / standalone conversion",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_PpGetResult",
+      "other_call_name_count": 1
+    },
+    {
+      "documented_id": 27,
+      "documented_name": "PpEnableCombinedMode",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_PpEnableCombinedMode",
+      "other_call_name_count": 1
+    },
+    {
+      "documented_id": 28,
+      "documented_name": "PpDisableCombinedMode",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_PpDisableCombinedMode",
+      "other_call_name_count": 1
+    },
+    {
+      "documented_id": 29,
+      "documented_name": "PpGetConfig",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_PpGetConfig",
+      "other_call_name_count": 14
+    },
+    {
+      "documented_id": 30,
+      "documented_name": "PpSetConfig",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_PpSetConfig",
+      "other_call_name_count": 5
+    },
+    {
+      "documented_id": 31,
+      "documented_name": "SetupOutputBuffers",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_SetupOutputBuffers",
+      "other_call_name_count": 5
+    },
+    {
+      "documented_id": 32,
+      "documented_name": "GetNextOutput",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_GetNextOutput",
+      "other_call_name_count": 6
+    },
+    {
+      "documented_id": 33,
+      "documented_name": "OverrideOutputBuffers",
+      "documented_handler_matches_original_case": true,
+      "original_handler_symbol_match": "MVDSTD_OverrideOutputBuffers",
+      "other_call_name_count": 1
+    }
+  ]
+}

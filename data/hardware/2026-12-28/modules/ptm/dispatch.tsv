@@ -1,0 +1,105 @@
+dispatch group	command id	description	category	evidence grade	local entry	local reachable instructions (conservative)
+ptm:sysm/ptm:s	0x0	Default/rejection	no named API	default case only	0x109e80	13
+ptm:sysm/ptm:s	0x1	Alarm registration	alarm	public semantic label + recovered local control flow	0x109df0	37
+ptm:sysm/ptm:s	0x2	RTC alarm set	alarm	public semantic label + recovered local control flow	0x109e1e	18
+ptm:sysm/ptm:s	0x3	RTC alarm read	alarm	public semantic label + recovered local control flow	0x109e36	23
+ptm:sysm/ptm:s	0x4	RTC alarm cancel	alarm	public semantic label + recovered local control flow	0x109e6c	15
+ptm:sysm/ptm:s	0x5	Adapter state	power/telemetry	public label + independent direct status pathway	0x109e84	20
+ptm:sysm/ptm:s	0x6	Shell state	power/telemetry	public label + independent direct status pathway	0x109e98	19
+ptm:sysm/ptm:s	0x7	Battery level	power/telemetry	public label + independent direct status pathway	0x109eb6	19
+ptm:sysm/ptm:s	0x8	Charging state	power/telemetry	public label + independent direct status pathway	0x109eca	19
+ptm:sysm/ptm:s	0x9	Pedometer status	activity/history	public semantic label + recovered local control flow	0x109ede	19
+ptm:sysm/ptm:s	0xa	Step history entry	activity/history	public semantic label + recovered local control flow	0x109ef2	52
+ptm:sysm/ptm:s	0xb	Step history	activity/history	public semantic label + recovered local control flow	0x109f46	57
+ptm:sysm/ptm:s	0xc	Step total	activity/history	public semantic label + recovered local control flow	0x109f42	19
+ptm:sysm/ptm:s	0xd	Pedometer recording policy set	activity/history	public semantic label + recovered local control flow	0x109e5a	18
+ptm:sysm/ptm:s	0xe	Pedometer recording policy read	activity/history	public semantic label + recovered local control flow	0x109e7e	18
+ptm:sysm/ptm:s	0xf	Step history all	activity/history	public semantic label + recovered local control flow	0x10a02a	104
+ptm:sysm/ptm:s	0x401	RTC alarm extended	alarm	public semantic label + recovered local control flow	0x109e5e	22
+ptm:sysm/ptm:s	0x402	Sleep query response	power/lifecycle	public label + sleep-family worker state-machine analysis; individual command internals not fully proven	0x109e82	139
+ptm:sysm/ptm:s	0x403	Sleep preparation completion	power/lifecycle	public label + sleep-family worker state-machine analysis; individual command internals not fully proven	0x10a114	133
+ptm:sysm/ptm:s	0x404	Wake trigger policy	power/lifecycle	public label + sleep-family worker state-machine analysis; individual command internals not fully proven	0x109e5c	167
+ptm:sysm/ptm:s	0x405	Wake reason	power/lifecycle	public label + sleep-family worker state-machine analysis; individual command internals not fully proven	0x109f88	25
+ptm:sysm/ptm:s	0x406	Sleep request	power/lifecycle	public label + sleep-family worker state-machine analysis; individual command internals not fully proven	0x109f86	17
+ptm:sysm/ptm:s	0x407	Shutdown request	power/lifecycle	public label + sleep-family worker state-machine analysis; individual command internals not fully proven	0x109f84	20
+ptm:sysm/ptm:s	0x408	Awake	power/lifecycle	public label + sleep-family worker state-machine analysis; individual command internals not fully proven	0x109f82	17
+ptm:sysm/ptm:s	0x409	Reboot request	power/lifecycle	public label + sleep-family worker state-machine analysis; individual command internals not fully proven	0x109f80	20
+ptm:sysm/ptm:s	0x40a	New3DS check	power/lifecycle	public semantic label + recovered local control flow	0x109e58	19
+ptm:sysm/ptm:s	0x801	LED pattern	indicator	public semantic label + recovered local control flow	0x109fb8	22
+ptm:sysm/ptm:s	0x802	LED pattern header	indicator	public semantic label + recovered local control flow	0x109fb6	21
+ptm:sysm/ptm:s	0x803	LED status	indicator	public semantic label + recovered local control flow	0x109fb4	20
+ptm:sysm/ptm:s	0x804	Battery empty LED pattern	indicator	public semantic label + recovered local control flow	0x109fb2	19
+ptm:sysm/ptm:s	0x805	Step history clear	activity/history	public semantic label + recovered local control flow	0x109fb0	17
+ptm:sysm/ptm:s	0x806	Step history set	activity/history	public semantic label + recovered local control flow	0x109fae	57
+ptm:sysm/ptm:s	0x807	Play history read	activity/history	public semantic label + recovered local control flow	0x109fac	63
+ptm:sysm/ptm:s	0x808	Play history start	activity/history	public semantic label + recovered local control flow	0x109faa	20
+ptm:sysm/ptm:s	0x809	Play history length	activity/history	public semantic label + recovered local control flow	0x109fa8	20
+ptm:sysm/ptm:s	0x80a	Play history clear	activity/history	public semantic label + recovered local control flow	0x109fa6	17
+ptm:sysm/ptm:s	0x80b	Play history start computation	activity/history	public semantic label + recovered local control flow	0x109fa4	22
+ptm:sysm/ptm:s	0x80c	User time set	time	public semantic label + recovered local control flow	0x109fa2	20
+ptm:sysm/ptm:s	0x80d	Time invalidation	time	public semantic label + recovered local control flow	0x109fa0	17
+ptm:sysm/ptm:s	0x80e	Play event	activity/history	public semantic label + recovered local control flow	0x109f9e	24
+ptm:sysm/ptm:s	0x80f	Software closed flag	platform policy	public semantic label + recovered local control flow	0x109f9c	22
+ptm:sysm/ptm:s	0x810	Software closed flag clear	platform policy	public semantic label + recovered local control flow	0x109f9a	17
+ptm:sysm/ptm:s	0x811	Shell status	platform policy	public semantic label + recovered local control flow	0x109f98	22
+ptm:sysm/ptm:s	0x812	Battery empty shutdown status	platform policy	public semantic label + recovered local control flow	0x109f96	23
+ptm:sysm/ptm:s	0x813	Save data format	platform policy	public semantic label + recovered local control flow	0x109f94	17
+ptm:sysm/ptm:s	0x814	Legacy jump prohibited flag	platform policy	public semantic label + recovered local control flow	0x109f92	22
+ptm:sysm/ptm:s	0x815	Play history recording policy	activity/history	public semantic label + recovered local control flow	0x109f90	19
+ptm:sysm/ptm:s	0x816	RTC clock read	time	public semantic label + recovered local control flow	0x109f8e	24
+ptm:sysm/ptm:s	0x817	RTC clock set	time	public semantic label + recovered local control flow	0x109f8c	20
+ptm:sysm/ptm:s	0x818	CPU/L2 policy	platform policy	public label + phase18 direct CPU/L2 closure	0x109f8a	18
+ptm:u	0x0	Default/rejection	no named API	default case only	0x109c58	14
+ptm:u	0x1	Alarm registration	alarm	public semantic label + recovered local control flow	0x109a9a	37
+ptm:u	0x2	RTC alarm set	alarm	public semantic label + recovered local control flow	0x109ac8	18
+ptm:u	0x3	RTC alarm read	alarm	public semantic label + recovered local control flow	0x109ae0	22
+ptm:u	0x4	RTC alarm cancel	alarm	public semantic label + recovered local control flow	0x109b0c	15
+ptm:u	0x5	Adapter state	power/telemetry	public label + independent direct status pathway	0x109b1e	19
+ptm:u	0x6	Shell state	power/telemetry	public label + independent direct status pathway	0x109b32	19
+ptm:u	0x7	Battery level	power/telemetry	public label + independent direct status pathway	0x109b46	19
+ptm:u	0x8	Charging state	power/telemetry	public label + independent direct status pathway	0x109b5a	19
+ptm:u	0x9	Pedometer status	activity/history	public semantic label + recovered local control flow	0x109b6e	18
+ptm:u	0xa	Step history entry	activity/history	public semantic label + recovered local control flow	0x109b92	52
+ptm:u	0xb	Step history	activity/history	public semantic label + recovered local control flow	0x109be2	56
+ptm:u	0xc	Step total	activity/history	public semantic label + recovered local control flow	0x109c3e	18
+ptm:u	0xd	Pedometer recording policy set	activity/history	public semantic label + recovered local control flow	0x109c5a	16
+ptm:u	0xe	Pedometer recording policy read	activity/history	public semantic label + recovered local control flow	0x109c54	18
+ptm:u	0xf	Step history all	activity/history	public semantic label + recovered local control flow	0x109c52	103
+ptm:sets	0x1	System time set	time	public semantic label + recovered local control flow	0x10a906	15
+ptm:play	0x0	Default/rejection	no named API	default case only	0x10a98c	12
+ptm:play	0x1	Alarm registration	alarm	public semantic label + recovered local control flow	0x10a9b8	38
+ptm:play	0x2	RTC alarm set	alarm	public semantic label + recovered local control flow	0x10a9e6	18
+ptm:play	0x3	RTC alarm read	alarm	public semantic label + recovered local control flow	0x10a9fe	22
+ptm:play	0x4	RTC alarm cancel	alarm	public semantic label + recovered local control flow	0x10aa2a	15
+ptm:play	0x5	Adapter state	power/telemetry	public label + independent direct status pathway	0x10aa46	18
+ptm:play	0x6	Shell state	power/telemetry	public label + independent direct status pathway	0x10aa72	19
+ptm:play	0x7	Battery level	power/telemetry	public label + independent direct status pathway	0x10aa86	19
+ptm:play	0x8	Charging state	power/telemetry	public label + independent direct status pathway	0x10aa9a	19
+ptm:play	0x9	Pedometer status	activity/history	public semantic label + recovered local control flow	0x10aaae	18
+ptm:play	0xa	Step history entry	activity/history	public semantic label + recovered local control flow	0x10aa3c	54
+ptm:play	0xb	Step history	activity/history	public semantic label + recovered local control flow	0x10aa40	58
+ptm:play	0xc	Step total	activity/history	public semantic label + recovered local control flow	0x10aa42	19
+ptm:play	0xd	Pedometer recording policy set	activity/history	public semantic label + recovered local control flow	0x10aa44	17
+ptm:play	0xe	Pedometer recording policy read	activity/history	public semantic label + recovered local control flow	0x10abb2	18
+ptm:play	0xf	Step history all	activity/history	public semantic label + recovered local control flow	0x10aa3e	127
+ptm:play	0x807	Play history read	activity/history	public semantic label + recovered local control flow	0x10aa6a	167
+ptm:play	0x808	Play history start	activity/history	public semantic label + recovered local control flow	0x10aa6c	19
+ptm:play	0x809	Play history length	activity/history	public semantic label + recovered local control flow	0x10aa6e	20
+ptm:play	0x80b	Play history start computation	activity/history	public semantic label + recovered local control flow	0x10aa70	22
+ptm:gets	0x0	Default/rejection	no named API	default case only	0x10a604	12
+ptm:gets	0x1	Alarm registration	alarm	public semantic label + recovered local control flow	0x10a630	38
+ptm:gets	0x2	RTC alarm set	alarm	public semantic label + recovered local control flow	0x10a65e	18
+ptm:gets	0x3	RTC alarm read	alarm	public semantic label + recovered local control flow	0x10a676	23
+ptm:gets	0x4	RTC alarm cancel	alarm	public semantic label + recovered local control flow	0x10a690	15
+ptm:gets	0x5	Adapter state	power/telemetry	public label + independent direct status pathway	0x10a6a2	19
+ptm:gets	0x6	Shell state	power/telemetry	public label + independent direct status pathway	0x10a6ba	19
+ptm:gets	0x7	Battery level	power/telemetry	public label + independent direct status pathway	0x10a6d8	19
+ptm:gets	0x8	Charging state	power/telemetry	public label + independent direct status pathway	0x10a6ec	19
+ptm:gets	0x9	Pedometer status	activity/history	public semantic label + recovered local control flow	0x10a6b6	19
+ptm:gets	0xa	Step history entry	activity/history	public semantic label + recovered local control flow	0x10a6ce	72
+ptm:gets	0xb	Step history	activity/history	public semantic label + recovered local control flow	0x10a6d0	103
+ptm:gets	0xc	Step total	activity/history	public semantic label + recovered local control flow	0x10a7ce	18
+ptm:gets	0xd	Pedometer recording policy set	activity/history	public semantic label + recovered local control flow	0x10a6b8	17
+ptm:gets	0xe	Pedometer recording policy read	activity/history	public semantic label + recovered local control flow	0x10a6d2	18
+ptm:gets	0xf	Step history all	activity/history	public semantic label + recovered local control flow	0x10a6d4	149
+ptm:gets	0x401	System time read	time	public semantic label + recovered local control flow	0x10a6d6	24

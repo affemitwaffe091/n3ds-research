@@ -1,0 +1,44 @@
+dispatch group	command id	description	category	evidence grade	local entry	local reachable instructions (conservative)
+ptm:sysm/ptm:s	0x1	Alarm registration	alarm	public semantic label + recovered local control flow	0x109df0	37
+ptm:sysm/ptm:s	0x2	RTC alarm set	alarm	public semantic label + recovered local control flow	0x109e1e	18
+ptm:sysm/ptm:s	0x3	RTC alarm read	alarm	public semantic label + recovered local control flow	0x109e36	23
+ptm:sysm/ptm:s	0x4	RTC alarm cancel	alarm	public semantic label + recovered local control flow	0x109e6c	15
+ptm:sysm/ptm:s	0x5	Adapter state	power/telemetry	public label + independent direct status pathway	0x109e84	20
+ptm:sysm/ptm:s	0x6	Shell state	power/telemetry	public label + independent direct status pathway	0x109e98	19
+ptm:sysm/ptm:s	0x7	Battery level	power/telemetry	public label + independent direct status pathway	0x109eb6	19
+ptm:sysm/ptm:s	0x8	Charging state	power/telemetry	public label + independent direct status pathway	0x109eca	19
+ptm:sysm/ptm:s	0x401	RTC alarm extended	alarm	public semantic label + recovered local control flow	0x109e5e	22
+ptm:sysm/ptm:s	0x801	LED pattern	indicator	public semantic label + recovered local control flow	0x109fb8	22
+ptm:sysm/ptm:s	0x802	LED pattern header	indicator	public semantic label + recovered local control flow	0x109fb6	21
+ptm:sysm/ptm:s	0x803	LED status	indicator	public semantic label + recovered local control flow	0x109fb4	20
+ptm:sysm/ptm:s	0x804	Battery empty LED pattern	indicator	public semantic label + recovered local control flow	0x109fb2	19
+ptm:sysm/ptm:s	0x80c	User time set	time	public semantic label + recovered local control flow	0x109fa2	20
+ptm:sysm/ptm:s	0x80d	Time invalidation	time	public semantic label + recovered local control flow	0x109fa0	17
+ptm:sysm/ptm:s	0x816	RTC clock read	time	public semantic label + recovered local control flow	0x109f8e	24
+ptm:sysm/ptm:s	0x817	RTC clock set	time	public semantic label + recovered local control flow	0x109f8c	20
+ptm:u	0x1	Alarm registration	alarm	public semantic label + recovered local control flow	0x109a9a	37
+ptm:u	0x2	RTC alarm set	alarm	public semantic label + recovered local control flow	0x109ac8	18
+ptm:u	0x3	RTC alarm read	alarm	public semantic label + recovered local control flow	0x109ae0	22
+ptm:u	0x4	RTC alarm cancel	alarm	public semantic label + recovered local control flow	0x109b0c	15
+ptm:u	0x5	Adapter state	power/telemetry	public label + independent direct status pathway	0x109b1e	19
+ptm:u	0x6	Shell state	power/telemetry	public label + independent direct status pathway	0x109b32	19
+ptm:u	0x7	Battery level	power/telemetry	public label + independent direct status pathway	0x109b46	19
+ptm:u	0x8	Charging state	power/telemetry	public label + independent direct status pathway	0x109b5a	19
+ptm:sets	0x1	System time set	time	public semantic label + recovered local control flow	0x10a906	15
+ptm:play	0x1	Alarm registration	alarm	public semantic label + recovered local control flow	0x10a9b8	38
+ptm:play	0x2	RTC alarm set	alarm	public semantic label + recovered local control flow	0x10a9e6	18
+ptm:play	0x3	RTC alarm read	alarm	public semantic label + recovered local control flow	0x10a9fe	22
+ptm:play	0x4	RTC alarm cancel	alarm	public semantic label + recovered local control flow	0x10aa2a	15
+ptm:play	0x5	Adapter state	power/telemetry	public label + independent direct status pathway	0x10aa46	18
+ptm:play	0x6	Shell state	power/telemetry	public label + independent direct status pathway	0x10aa72	19
+ptm:play	0x7	Battery level	power/telemetry	public label + independent direct status pathway	0x10aa86	19
+ptm:play	0x8	Charging state	power/telemetry	public label + independent direct status pathway	0x10aa9a	19
+ptm:gets	0x1	Alarm registration	alarm	public semantic label + recovered local control flow	0x10a630	38
+ptm:gets	0x2	RTC alarm set	alarm	public semantic label + recovered local control flow	0x10a65e	18
+ptm:gets	0x3	RTC alarm read	alarm	public semantic label + recovered local control flow	0x10a676	23
+ptm:gets	0x4	RTC alarm cancel	alarm	public semantic label + recovered local control flow	0x10a690	15
+ptm:gets	0x5	Adapter state	power/telemetry	public label + independent direct status pathway	0x10a6a2	19
+ptm:gets	0x6	Shell state	power/telemetry	public label + independent direct status pathway	0x10a6ba	19
+ptm:gets	0x7	Battery level	power/telemetry	public label + independent direct status pathway	0x10a6d8	19
+ptm:gets	0x8	Charging state	power/telemetry	public label + independent direct status pathway	0x10a6ec	19
+ptm:gets	0x401	System time read	time	public semantic label + recovered local control flow	0x10a6d6	24

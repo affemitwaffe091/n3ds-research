@@ -1,0 +1,21 @@
+{
+  "entry_count": 4,
+  "rows": [
+    {
+      "service": "mvd:STD",
+      "handler_candidate": 1123561
+    },
+    {
+      "service": "l2b:u",
+      "handler_candidate": 1121893
+    },
+    {
+      "service": "l2b2:u",
+      "handler_candidate": 1121893
+    },
+    {
+      "service": "y2r2:u",
+      "handler_candidate": 1127053
+    }
+  ]
+}

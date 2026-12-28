@@ -1,5 +1,7 @@
 # PTM, power and video measurements · 28 December 2026
 
+[PTM, MCU, PDN and MVD maps · build hashes, dispatch tables and label importer](modules/)
+
 [Hardware index](../) · [Archive coverage](../../../docs/archive-coverage.md) · [File hashes](manifest.tsv)
 
 ## PTM v11264

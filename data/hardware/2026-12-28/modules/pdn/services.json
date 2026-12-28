@@ -1,0 +1,22 @@
+[
+  {
+    "name": "pdn:s",
+    "handler": "0x101bfc"
+  },
+  {
+    "name": "pdn:d",
+    "handler": "0x101aac"
+  },
+  {
+    "name": "pdn:i",
+    "handler": "0x101b74"
+  },
+  {
+    "name": "pdn:g",
+    "handler": "0x101b10"
+  },
+  {
+    "name": "pdn:c",
+    "handler": "0x101cb8"
+  }
+]

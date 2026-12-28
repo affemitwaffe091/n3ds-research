@@ -1,0 +1,527 @@
+{
+  "prior_manifests_matched": {
+    "phase18": 254,
+    "phase19": 62
+  },
+  "combined_function_entry_union": 677,
+  "phase19_edges": 1209,
+  "new_seeded_edges_not_in_phase19": 22,
+  "known_interfunction_direct_edges": 1231,
+  "target_count": 8,
+  "distinct_reverse_ancestor_count": 55,
+  "prior_startup_closure_functions": 214,
+  "targets_in_startup_closure": 0,
+  "target_rows": [
+    {
+      "entry": "00101374",
+      "public_reference_label": "MvdFlushPpOutputBeforeStart",
+      "direct_caller_count": 1,
+      "direct_callers": [
+        "00118c96"
+      ],
+      "reverse_closure_count": 14,
+      "startup_constructor_direct_closure_overlap": 0,
+      "observed_service_contexts": {
+        "MVDSTD: PpGetConfig": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7d4",
+          "00118c96",
+          "00101374"
+        ],
+        "MVDSTD: PpGetResult / standalone conversion": [
+          "00112d04",
+          "00107628",
+          "0010cf84",
+          "0010d7d4",
+          "00118c96",
+          "00101374"
+        ],
+        "MVDSTD: Vp6Decode": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7d4",
+          "00118c96",
+          "00101374"
+        ],
+        "MVDSTD: Vp6NextPicture": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7d4",
+          "00118c96",
+          "00101374"
+        ],
+        "MVDSTD: Vp8Decode": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7d4",
+          "00118c96",
+          "00101374"
+        ],
+        "MVDSTD: Vp8NextPicture": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7d4",
+          "00118c96",
+          "00101374"
+        ]
+      }
+    },
+    {
+      "entry": "00101788",
+      "public_reference_label": "DWLReadAsicFuseStatus",
+      "direct_caller_count": 1,
+      "direct_callers": [
+        "0010de0c"
+      ],
+      "reverse_closure_count": 18,
+      "startup_constructor_direct_closure_overlap": 0,
+      "observed_service_contexts": {
+        "MVDSTD: H264EnableMvc": [
+          "00112ca8",
+          "001044e0",
+          "0010de0c",
+          "00101788"
+        ],
+        "MVDSTD: H264Initialize": [
+          "00113150",
+          "00103be0",
+          "0010de0c",
+          "00101788"
+        ],
+        "MVDSTD: PpGetConfig": [
+          "001131e0",
+          "001107cc",
+          "0010de0c",
+          "00101788"
+        ],
+        "MVDSTD: PpInitialize": [
+          "001130c8",
+          "00107670",
+          "00107798",
+          "0010de0c",
+          "00101788"
+        ],
+        "MVDSTD: Vp6Decode": [
+          "001131e0",
+          "001107cc",
+          "0010de0c",
+          "00101788"
+        ],
+        "MVDSTD: Vp6Initialize": [
+          "00113108",
+          "00109628",
+          "0010de0c",
+          "00101788"
+        ],
+        "MVDSTD: Vp6NextPicture": [
+          "001131e0",
+          "001107cc",
+          "0010de0c",
+          "00101788"
+        ],
+        "MVDSTD: Vp8Decode": [
+          "001131e0",
+          "001107cc",
+          "0010de0c",
+          "00101788"
+        ],
+        "MVDSTD: Vp8Initialize": [
+          "00113118",
+          "00110ea0",
+          "0010de0c",
+          "00101788"
+        ],
+        "MVDSTD: Vp8NextPicture": [
+          "001131e0",
+          "001107cc",
+          "0010de0c",
+          "00101788"
+        ]
+      }
+    },
+    {
+      "entry": "0010de0c",
+      "public_reference_label": "DWLReadAsicConfig",
+      "direct_caller_count": 8,
+      "direct_callers": [
+        "00103be0",
+        "001044e0",
+        "00107798",
+        "001079d0",
+        "00109628",
+        "0010bff0",
+        "001107cc",
+        "00110ea0"
+      ],
+      "reverse_closure_count": 17,
+      "startup_constructor_direct_closure_overlap": 0,
+      "observed_service_contexts": {
+        "MVDSTD: H264EnableMvc": [
+          "00112ca8",
+          "001044e0",
+          "0010de0c"
+        ],
+        "MVDSTD: H264Initialize": [
+          "00113150",
+          "00103be0",
+          "0010de0c"
+        ],
+        "MVDSTD: PpGetConfig": [
+          "001131e0",
+          "001107cc",
+          "0010de0c"
+        ],
+        "MVDSTD: PpInitialize": [
+          "001130c8",
+          "00107670",
+          "00107798",
+          "0010de0c"
+        ],
+        "MVDSTD: Vp6Decode": [
+          "001131e0",
+          "001107cc",
+          "0010de0c"
+        ],
+        "MVDSTD: Vp6Initialize": [
+          "00113108",
+          "00109628",
+          "0010de0c"
+        ],
+        "MVDSTD: Vp6NextPicture": [
+          "001131e0",
+          "001107cc",
+          "0010de0c"
+        ],
+        "MVDSTD: Vp8Decode": [
+          "001131e0",
+          "001107cc",
+          "0010de0c"
+        ],
+        "MVDSTD: Vp8Initialize": [
+          "00113118",
+          "00110ea0",
+          "0010de0c"
+        ],
+        "MVDSTD: Vp8NextPicture": [
+          "001131e0",
+          "001107cc",
+          "0010de0c"
+        ]
+      }
+    },
+    {
+      "entry": "0010e044",
+      "public_reference_label": "DWLReadAsicID",
+      "direct_caller_count": 7,
+      "direct_callers": [
+        "00103be0",
+        "00105824",
+        "00107670",
+        "00107798",
+        "00109628",
+        "0010dd30",
+        "00110ea0"
+      ],
+      "reverse_closure_count": 13,
+      "startup_constructor_direct_closure_overlap": 0,
+      "observed_service_contexts": {
+        "MVDSTD: H264Initialize": [
+          "00113150",
+          "00103be0",
+          "0010e044"
+        ],
+        "MVDSTD: PpInitialize": [
+          "001130c8",
+          "00107670",
+          "0010e044"
+        ],
+        "MVDSTD: Vp6Initialize": [
+          "00113108",
+          "00109628",
+          "0010e044"
+        ],
+        "MVDSTD: Vp8Initialize": [
+          "00113118",
+          "00110ea0",
+          "0010e044"
+        ]
+      }
+    },
+    {
+      "entry": "00111a4c",
+      "public_reference_label": "MvdWaitDecoderStatus",
+      "direct_caller_count": 1,
+      "direct_callers": [
+        "00118dcc"
+      ],
+      "reverse_closure_count": 14,
+      "startup_constructor_direct_closure_overlap": 0,
+      "observed_service_contexts": {
+        "MVDSTD: PpGetConfig": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7cc",
+          "00118dcc",
+          "00111a4c"
+        ],
+        "MVDSTD: PpGetResult / standalone conversion": [
+          "00112d04",
+          "00107628",
+          "0010cef0",
+          "0010d7cc",
+          "00118dcc",
+          "00111a4c"
+        ],
+        "MVDSTD: Vp6Decode": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7cc",
+          "00118dcc",
+          "00111a4c"
+        ],
+        "MVDSTD: Vp6NextPicture": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7cc",
+          "00118dcc",
+          "00111a4c"
+        ],
+        "MVDSTD: Vp8Decode": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7cc",
+          "00118dcc",
+          "00111a4c"
+        ],
+        "MVDSTD: Vp8NextPicture": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7cc",
+          "00118dcc",
+          "00111a4c"
+        ]
+      }
+    },
+    {
+      "entry": "00111a9c",
+      "public_reference_label": "MvdWaitPostprocessorStatus",
+      "direct_caller_count": 1,
+      "direct_callers": [
+        "00118dcc"
+      ],
+      "reverse_closure_count": 14,
+      "startup_constructor_direct_closure_overlap": 0,
+      "observed_service_contexts": {
+        "MVDSTD: PpGetConfig": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7cc",
+          "00118dcc",
+          "00111a9c"
+        ],
+        "MVDSTD: PpGetResult / standalone conversion": [
+          "00112d04",
+          "00107628",
+          "0010cef0",
+          "0010d7cc",
+          "00118dcc",
+          "00111a9c"
+        ],
+        "MVDSTD: Vp6Decode": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7cc",
+          "00118dcc",
+          "00111a9c"
+        ],
+        "MVDSTD: Vp6NextPicture": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7cc",
+          "00118dcc",
+          "00111a9c"
+        ],
+        "MVDSTD: Vp8Decode": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7cc",
+          "00118dcc",
+          "00111a9c"
+        ],
+        "MVDSTD: Vp8NextPicture": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7cc",
+          "00118dcc",
+          "00111a9c"
+        ]
+      }
+    },
+    {
+      "entry": "00118d8c",
+      "public_reference_label": "MvdDwlReadRegister",
+      "direct_caller_count": 1,
+      "direct_callers": [
+        "0010d7c4"
+      ],
+      "reverse_closure_count": 14,
+      "startup_constructor_direct_closure_overlap": 0,
+      "observed_service_contexts": {
+        "MVDSTD: PpGetConfig": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7c4",
+          "00118d8c"
+        ],
+        "MVDSTD: PpGetResult / standalone conversion": [
+          "00112d04",
+          "00107628",
+          "0010cef0",
+          "0010d2ce",
+          "0010d7c4",
+          "00118d8c"
+        ],
+        "MVDSTD: Vp6Decode": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7c4",
+          "00118d8c"
+        ],
+        "MVDSTD: Vp6NextPicture": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7c4",
+          "00118d8c"
+        ],
+        "MVDSTD: Vp8Decode": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7c4",
+          "00118d8c"
+        ],
+        "MVDSTD: Vp8NextPicture": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010d7c4",
+          "00118d8c"
+        ]
+      }
+    },
+    {
+      "entry": "00118dfc",
+      "public_reference_label": "MvdDwlWriteRegister",
+      "direct_caller_count": 1,
+      "direct_callers": [
+        "0010da50"
+      ],
+      "reverse_closure_count": 28,
+      "startup_constructor_direct_closure_overlap": 0,
+      "observed_service_contexts": {
+        "MVDSTD: H264NextPicture / ControlFrameRendering": [
+          "00112ec0",
+          "00103d4c",
+          "0010dd1e",
+          "00118c8e",
+          "0010da50",
+          "00118dfc"
+        ],
+        "MVDSTD: H264Release": [
+          "00112d16",
+          "00104428",
+          "0010dd1e",
+          "00118c8e",
+          "0010da50",
+          "00118dfc"
+        ],
+        "MVDSTD: PpGetConfig": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010da50",
+          "00118dfc"
+        ],
+        "MVDSTD: PpGetResult / standalone conversion": [
+          "00112d04",
+          "00107628",
+          "0010cf84",
+          "001074d8",
+          "0010da50",
+          "00118dfc"
+        ],
+        "MVDSTD: Vp6Decode": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010da50",
+          "00118dfc"
+        ],
+        "MVDSTD: Vp6NextPicture": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010da50",
+          "00118dfc"
+        ],
+        "MVDSTD: Vp6Release": [
+          "00112c90",
+          "001098d2",
+          "0010dd1e",
+          "00118c8e",
+          "0010da50",
+          "00118dfc"
+        ],
+        "MVDSTD: Vp8Decode": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010da50",
+          "00118dfc"
+        ],
+        "MVDSTD: Vp8NextPicture": [
+          "001131e0",
+          "001107cc",
+          "0010bb6c",
+          "0010da50",
+          "00118dfc"
+        ],
+        "MVDSTD: Vp8Release": [
+          "00112c9c",
+          "001114bc",
+          "0010dd1e",
+          "00118c8e",
+          "0010da50",
+          "00118dfc"
+        ]
+      }
+    }
+  ],
+  "ownership_equalities": {
+    "work_range_and_interrupt_share_local_object": true,
+    "decoder_and_pp_wait_same_event_holder_as_bind": true,
+    "separate_session_active_marker": true,
+    "initial_session_work_interrupt_ready_markers_zero": true,
+    "initial_event_and_work_range_fields_zero": true,
+    "limits": "File initial state and exact local literal matches only; no physical sequencing enforcement or runtime permission claim."
+  }
+}

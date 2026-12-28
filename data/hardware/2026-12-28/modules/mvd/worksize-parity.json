@@ -1,0 +1,71 @@
+{
+  "safety": "Static ordinary-valid-dimensions model only; no firmware execution or hardware observation. Not a decoding support claim or total memory budget.",
+  "matching_prior_table_rows": 17,
+  "ordinary_examples": [
+    {
+      "width": 640,
+      "height": 360,
+      "level_index": 9,
+      "refs": 5,
+      "macroblocks": 920,
+      "bytes_per_padded_picture": 353280,
+      "level_dpb_ref_bound": 16,
+      "ordinary_A_bytes": 1833984,
+      "ordinary_B_bytes": 1768536,
+      "level_candidate_bytes": 6009800,
+      "level_candidate_with_optional_overhead_bytes": 7010760
+    },
+    {
+      "width": 854,
+      "height": 480,
+      "level_index": 9,
+      "refs": 5,
+      "macroblocks": 1620,
+      "bytes_per_padded_picture": 622080,
+      "level_dpb_ref_bound": 11,
+      "ordinary_A_bytes": 3177984,
+      "ordinary_B_bytes": 3112536,
+      "level_candidate_bytes": 7469000,
+      "level_candidate_with_optional_overhead_bytes": 8713160
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "level_index": 10,
+      "refs": 5,
+      "macroblocks": 3600,
+      "bytes_per_padded_picture": 1382400,
+      "level_dpb_ref_bound": 5,
+      "ordinary_A_bytes": 6979584,
+      "ordinary_B_bytes": 6914136,
+      "level_candidate_bytes": 8298440,
+      "level_candidate_with_optional_overhead_bytes": 9680840
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "level_index": 12,
+      "refs": 5,
+      "macroblocks": 8160,
+      "bytes_per_padded_picture": 3133440,
+      "level_dpb_ref_bound": 4,
+      "ordinary_A_bytes": 15734784,
+      "ordinary_B_bytes": 15669336,
+      "level_candidate_bytes": 15671240,
+      "level_candidate_with_optional_overhead_bytes": 18282440
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "level_index": 14,
+      "refs": 5,
+      "macroblocks": 8160,
+      "bytes_per_padded_picture": 3133440,
+      "level_dpb_ref_bound": 13,
+      "ordinary_A_bytes": 15734784,
+      "ordinary_B_bytes": 15669336,
+      "level_candidate_bytes": 43872200,
+      "level_candidate_with_optional_overhead_bytes": 51183560
+    }
+  ]
+}

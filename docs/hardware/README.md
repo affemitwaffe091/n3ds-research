@@ -1,5 +1,7 @@
 # Hardware characterization
 
+[PTM, MCU, PDN and MVD maps · build hashes, dispatch tables and label importer](../../data/hardware/2026-12-28/modules/)
+
 [28 December 2026 · PTM procedure index, MCU, counters and G1 playback tests](../../data/hardware/2026-12-28/)
 
 [Guides](../) · [Hardware data](../../data/hardware/) · [Independent driver](../independent.md)
